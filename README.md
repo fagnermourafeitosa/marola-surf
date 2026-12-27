@@ -43,3 +43,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 006 | [The Clean First Wave, and the Glitches](specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) | 2026-12-27 | Implemented |
 | 007 | [One Session in the Game](specs/007-2026-12-27-one-session-in-the-game.md) | 2026-12-27 | Implemented |
 | 008 | [Sharing in One Press, and the Credits](specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) | 2026-12-27 | Implemented |
+| 009 | [One Wording for WhatsApp](specs/009-2026-12-27-one-wording-for-whatsapp.md) | 2026-12-27 | In Progress |
