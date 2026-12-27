@@ -3,7 +3,7 @@
 - **Specification ID**: 005
 - **Date**: 2026-12-27
 - **Slug**: he-reacts-and-his-wave-travels
-- **Status**: In Progress
+- **Status**: Waiting Approve
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), [003 — Nazaré Opens the Page](003-2026-12-27-nazare-opens-the-page.md). This one replaces the end of the main film of 003.
 - **Art Direction**: the decisions are written into [`docs/ART_DIRECTION.md`](../docs/ART_DIRECTION.md) when the user approves the page.
 
@@ -60,11 +60,11 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to see how he takes his wave, so that I want to know what he does with mine.
-- [ ] 2. As a visitor, I want to see that the surfers are different people, not only different clothes.
-- [ ] 3. As a player, I want to know that I can send my wave to a friend, and what he will see.
-- [ ] 4. As somebody who has never played, I want to know that the game helps me at the beginning.
-- [ ] 5. As a visitor on a phone, I want all of this made for an upright screen.
+- [x] 1. As a visitor, I want to see how he takes his wave, so that I want to know what he does with mine.
+- [x] 2. As a visitor, I want to see that the surfers are different people, not only different clothes.
+- [x] 3. As a player, I want to know that I can send my wave to a friend, and what he will see.
+- [x] 4. As somebody who has never played, I want to know that the game helps me at the beginning.
+- [x] 5. As a visitor on a phone, I want all of this made for an upright screen.
 
 ---
 
@@ -122,13 +122,13 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 
 ## Acceptance Criteria
 
-- [ ] 1. The main film ends with his mark and his reaction, wide and square, in under 30 seconds and not heavier than the one of today.
-- [ ] 2. The four surfers react in the picture, wide and square.
-- [ ] 3. No word on the page announces emotions or temperaments.
-- [ ] 4. A video made by the game plays in the part about the film, in the language of the page.
-- [ ] 5. The first wave is promised at the top and at the end, and the promise is true in the published game.
-- [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
-- [ ] 7. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
+- [x] 1. The main film ends with his mark and his reaction, wide and square, in under 30 seconds and not heavier than the one of today.
+- [x] 2. The four surfers react in the picture, wide and square.
+- [x] 3. No word on the page announces emotions or temperaments.
+- [x] 4. A video made by the game plays in the part about the film, in the language of the page.
+- [x] 5. The first wave is promised at the top and at the end, and the promise is true in the published game.
+- [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after. *Missing: the user has not seen the finished page yet.*
+- [x] 7. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
 
 ---
 

@@ -15,8 +15,10 @@ const filmsInView = new IntersectionObserver(
   },
   { rootMargin: '80px', threshold: 0.15 },
 );
+// a film that stands upright by itself has one cut for every screen
+const cutOf = film => `${film.dataset.film}${upright && !('oneCut' in film.dataset) ? '-square' : ''}`;
 function startFilm(film) {
-  if (!film.src) film.src = `${film.dataset.film}${upright ? '-square' : ''}.mp4`;
+  if (!film.src) film.src = `${cutOf(film)}.mp4`;
   film.play().catch(() => {}); // a phone that saves its battery says no: the still picture stays
 }
 // the still picture of a film loads a screen earlier, so that the first screen stays light
@@ -24,7 +26,7 @@ const stillsNear = new IntersectionObserver(
   entries => {
     for (const { target: film, isIntersecting } of entries) {
       if (!isIntersecting) continue;
-      film.poster = `${film.dataset.film}${upright ? '-square' : ''}.webp`;
+      film.poster = `${cutOf(film)}.webp`;
       stillsNear.unobserve(film);
     }
   },

@@ -14,9 +14,9 @@ const missing = new Set();
 for (const [lang, folder] of [['en', 'dist/'], ['pt', 'dist/pt/']]) {
   const html = pageMarkup(lang);
   writeFileSync(`${folder}index.html`, html);
-  for (const [, path] of html.matchAll(/(assets\/[\w./-]+)/g))
-    // a film is named without its end: it is there wide and square, each with its still picture
-    for (const file of /\.\w+$/.test(path) ? [path] : ['.mp4', '.webp', '-square.mp4', '-square.webp'].map(end => path + end)) if (!existsSync(`dist/${file}`)) missing.add(file);
+  for (const [, path, oneCut] of html.matchAll(/(assets\/[\w./-]+)("? data-one-cut)?/g))
+    // a film is named without its end: it is there wide and square, each with its still picture. One that has only one cut has no square
+    for (const file of /\.\w+$/.test(path) ? [path] : ['.mp4', '.webp', ...(oneCut ? [] : ['-square.mp4', '-square.webp'])].map(end => path + end)) if (!existsSync(`dist/${file}`)) missing.add(file);
 }
 if (missing.size) {
   console.error(`The page names files that are not there:\n  ${[...missing].join('\n  ')}`);

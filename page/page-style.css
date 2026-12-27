@@ -57,7 +57,8 @@ kbd:has(svg) { padding: 0 0 .18em; }
 .cover-logo { position: absolute; left: 2.7vw; top: 4svh; width: min(42vw, 74svh); animation: logo-lands .6s cubic-bezier(.2, 1.5, .4, 1) .2s backwards; }
 .cover-logo img { width: 100%; }
 @keyframes logo-lands { from { transform: scale(1.9) rotate(-7deg); opacity: 0; } }
-.cover-menu { position: absolute; left: 3.2vw; bottom: 5svh; display: flex; flex-direction: column; align-items: flex-start; gap: calc(.7 * var(--v)); isolation: isolate; animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
+/* low enough to stay clear of the logo above it, and on a phone of the sign on his shirt */
+.cover-menu { position: absolute; left: 3.2vw; bottom: 2.4svh; display: flex; flex-direction: column; align-items: flex-start; gap: calc(.7 * var(--v)); isolation: isolate; animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
 @keyframes menu-arrives { from { transform: translateX(-60%); opacity: 0; } }
 .cover-menu a { position: relative; padding: 0 .5em 0 .3em; font: italic 800 calc(5.2 * var(--v))/1.18 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; text-shadow: .035em .05em 0 var(--ink), .07em .1em 0 var(--ink); }
 .cover-menu a::before { content: ""; position: absolute; z-index: -1; inset: .03em 0; background: var(--sun); clip-path: polygon(.22em 0, 100% 0, calc(100% - .22em) 100%, 0 100%); transform: scaleX(0); transform-origin: 0 50%; transition: transform .16s cubic-bezier(.2, .9, .3, 1.2); }
@@ -67,6 +68,7 @@ kbd:has(svg) { padding: 0 0 .18em; }
 .cover-menu a:is(:hover, :focus-visible)::before, .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play::before { transform: none; }
 /* what a visitor with a phone wants to know first */
 .cover-promise { margin: 0 0 calc(1 * var(--v)) .3em; font: 600 max(15px, calc(2 * var(--v)))/1.25 var(--quiet); text-shadow: 0 1px 6px rgb(58 12 24 / .9); }
+.cover-promise.first-wave { margin-bottom: 0; font: italic 800 max(21px, calc(3.1 * var(--v)))/1.1 var(--loud); text-transform: uppercase; text-shadow: .05em .06em 0 var(--ink), .08em .11em 0 var(--ink); }
 .cover-corner { position: absolute; right: 2vw; top: 2.4svh; display: flex; gap: 10px; }
 .corner-button { padding: .5em .9em .4em; border: 0; background: rgb(18 6 13 / .72); color: var(--cream); clip-path: var(--lean); font: italic 800 1.05rem/1.1 var(--loud); text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .corner-button:is(:hover, :focus-visible) { outline: 0; }
@@ -85,7 +87,8 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .band-title h2 { color: var(--sun); text-shadow: .035em .05em 0 #c6131d, .055em .08em 0 #c6131d; }
 .band-title p { max-width: 36em; margin-top: 1em; font-size: 1.12em; }
 .wave { position: relative; }
-.wave .film-button { top: 16px; bottom: auto; right: var(--side); }
+/* in the other corner stands his mark, and below it the plate */
+.wave .film-button { right: auto; bottom: 16px; left: var(--side); }
 /* it hangs over the edge of the film, on the side where the game shows nothing */
 .wave > .plate { position: absolute; right: var(--side); bottom: -.62em; }
 
@@ -201,6 +204,9 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
   repeating-linear-gradient(90deg, transparent 0 14px, #a4491c 14px 36px, transparent 36px 50px) 0 12px / 100% 18px no-repeat,
   repeating-linear-gradient(90deg, transparent 0 14px, #a4491c 14px 36px, transparent 36px 50px) 0 calc(100% - 12px) / 100% 18px no-repeat, #1a0703; }
 .film-strip img { width: 100%; border-radius: 8px; }
+/* the video he sends stands upright, as in the hand of who gets it */
+.send-wave { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(30px, 6vw, 100px); align-items: center; margin-top: clamp(50px, 6vw, 90px); }
+.send-wave .clip { aspect-ratio: 9 / 16; }
 
 /* ---- the keyboard */
 .key-table { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 0; margin-top: clamp(34px, 4vw, 60px); padding: 26px 8px 30px; }
@@ -300,6 +306,8 @@ main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { 
   h2 { font-size: clamp(3rem, 15.5vw, 6rem); }
   .clip, .beach img, .sky-view img { aspect-ratio: 1; }
   .clip.framed, .phones, .beach-cards, .sky-view, .mark-page .frame, .wide-picture { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
+  .send-wave { grid-template-columns: 1fr; }
+  .send-wave .clip { order: 1; width: min(78vw, 340px); margin: 0 auto; aspect-ratio: 9 / 16; }
   main > .giant { --film: 100vw; }
   .phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 30px calc(-1 * var(--side)) 0; padding: 4px var(--side) 18px; scrollbar-width: none; }
   .phone { flex: none; width: 86vw; scroll-snap-align: center; }

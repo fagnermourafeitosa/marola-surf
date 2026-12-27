@@ -47,9 +47,9 @@ export function pageMarkup(lang) {
       : name === 'space'
         ? `<kbd class="for-keys">${L('Space', 'Espaço')}</kbd><span class="for-thumbs">${touchControl('big-button-wave')}<span class="unseen">${L('big button', 'botão grande')}</span></span>`
         : `<kbd class="for-keys">X</kbd><span class="for-thumbs">${touchControl('hand-button')}<span class="unseen">${L('hand', 'mão')}</span></span>`;
-  // a film that the page starts when it comes into view: page-behaviour.js
-  const clip = (name, words, extra = '') =>
-    `<div class="clip ${extra}"><video muted loop playsinline preload="none" data-film="${asset(`films/${name}`)}" aria-label="${words}"></video><noscript><img src="${asset(`films/${name}.webp`)}" alt="${words}"></noscript></div>`;
+  // a film that the page starts when it comes into view: page-behaviour.js. An upright screen gets its square cut, except when it has only one
+  const clip = (name, words, extra = '', oneCut = false) =>
+    `<div class="clip ${extra}"><video muted loop playsinline preload="none" data-film="${asset(`films/${name}`)}"${oneCut ? ' data-one-cut' : ''} aria-label="${words}"></video><noscript><img src="${asset(`films/${name}.webp`)}" alt="${words}"></noscript></div>`;
   const picture = (path, words, width, height) => `<img src="${asset(path)}" alt="${words}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
   // the same picture, but on an upright screen a square cut of it
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
@@ -217,6 +217,7 @@ export function pageMarkup(lang) {
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
+    <strong class="cover-promise first-wave">${L('Your first wave is a barrel.', 'Sua primeira onda já é um tubo.')}</strong>
     <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
   </nav>
@@ -231,7 +232,7 @@ export function pageMarkup(lang) {
 <section class="wave" id="wave">
   <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
   <p>${L('Almost 7 metres at Praia do Norte, seen from the fort, behind the crowd. Eight and a half seconds in the barrel. Surfed by the game itself.', 'Quase 7 metros na Praia do Norte, vista do forte, atrás da torcida. Oito segundos e meio de tubo. Surfada pelo próprio jogo.')}</p></div>
-  ${clip('nazare-giant', L('A giant at Nazaré from the fort: the crowd and the red lighthouse in front, a tiny surfer under the wall, then a barrel and two hits on the lip', 'Uma gigante em Nazaré vista do forte: a torcida e o farol vermelho na frente, um surfista minúsculo embaixo da parede, depois um tubo e duas batidas'), 'wide')}
+  ${clip('nazare-giant', L('A giant at Nazaré from the fort: the crowd and the red lighthouse in front, a tiny surfer under the wall, a barrel, a hit on the lip, an air and a fall. Then he sits on his board, close to us, shouting and dancing with his arms under a mark of 8.6', 'Uma gigante em Nazaré vista do forte: a torcida e o farol vermelho na frente, um surfista minúsculo embaixo da parede, um tubo, uma batida, um aéreo e uma vaca. Depois ele senta na prancha, perto da gente, gritando e dançando com os braços embaixo de uma nota 8,6'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 
@@ -263,7 +264,7 @@ export function pageMarkup(lang) {
 
 <section class="surfer" id="surfer">
   <h2>${L('Make him yours', 'O surfista é você')}</h2>
-  <div class="frame wide-picture">${pictureOrSquare('pictures/surfers.webp', L('Four surfers made in the game: a heavy one with a white beard, a tall one in an orange wetsuit, one with tattoos, one with blue hair', 'Quatro surfistas feitos no jogo: um pesado de barba branca, um alto de roupa laranja, um tatuado e um de cabelo azul'), 1280, 600)}</div>
+  <div class="frame wide-picture">${pictureOrSquare('pictures/surfers.webp', L('Four surfers made in the game, sitting on their boards: a heavy one with a white beard dances, a tall one in an orange wetsuit holds his head, one with tattoos lifts his joined hands to heaven, one with blue hair slaps the water', 'Quatro surfistas feitos no jogo, sentados na prancha: um pesado de barba branca dança, um alto de roupa laranja põe as mãos na cabeça, um tatuado junta as mãos para o céu e um de cabelo azul dá um tapa na água'), 1280, 600)}</div>
   <p class="lead">${L('Skin, hair, beard, clothes, tattoos. And the body is no costume:', 'Pele, cabelo, barba, roupa, tatuagem. E o corpo não é fantasia:')}</p>
   <dl class="builds">
     <div><dt>${L('Heavy', 'Pesado')}</dt><dd>${L('turns slowly, hard to knock over', 'vira devagar, difícil de derrubar')}</dd></div>
@@ -317,6 +318,11 @@ export function pageMarkup(lang) {
     ['replay-choice', L('An air 360 on film, with a button to save it', 'Um aéreo 360 no filme, com o botão de salvar')],
     ['replay-wave', L('A wipeout cracks the film in two', 'Uma vaca racha o filme ao meio')],
   ].map(([name, words]) => picture(`pictures/${name}.webp`, words, 960, 540)).join('')}</div>
+  <div class="send-wave">
+    ${clip(`shared-air-${lang}`, L('The video the game makes to share: a strip of film with the name of the move, the card of Cacimba do Padre, the words "Look at this one!", the surfer in the air, and the logo of Marola', 'O vídeo que o jogo faz para compartilhar: uma tira de filme com o nome da manobra, o cartão da Cacimba do Padre, as palavras "Olha essa!", o surfista no ar e a marca Marola'), 'framed', true)}
+    <div><h3>${L('Send your wave', 'Mande a sua onda')}</h3>
+    <p class="lead">${L('Save the move and the game makes an upright video of it, with sound and with your words. Then it is yours to send.', 'Salve a manobra e o jogo faz um vídeo dela, em pé, com som e com as suas palavras. Aí é só mandar.')}</p></div>
+  </div>
 </section>
 
 <section class="controls" id="controls">
@@ -326,7 +332,7 @@ export function pageMarkup(lang) {
 
 <section class="last-call">
   <h2>${L('Your wave is coming.', 'Sua onda está vindo.')}</h2>
-  <p>${L('Free, in the browser, in English and Portuguese.', 'De graça, no navegador, em português e inglês.')}</p>
+  <p>${L('The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser.', 'A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador.')}</p>
   ${play(L('Play', 'Jogar'), 'huge')}
   <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Send it to a friend', 'Mande para um amigo')}</button>
 </section>
