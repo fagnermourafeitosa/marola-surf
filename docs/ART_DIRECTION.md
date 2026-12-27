@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The green button said three different things | [One wording for WhatsApp](#one-wording-for-whatsapp) | [009](../specs/009-2026-12-27-one-wording-for-whatsapp.md) |
 | 2026-12-27 | At the end a title said what the two buttons under it say already | [Only the buttons at the end](#only-the-buttons-at-the-end) | [013](../specs/013-2026-12-27-only-the-buttons-at-the-end.md) |
 | 2026-12-27 | Under Play the cover made a promise that is not needed | [A quieter cover](#a-quieter-cover) | [012](../specs/012-2026-12-27-quiet-cover.md) |
 | 2026-12-27 | The man on the cover was not the man who enters the water | [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game) | none: a new picture in the same place |
@@ -126,6 +127,19 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### One wording for WhatsApp
+
+**On the page:** yes.
+
+**The problem:** the green button said one thing at the top of a computer, another at the top of a phone and a third at the end of the page.
+
+**The decision:** it says the same everywhere, "WhatsApp it" / "Manda no zap". The sign and the green stay as in [Send the page to a friend](#send-the-page-to-a-friend).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Tell a friend on WhatsApp](assets/art-direction/one-wording-for-whatsapp/before.webp) | ![WhatsApp it](assets/art-direction/one-wording-for-whatsapp/after.webp) |
+| Phone | ![WhatsApp](assets/art-direction/one-wording-for-whatsapp/before-phone.webp) | ![WhatsApp it](assets/art-direction/one-wording-for-whatsapp/after-phone.webp) |
 
 ### Only the buttons at the end
 
