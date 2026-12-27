@@ -3,7 +3,7 @@
 - **Specification ID**: 005
 - **Date**: 2026-12-27
 - **Slug**: he-reacts-and-his-wave-travels
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), [003 — Nazaré Opens the Page](003-2026-12-27-nazare-opens-the-page.md). This one replaces the end of the main film of 003.
 - **Art Direction**: the decisions are written into [`docs/ART_DIRECTION.md`](../docs/ART_DIRECTION.md) when the user approves the page.
 
