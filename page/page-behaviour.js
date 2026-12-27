@@ -106,6 +106,11 @@ glitch.addEventListener('click', () => {
   glitch.classList.add('found');
 });
 
+// ---- the credits: a small page that opens from the footer
+const credits = document.querySelector('.credits');
+document.querySelector('[data-credits]').addEventListener('click', () => credits.showModal());
+credits.addEventListener('click', e => e.target === credits && credits.close()); // a click beside it
+
 // ---- a coffee for the author: a small page with the code of Pix
 const coffee = document.querySelector('.coffee');
 for (const button of document.querySelectorAll('[data-coffee]')) button.addEventListener('click', () => coffee.showModal());
