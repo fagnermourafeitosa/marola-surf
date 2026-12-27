@@ -3,7 +3,7 @@
 - **Specification ID**: 001
 - **Date**: 2026-12-26
 - **Slug**: page-of-the-game
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: none
 - **Art Direction**: none yet. The look of the page gets its decision when the user approves it.
 
