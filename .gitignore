@@ -1,0 +1,12 @@
+# raw films, frames and tools to record them
+work/
+# dependencies
+node_modules/
+# secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+.claude/worktrees/
+# leftovers of programs
+*.log
+.DS_Store
