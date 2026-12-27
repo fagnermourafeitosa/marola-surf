@@ -3,7 +3,7 @@
 - **Specification ID**: 001
 - **Date**: 2026-12-26
 - **Slug**: page-of-the-game
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: none
 - **Art Direction**: none yet. The look of the page gets its decision when the user approves it.
 
@@ -46,13 +46,13 @@ Moves, marks, beaches and controls are explained in a file that players cannot o
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to see at once what the game looks like in motion.
-- [ ] 2. As a visitor, I want one click from the page into the game.
-- [ ] 3. As a visitor, I want to read the page in English or in Portuguese.
-- [ ] 4. As a visitor, I want to share the page, and my friends to see a strong picture in the message.
-- [ ] 5. As a visitor on a phone, I want the whole page to work with one thumb.
-- [ ] 6. As a player, I want to look up a move, its line on the wave and its keys.
-- [ ] 7. As a player, I want to know how the mark is made, what the hour and the weather do, and how a move is saved.
+- [x] 1. As a visitor, I want to see at once what the game looks like in motion.
+- [x] 2. As a visitor, I want one click from the page into the game.
+- [x] 3. As a visitor, I want to read the page in English or in Portuguese.
+- [x] 4. As a visitor, I want to share the page, and my friends to see a strong picture in the message.
+- [x] 5. As a visitor on a phone, I want the whole page to work with one thumb.
+- [x] 6. As a player, I want to look up a move, its line on the wave and its keys.
+- [x] 7. As a player, I want to know how the mark is made, what the hour and the weather do, and how a move is saved.
 
 ---
 
@@ -101,6 +101,7 @@ Each decision says who made it: **(user)**, **(market practice)** with its sourc
 
 23. **(user)** It keeps only the technical part, and links to the page. That change is made in the repository of the game, once the page is published, so that no text is missing in between.
 24. **(user)** Most people come with a phone in the hand, so the page is made for it first. The phone stands right after the main film, on every screen, and no longer near the end. On an upright screen the films and pictures are square and cut close to the surfer, and the moves show the buttons under the thumbs instead of keys. This prevails over the order in decision 6.
+25. **(user)** Whatever can be clicked has a small relief, on this page alone: [Relief on what can be clicked](../docs/ART_DIRECTION.md#relief-on-what-can-be-clicked).
 
 ---
 
@@ -119,14 +120,14 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 
 ## Acceptance Criteria
 
-- [ ] 1. The page shows cover, main film, clips and every part of decision 6, in both languages.
-- [ ] 2. The user approved the main film.
-- [ ] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
-- [ ] 4. *Play* opens the game.
-- [ ] 5. A shared link has title, text and picture.
-- [ ] 6. The checks of Testing Decisions ran.
-- [ ] 7. Neither the files nor the history hold something internal of the game.
-- [ ] 8. The README of the game holds only its technical part and links to the page.
+- [x] 1. The page shows cover, main film, clips and every part of decision 6, in both languages.
+- [x] 2. The user approved the main film.
+- [x] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
+- [x] 4. *Play* opens the game.
+- [x] 5. A shared link has title, text and picture.
+- [ ] 6. The checks of Testing Decisions ran. *Missing: those after the publication.*
+- [x] 7. Neither the files nor the history hold something internal of the game.
+- [ ] 8. The README of the game holds only its technical part and links to the page. *Missing: it is cut after the publication.*
 
 ---
 

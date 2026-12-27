@@ -1,0 +1,320 @@
+// page-markup.mjs — what the page says and in which order, once for both languages.
+//
+// Does:      gives the HTML of one language. Words stand where they are used: L('English', 'Português').
+// Used by:   build-page.mjs.
+import { readFileSync } from 'node:fs';
+
+const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));
+export const PAGE_ADDRESS = 'https://fagnermourafeitosa.github.io/marola-surf/';
+const GAME_ADDRESS = 'https://marola.xokepoint.com';
+
+// the clip of each move, by the name the game gives it. A carve has none: its drawing says it
+const CLIP_OF_MOVE = { lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', spin: 'spin-360', air: 'air', air360: 'air-360' };
+
+const FLAGS = {
+  br: '<path fill="#1e9a52" d="M0 0h30v20H0z"/><path fill="#ffc53a" d="M15 2 27.4 10 15 18 2.6 10z"/><circle cx="15" cy="10" r="4.5" fill="#223a78"/><path fill="none" stroke="#fff3d6" stroke-width="1.3" d="M10.8 8.9q4.9-.9 8.3 2.6"/>',
+  us: `<path fill="#fff3d6" d="M0 0h30v20H0z"/>${[0, 1, 2, 3].map(i => `<path fill="#d8392b" d="M0 ${((i * 40) / 7).toFixed(2)}h30v2.86H0z"/>`).join('')}<path fill="#223a78" d="M0 0h13v11.43H0z"/>${[2.6, 6.5, 10.4].flatMap(x => [2.7, 5.7, 8.7].map(y => `<circle cx="${x}" cy="${y}" r=".95" fill="#fff3d6"/>`)).join('')}`,
+};
+const ARROW_TURN = { up: 0, right: 90, down: 180, left: 270 };
+const arrow = way => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6" transform="rotate(${ARROW_TURN[way]} 12 12)"/></svg>`;
+
+export function pageMarkup(lang) {
+  const pt = lang === 'pt',
+    L = (en, ptWords) => (pt ? ptWords : en),
+    root = pt ? '../' : '',
+    asset = path => `${root}assets/${path}`,
+    address = pt ? `${PAGE_ADDRESS}pt/` : PAGE_ADDRESS,
+    title = L('Marola: there is no trick button', 'Marola: não existe botão de manobra'),
+    about = L(
+      'A surfing game in your browser. The wave, the wind and your weight decide what happens. Free, nothing to install.',
+      'Um jogo de surfe no navegador. Quem decide é a onda, o vento e o seu peso. De graça, sem instalar nada.',
+    );
+
+  // the touch controls, taken out of the game as they lie on the screen
+  const touchControl = name => `<img class="touch-control" src="${asset(`controls/${name}.svg`)}" alt="" width="60" height="60">`;
+  const KEY_NAME = { up: L('up', 'para cima'), down: L('down', 'para baixo'), left: L('left', 'esquerda'), right: L('right', 'direita') };
+  const key = name =>
+    ARROW_TURN[name] !== undefined
+      ? `<kbd>${arrow(name)}<span class="unseen">${KEY_NAME[name]}</span></kbd>`
+      : name === 'space'
+        ? `<kbd class="for-keys">${L('Space', 'Espaço')}</kbd><span class="for-thumbs">${touchControl('big-button-wave')}<span class="unseen">${L('big button', 'botão grande')}</span></span>`
+        : `<kbd class="for-keys">X</kbd><span class="for-thumbs">${touchControl('hand-button')}<span class="unseen">${L('hand', 'mão')}</span></span>`;
+  // a film that the page starts when it comes into view: page-behaviour.js
+  const clip = (name, words, extra = '') =>
+    `<div class="clip ${extra}"><video muted loop playsinline preload="none" data-film="${asset(`films/${name}`)}" aria-label="${words}"></video><noscript><img src="${asset(`films/${name}.webp`)}" alt="${words}"></noscript></div>`;
+  const picture = (path, words, width, height) => `<img src="${asset(path)}" alt="${words}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
+  // the same picture, but on an upright screen a square cut of it
+  const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
+  const play = (words, extra = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}">${words}</a>`;
+
+  const MENU = [
+    ['phone', L('On your phone', 'No celular')],
+    ['beaches', L('Beaches', 'Praias')],
+    ['surfer', L('Surfer', 'Surfista')],
+    ['moves', L('Moves', 'Manobras')],
+    ['giant', L('The giant', 'A gigante')],
+    ['mark', L('Your mark', 'Sua nota')],
+    ['controls', L('Controls', 'Controles')],
+  ];
+
+  const REASONS = [
+    [
+      'air-360',
+      L('You surf. The game names it.', 'Você surfa. O jogo dá o nome.'),
+      L(
+        'The controls only move your weight. Speed, gravity, fins and the lip do the rest. Land it, and the whole beach shouts what it was.',
+        'Os comandos só movem o seu peso. O resto é velocidade, gravidade, quilha e crista. Pousou? A praia inteira grita o nome.',
+      ),
+      L('An air 360 in front of the Dois Irmãos', 'Um aéreo 360 na frente dos Dois Irmãos'),
+    ],
+    [
+      'spin-360',
+      L('The water pushes the board.', 'Quem empurra é a água.'),
+      L(
+        'It runs up the face of the wave, and that is your engine. Hold a good line and you fly. Stand still and you sink.',
+        'Ela sobe pela parede da onda, e esse é o seu motor. Achou a linha, você voa. Parou, afundou.',
+      ),
+      L('A 360 on the wave at sunset, in a fan of water', 'Um 360 na onda ao pôr do sol, num leque de água'),
+    ],
+    [
+      'barrel',
+      L('No wave comes twice.', 'Nenhuma onda se repete.'),
+      L(
+        'Size, speed and barrel change from one wave to the next. The wind too: from the land it opens the barrel, from the sea it holds you up in the air.',
+        'Tamanho, velocidade e tubo mudam de uma onda para outra. O vento também: o terral abre o tubo, o maral te segura no ar.',
+      ),
+      L('A surfer comes out of a barrel of seven seconds', 'Um surfista sai de um tubo de sete segundos'),
+    ],
+  ];
+
+  const BEACHES = [
+    ['ze-pequeno', 'Zé Pequeno', 'br', L('Invented, and very Brazilian. Palms, straw bars, a lighthouse on the rocks and a village with its church.', 'Inventada, e bem brasileira. Coqueiro, quiosque de palha, farol na pedra e vila com igreja.')],
+    ['pipeline', 'Pipeline', 'us', L('The real one, on the North Shore of Oahu. Nothing under 2.5 metres comes in, and almost one wave in three is a giant.', 'A de verdade, no North Shore de Oahu. Não entra nada abaixo de 2,5 metros, e quase uma em cada três é gigante.')],
+    ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('Fernando de Noronha. The Dois Irmãos in the sea, Morro do Pico behind, black lava between you and the wave.', 'Fernando de Noronha. Os Dois Irmãos no mar, o Morro do Pico atrás e pedra preta entre você e a onda.')],
+  ];
+
+  const moves = MOVES_OF_THE_GAME[lang],
+    first = 'air360',
+    sheet = move => {
+      // the point of the arrow needs an id of its own, or a hidden drawing takes it away from the others
+      const ownTip = (drawing, hands) => drawing.replaceAll('moves-tip', `tip-${move.id}-${hands}`);
+      const drawing = move.thumbDrawing ? `<div class="for-keys">${ownTip(move.drawing, 'keys')}</div><div class="for-thumbs">${ownTip(move.thumbDrawing, 'thumbs')}</div>` : ownTip(move.drawing, 'both'),
+        film = CLIP_OF_MOVE[move.id];
+      return `<article class="move-sheet" id="move-${move.id}" role="tabpanel" aria-labelledby="pick-${move.id}"${move.id === first ? '' : ' hidden'}>
+        <div class="move-views${film ? '' : ' only-drawing'}"><div class="move-drawing">${drawing}</div>${film ? clip(film, `${move.name}: ${move.what}`) : ''}</div>
+        <h3 class="strip">${move.name}<small>${move.what}</small></h3>
+        <ol class="move-steps">${move.steps.map((step, i) => `<li><span><i>${i + 1}</i>${key(step.key)}${step.act === 'let' ? `<em>${L('let go', 'solte')}</em>` : ''}</span>${step.words}</li>`).join('')}</ol>
+      </article>`;
+    };
+
+  const SKIES = [
+    ['golden', L('Golden hour', 'Fim de tarde')],
+    ['sunset', L('Sunset', 'Pôr do sol')],
+    ['dusk', L('Dusk', 'Anoitecer')],
+    ['night', L('Night', 'Noite')],
+    ['rain', L('Heavy rain', 'Chuva forte')],
+  ];
+
+  const SIZES = [
+    [L('Small', 'Pequena'), '1.2–2 m'],
+    [L('Medium', 'Média'), '2–3.5 m'],
+    [L('Big', 'Grande'), '3.5–5 m'],
+    [L('Giant', 'Gigante'), '6–8 m'],
+  ].map(([name, size]) => [name, pt ? size.replaceAll('.', ',') : size]);
+
+  const WORTH = [
+    [L('Barrel of 8 s', 'Tubo de 8 s'), 9.5],
+    [L('Barrel of 5 s', 'Tubo de 5 s'), 8.4],
+    [L('Air 360', 'Aéreo 360'), 7.6],
+    [L('Barrel of 3 s', 'Tubo de 3 s'), 6.7],
+    [L('Air', 'Aéreo'), 6.4],
+    ['360', 5.8],
+    [L('Tail slide', 'Rabetada'), 5.2],
+    ['Floater', 4.8],
+    [L('Off the lip, cutback', 'Batida, cutback'), 4.6],
+    [L('Carve', 'Rasgada'), 4.2],
+  ];
+  const number = x => (pt ? x.toFixed(1).replace('.', ',') : x.toFixed(1));
+
+  const SPACE_KEY = `<kbd>${L('Space', 'Espaço')}</kbd>`,
+    BRAKE_KEY = '<kbd>X</kbd>';
+  const KEYS = [
+    [
+      L('In the water', 'Na água'),
+      [
+        [SPACE_KEY, L('hold to paddle, let go to stand up', 'segure para remar, solte para ficar em pé')],
+        [key('left') + key('right'), L('pick your side when the wave comes', 'escolha o lado quando a onda vem')],
+      ],
+    ],
+    [
+      L('On the wave', 'Na onda'),
+      [
+        [key('up') + key('down'), L('climb and drop', 'suba e desça')],
+        [key('left') + key('right'), L('tap for balance, hold to turn', 'toque para equilibrar, segure para virar')],
+        [SPACE_KEY, L('crouch, and let go to push', 'agache, e solte para dar impulso')],
+        [BRAKE_KEY, L('brake with a hand in the water', 'freie com a mão na água')],
+      ],
+    ],
+    [
+      L('In the air', 'No ar'),
+      [
+        [key('left') + key('right'), L('spin', 'gire')],
+        [key('down'), L('nose down, to land', 'bico para baixo, para pousar')],
+      ],
+    ],
+  ];
+
+  return `<!doctype html>
+<html lang="${pt ? 'pt-BR' : 'en'}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${about}">
+<meta name="theme-color" content="#e2483f">
+<link rel="canonical" href="${address}">
+<link rel="alternate" hreflang="en" href="${PAGE_ADDRESS}">
+<link rel="alternate" hreflang="pt" href="${PAGE_ADDRESS}pt/">
+<link rel="alternate" hreflang="x-default" href="${PAGE_ADDRESS}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marola">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${about}">
+<meta property="og:url" content="${address}">
+<meta property="og:image" content="${PAGE_ADDRESS}assets/share/share-${lang}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${L('A surfer with a board under the arm in front of a red sunset bay, and the logo of Marola', 'Um surfista com a prancha debaixo do braço diante da baía no pôr do sol, e a marca Marola')}">
+<meta property="og:locale" content="${pt ? 'pt_BR' : 'en_US'}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="${asset('brand/marola-icon.svg')}" type="image/svg+xml">
+<link rel="preload" as="image" href="${asset('title/surfer.webp')}">
+<link rel="stylesheet" href="${root}page-style.css">
+<script src="${root}page-behaviour.js" defer></script>
+</head>
+<body>
+<header class="cover">
+  <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
+  <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
+  <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
+  <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
+    <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
+    <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
+    ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
+  </nav>
+  <div class="cover-corner">
+    <button type="button" class="corner-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share', 'Compartilhar')}</button>
+    <a class="corner-button" href="${pt ? '../' : 'pt/'}" hreflang="${pt ? 'en' : 'pt'}" lang="${pt ? 'en' : 'pt-BR'}">${pt ? 'English' : 'Português'}</a>
+  </div>
+</header>
+
+<main>
+<section class="wave" id="wave">
+  <div class="band-title"><h2>${L('One wave. 9.7.', 'Uma onda. 9,7.')}</h2>
+  <p>${L('4.7 metres at Cacimba do Padre. Seven seconds in the barrel. One take, surfed by the game itself with the same controls you get.', '4,7 metros na Cacimba do Padre. Sete segundos de tubo. Sem corte, surfada pelo próprio jogo com os mesmos comandos que você tem.')}</p></div>
+  ${clip('main-film', L('One wave from the takeoff to its mark: three floaters, a barrel of seven seconds, an off the lip, and 9.7 falls on the screen', 'Uma onda do começo até a nota: três floaters, um tubo de sete segundos, uma batida, e o 9,7 cai na tela'), 'wide')}
+  ${play(L('Beat it', 'Faça melhor'), 'large')}
+</section>
+
+<section class="phone-page" id="phone">
+  <h2>${L('In your pocket', 'No seu bolso')}</h2>
+  <p class="lead">${L('Open the link and you are in the water. No shop, no download. Hold the phone as you like, the game turns itself sideways.', 'Abriu o link, já está na água. Sem loja, sem baixar nada. Segure o celular como quiser, o jogo se deita sozinho.')}</p>
+  <div class="phones">${[
+    ['phone', L('An off the lip on a phone held sideways, with the directions on the left and two buttons on the right', 'Uma batida num celular deitado, com as direções à esquerda e dois botões à direita'), 1688, 780],
+    ['phone-brake', L('In the barrel on a phone', 'Dentro do tubo no celular'), 1000, 462],
+    ['phone-paddle', L('Paddling for a wave on a phone', 'Remando para uma onda no celular'), 1000, 462],
+  ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
+  <dl class="thumbs">
+    <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>
+    <div><dt>${touchControl('big-button-paddle')}${touchControl('big-button-wave')}${L('Big button', 'Botão grande')}</dt><dd>${L('hold to paddle, let go to stand up; on the wave, crouch and push', 'segure para remar, solte para ficar em pé; na onda, agache e dê impulso')}</dd></div>
+    <div><dt>${touchControl('hand-button')}${L('The hand', 'A mão')}</dt><dd>${L('brakes in the water, to wait for the barrel', 'freia na água, para esperar o tubo')}</dd></div>
+  </dl>
+  ${play(L('Play now', 'Jogar agora'), 'large')}
+</section>
+
+<section class="reasons" id="why">
+  <h2>${L('There is no trick button.', 'Não existe botão de manobra.')}</h2>
+  ${REASONS.map(([film, head, words, seen]) => `<article class="reason">${clip(film, seen, 'framed')}<div><h3>${head}</h3><p>${words}</p></div></article>`).join('\n  ')}
+</section>
+
+<section class="beaches" id="beaches">
+  <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
+  <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${country === 'br' ? L('Brazil', 'Brasil') : L('United States', 'Estados Unidos')}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+</section>
+
+<section class="surfer" id="surfer">
+  <h2>${L('Make him yours', 'O surfista é você')}</h2>
+  <div class="frame wide-picture">${pictureOrSquare('pictures/surfers.webp', L('Four surfers made in the game: a heavy one with a white beard, a tall one in an orange wetsuit, one with tattoos, one with blue hair', 'Quatro surfistas feitos no jogo: um pesado de barba branca, um alto de roupa laranja, um tatuado e um de cabelo azul'), 1280, 600)}</div>
+  <p class="lead">${L('Skin, hair, beard, clothes, tattoos. And the body is no costume:', 'Pele, cabelo, barba, roupa, tatuagem. E o corpo não é fantasia:')}</p>
+  <dl class="builds">
+    <div><dt>${L('Heavy', 'Pesado')}</dt><dd>${L('turns slowly, hard to knock over', 'vira devagar, difícil de derrubar')}</dd></div>
+    <div><dt>${L('Light', 'Leve')}</dt><dd>${L('quick, and thrown about more', 'rápido, e sacode mais')}</dd></div>
+    <div><dt>${L('Tall', 'Alto')}</dt><dd>${L('strong legs, slow spins', 'perna forte, giro lento')}</dd></div>
+    <div><dt>${L('Short', 'Baixo')}</dt><dd>${L('steady, spins fast', 'firme, gira rápido')}</dd></div>
+  </dl>
+</section>
+
+<section class="moves" id="moves">
+  <h2>${L('Moves', 'Manobras')}</h2>
+  <p class="lead">${L('Ten of them, and none has its own button. In the game you can watch each one and practise it, step by step.', 'São dez, e nenhuma tem botão próprio. No jogo você vê cada uma e treina passo a passo.')}</p>
+  <div class="moves-page">
+    <div class="frame move-list" role="tablist" aria-label="${L('Moves', 'Manobras')}">${moves.map((move, i) => `<button type="button" role="tab" id="pick-${move.id}" aria-controls="move-${move.id}" aria-selected="${move.id === first}"${move.id === first ? '' : ' tabindex="-1"'}><i>${i + 1}</i>${move.name}</button>`).join('')}</div>
+    <div class="frame move-sheets">${moves.map(sheet).join('\n')}</div>
+  </div>
+</section>
+
+<section class="giant" id="giant">
+  ${clip('giant', L('A surfer drops down a wall of water several times his height', 'Um surfista desce uma parede de água várias vezes maior que ele'), 'behind')}
+  <div class="giant-words">
+    <h2>${L('Then the horn blows.', 'Aí toca a buzina.')}</h2>
+    <p>${L('A giant is coming, up to 8 metres. You have 8 seconds to paddle for it, or to let it pass.', 'Vem uma gigante, de até 8 metros. Você tem 8 segundos para remar nela, ou deixar passar.')}</p>
+    <dl class="sizes">${SIZES.map(([name, size]) => `<div><dt>${name}</dt><dd>${size}</dd></div>`).join('')}</dl>
+  </div>
+</section>
+
+<section class="skies" id="sky">
+  <h2>${L('Choose the hour', 'Escolha a hora')}</h2>
+  <div class="frame sky-view">${SKIES.map(([name, words], i) => `<img src="${asset(`pictures/sky-${name}.webp`)}" alt="${words}" width="960" height="540" loading="lazy" decoding="async" data-sky="${name}"${name === 'sunset' ? '' : ' hidden'}>`).join('')}</div>
+  <div class="sky-choice" role="group" aria-label="${L('Hour and weather', 'Hora e tempo')}">${SKIES.map(([name, words]) => `<button type="button" data-pick-sky="${name}" aria-pressed="${name === 'sunset'}">${words}</button>`).join('')}</div>
+</section>
+
+<section class="mark" id="mark">
+  <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
+  <div class="mark-page">
+    <div class="frame">${pictureOrSquare('pictures/score.webp', L('The mark of a wave: 8.5, excellent', 'A nota de uma onda: 8,5, excelente'), 1280, 720)}</div>
+    <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
+    <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
+  </div>
+</section>
+
+<section class="replay" id="replay">
+  <h2>${L('Watch it again on film', 'Reveja em filme')}</h2>
+  <p class="lead">${L('A good wave comes back in slow motion, with a camera for each move. Keep the best ones in your gallery. A good fall gets its picture too.', 'Onda boa volta em câmera lenta, com uma câmera para cada manobra. Guarde as melhores na sua galeria. Vaca boa também ganha foto.')}</p>
+  <div class="film-strip">${[
+    ['replay-barrel', L('A barrel on the strip of film', 'Um tubo na tira de filme')],
+    ['replay-choice', L('An air 360 on film, with a button to save it', 'Um aéreo 360 no filme, com o botão de salvar')],
+    ['replay-wave', L('A wipeout cracks the film in two', 'Uma vaca racha o filme ao meio')],
+  ].map(([name, words]) => picture(`pictures/${name}.webp`, words, 960, 540)).join('')}</div>
+</section>
+
+<section class="controls" id="controls">
+  <h2>${L('And with a keyboard', 'E no teclado')}</h2>
+  <div class="frame key-table">${KEYS.map(([where, rows]) => `<div><h3 class="strip">${where}</h3><dl>${rows.map(([keys, words]) => `<div><dt>${keys}</dt><dd>${words}</dd></div>`).join('')}</dl></div>`).join('')}</div>
+</section>
+
+<section class="last-call">
+  <h2>${L('Your wave is coming.', 'Sua onda está vindo.')}</h2>
+  <p>${L('Free, in the browser, in English and Portuguese.', 'De graça, no navegador, em português e inglês.')}</p>
+  ${play(L('Play', 'Jogar'), 'huge')}
+  <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Send it to a friend', 'Mande para um amigo')}</button>
+</section>
+</main>
+
+<footer>
+  <p><i>Marola</i> ${L('is Brazilian Portuguese for a small wave. Don\'t believe it.', 'é onda pequena. Não acredite.')}</p>
+  <p>${L('The surfer\'s face is made from the scan "Infinite" by Lee Perry-Smith', 'O rosto do surfista é feito do escaneamento "Infinite", de Lee Perry-Smith')} (<a href="https://www.triplegangers.com">Triplegangers</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). ${L('Short shorts by Mindfront, MakeHuman Community', 'Sunga de Mindfront, MakeHuman Community')} (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). ${L('Skin tones after the Monk Skin Tone Scale by Ellis Monk', 'Tons de pele a partir da Monk Skin Tone Scale, de Ellis Monk')} (CC BY 4.0). ${L('All three were changed for the game.', 'Os três foram modificados para o jogo.')}</p>
+</footer>
+</body>
+</html>
+`;
+}

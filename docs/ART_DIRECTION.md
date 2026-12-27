@@ -31,6 +31,7 @@ It is the one of the menu of the game. The page has no colours or letters of its
 
 * **The yellow plate:** a stripe with both ends cut at an angle, behind the chosen word and the main button. It runs in from the left.
 * **The frame:** wine inside, an edge of ink, a line of cream, an edge of ink again, and a hard shadow. No round corners, no blur.
+* **What can be pressed:** a line of light above and a darker edge below, so that it stands out a little. It goes down under the finger, and the chosen one of a list is already down. What is flat is only to be read. Only on this page: see [Relief on what can be clicked](#relief-on-what-can-be-clicked).
 * **The key:** cream, with a darker lower edge, so that it looks like one to press.
 * **The cover:** the bay at sunset behind, the surfer with his board on the right, logo and menu on the left.
 
@@ -59,5 +60,41 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+| 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+| 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
-None yet.
+### Relief on what can be clicked
+
+**On the page:** yes. **In the game:** no, this is a rule of the page alone.
+
+**The problem:** a button and a label looked the same. The hours, which one can press, had the same dark stripe as the sizes of the waves, which one can only read, and the menu of the cover was words alone.
+
+**The decision:** whatever can be pressed has a small relief: a line of light on its upper edge and a darker lower edge. *Play* and the other calls into the game are yellow, everything else is wine. Under the pointer it lights up, under the finger it goes down, and the chosen one of a list stays down. Labels stay flat. Links in running text are underlined.
+
+| Before | After |
+|---|---|
+| ![The cover: its menu is words alone](assets/art-direction/relief-on-what-can-be-clicked/before-cover.webp) | ![The cover: each word of the menu stands on a small raised plate](assets/art-direction/relief-on-what-can-be-clicked/after-cover.webp) |
+| ![On a phone: flat menu, moves, hours and Play](assets/art-direction/relief-on-what-can-be-clicked/before-phone.webp) | ![On a phone: menu, moves, hours and Play with relief](assets/art-direction/relief-on-what-can-be-clicked/after-phone.webp) |
+
+### Made for the phone first
+
+**On the page:** yes.
+
+**The problem:** most people come with a phone in the hand. They saw the wide pictures of the computer made small, with a tiny surfer, learned the moves with keys they do not have, and read about the phone only near the end.
+
+**The decision:** on an upright screen films and pictures are square and cut close to the surfer. The moves show the buttons under the thumbs, drawn by the game itself. The phone stands right after the main film, on every screen, and the keyboard near the end.
+
+| Before | After |
+|---|---|
+| ![Small wide pictures](assets/art-direction/made-for-the-phone-first/before.webp) | ![Square pictures close to the surfer, and the phone with its three controls](assets/art-direction/made-for-the-phone-first/after.webp) |
+
+### The page is the opening screen of the game
+
+**On the page:** yes.
+
+**The problem:** the game had no page, so there is no picture of before.
+
+**The decision:** the page opens with the cover of the game, and the menu of the cover is the menu of the page. Below it stands one wave of 9.7 without a cut, under the dark blue band of the mark. Everything else follows in the frames, the yellow plates and the letters of the game, in front of the bay at sunset.
+
+![The whole page, from the cover to the last call](assets/art-direction/the-page-is-the-opening-screen-of-the-game/page.webp)

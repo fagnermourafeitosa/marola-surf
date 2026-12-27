@@ -8,13 +8,25 @@ The landing page of **Marola**, a surfing game for the browser where the wave, t
 
 ## State
 
-There is no page yet. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it will be.
+The page is built and not published yet. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it is.
+
+## See it
+
+It needs Node.js and nothing else. `dist/` is written anew each time and is not in git.
+
+```bash
+node build-page.mjs && python3 -m http.server 4173 -d dist
+```
+
+English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. A push to `master` publishes it, once the repository is public and Pages is set to *GitHub Actions*.
 
 ## Where things are
 
 | Folder | What it holds |
 |---|---|
-| [`assets/`](assets) | what the page shows: logo, cover, beaches |
+| [`page/`](page) | the page: its words in both languages (`page-markup.mjs`), its look, its little JavaScript, and the moves as the game teaches them (`moves-of-the-game.json`) |
+| [`build-page.mjs`](build-page.mjs) | writes the page in both languages into `dist/` |
+| [`assets/`](assets) | what the page shows: logo, cover, beaches, films, pictures, the picture of a shared link |
 | [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md) | the design system and the decisions about the look |
 | [`specs/`](specs) | the specifications |
 | [`AGENTS.md`](AGENTS.md) | the rules of the page and of the work |
@@ -23,4 +35,4 @@ There is no page yet. [Specification 001](specs/001-2026-12-26-page-of-the-game.
 
 | ID | Specification | Date | Status |
 |---|---|---|---|
-| 001 | [Page of the Game](specs/001-2026-12-26-page-of-the-game.md) | 2026-12-26 | In Progress |
+| 001 | [Page of the Game](specs/001-2026-12-26-page-of-the-game.md) | 2026-12-26 | Implemented |
