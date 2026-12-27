@@ -3,9 +3,9 @@
 - **Specification ID**: 010
 - **Date**: 2026-12-27
 - **Slug**: he-has-a-temper-of-his-own
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md). This one replaces its decisions 1 and 7: the page now says that he has a temper, and the picture of the four surfers goes.
-- **Art Direction**: none yet. The decision is written when the user approves the look.
+- **Art Direction**: [He has a temper](../docs/ART_DIRECTION.md#he-has-a-temper).
 
 ---
 
@@ -48,10 +48,10 @@ The four surfers react, but nothing says why each one does it. None of them is t
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to see that the surfers have tempers, so that I want to know which one is mine.
-- [ ] 2. As a visitor, I want to understand each temper from its picture, before I read.
-- [ ] 3. As a player, I want the page to leave me something to discover.
-- [ ] 4. As a visitor on a phone, I want the three one below the other, without small letters.
+- [x] 1. As a visitor, I want to see that the surfers have tempers, so that I want to know which one is mine.
+- [x] 2. As a visitor, I want to understand each temper from its picture, before I read.
+- [x] 3. As a player, I want the page to leave me something to discover.
+- [x] 4. As a visitor on a phone, I want the three one below the other, without small letters.
 
 ---
 
@@ -92,12 +92,12 @@ The four surfers react, but nothing says why each one does it. None of them is t
 
 ## Acceptance Criteria
 
-- [ ] 1. The part "Make him yours" opens with the three tempers, each with a picture and one line.
-- [ ] 2. The pictures come from the published game and its own camera, and each shows a reaction of that temper.
-- [ ] 3. The newspaper is the only example of what he does while nobody plays, on the page and in this repository.
-- [ ] 4. Both languages say the same, and each picture has a text that says what is in it.
-- [ ] 5. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
-- [ ] 6. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after.
+- [x] 1. The part "Make him yours" opens with the three tempers, each with a picture and one line.
+- [x] 2. The pictures come from the published game and its own camera, and each shows a reaction of that temper.
+- [x] 3. The newspaper is the only example of what he does while nobody plays, on the page and in this repository.
+- [x] 4. Both languages say the same, and each picture has a text that says what is in it.
+- [x] 5. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
+- [x] 6. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after.
 
 ---
 

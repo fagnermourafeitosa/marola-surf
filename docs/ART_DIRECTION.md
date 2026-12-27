@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The page described what he looks like, and not who he is | [He has a temper](#he-has-a-temper) | [010](../specs/010-2026-12-27-he-has-a-temper-of-his-own.md) |
 | 2026-12-27 | The page showed the old panel of the film, and said that one has to save before one can share | [Sharing takes one press](#sharing-takes-one-press) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
 | 2026-12-27 | The credits were one long line of small letters | [The credits in a panel](#the-credits-in-a-panel) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
 | 2026-12-27 | The page began strongly and then was a catalogue, without a story | [One session in the game](#one-session-in-the-game) | [007](../specs/007-2026-12-27-one-session-in-the-game.md) |
@@ -107,6 +108,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### He has a temper
+
+**On the page:** yes.
+
+**The problem:** "Make him yours" spoke of skin, hair, clothes and body. The surfers of the game are hot-headed, cool or clowns, and the page did not say so. In the picture of four surfers nobody could tell why each one moved as he did.
+
+**The decision:** the temper opens that part, with "He has a temper of his own." in the loud yellow voice. Three surfers stand in frames, each with a reaction that his temper has in the game and one short line: the hot-headed one slaps the water, the cool one opens his hands and shrugs, the clown dances. They sit in the same water under the same light, in clothes that stand out from it. The pictures are cut out of the picture of the game, whose own camera comes close when he reacts. Below them one line tells one thing he does when nobody plays, and leaves the rest to be found. In Portuguese the cool one is "Tranquilo". It replaces the picture of the four surfers, and the rule that the page never says that he has feelings: [He reacts, and his wave travels](#he-reacts-and-his-wave-travels).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Four surfers in one picture, then the words about the body](assets/art-direction/he-has-a-temper/before.webp) | ![Three frames, Hot-headed, Cool and Clown, then the words about the body](assets/art-direction/he-has-a-temper/after.webp) |
+| Phone | ![A square picture of the four](assets/art-direction/he-has-a-temper/before-phone.webp) | ![The three frames one below the other](assets/art-direction/he-has-a-temper/after-phone.webp) |
 
 ### Sharing takes one press
 
@@ -221,6 +235,8 @@ Before there was nothing in this place.
 | The surfers | ![Four surfers standing still](assets/art-direction/he-reacts-and-his-wave-travels/before-surfers.webp) | ![One dances, one holds his head, one looks to heaven, one slaps the water](assets/art-direction/he-reacts-and-his-wave-travels/after-surfers.webp) |
 | The video | none | ![The upright video beside its words](assets/art-direction/he-reacts-and-his-wave-travels/after-video.webp) |
 | The first wave | ![Play and one promise](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![Your first wave is a barrel.](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
+
+The four surfers are gone since then, and the page says that he has a temper: [He has a temper](#he-has-a-temper).
 
 ### Buy me a coffee
 

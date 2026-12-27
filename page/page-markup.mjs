@@ -113,6 +113,12 @@ export function pageMarkup(lang) {
     ],
   ];
 
+  // how he takes it, in the pictures of the reactions that each temper has in the game
+  const TEMPERS = [
+    ['hot-headed', L('Hot-headed', 'Esquentado'), L('Sitting on his board, a surfer with blue hair slaps the water with both hands, and it flies up around him', 'Sentado na prancha, um surfista de cabelo azul bate na água com as duas mãos, e ela voa em volta dele'), L('Loses the wave and takes it out on the water.', 'Perde a onda e desconta na água.')],
+    ['cool', L('Cool', 'Tranquilo'), L('Sitting on his board, a surfer in an orange wetsuit opens his hands and shrugs', 'Sentado na prancha, um surfista de roupa laranja abre as mãos e dá de ombros'), L('Wiped out? He shrugs and waits for the next one.', 'Caiu? Dá de ombros e espera a próxima.')],
+    ['clown', L('Clown', 'Palhaço'), L('Sitting on his board, a heavy surfer with a white beard and a yellow shirt dances with his arms in the air', 'Sentado na prancha, um surfista pesado de barba branca e camiseta amarela dança com os braços no ar'), L('Falls and laughs at himself. When he lands it, he dances.', 'Cai e ri dele mesmo. Acertou, dança.')],
+  ];
   const STANCES = [
     ['regular', 'Regular', L('The surfer on a wave to the right, his chest to us', 'O surfista numa onda para a direita, de peito para nós'), L('Left foot in front. Back to the wall going right, facing it going left.', 'Pé esquerdo na frente. De costas para a parede indo para a direita, de frente indo para a esquerda.')],
     ['goofy', 'Goofy', L('The same wave, his back to us', 'A mesma onda, de costas para nós'), L('Right foot in front, and the other way round: on this same wave he faces the wall.', 'Pé direito na frente, e tudo ao contrário: nesta mesma onda, ele fica de frente para a parede.')],
@@ -288,7 +294,9 @@ export function pageMarkup(lang) {
 
 <section class="surfer" id="surfer">
   <h2>${L('Make him yours', 'O surfista é você')}</h2>
-  <div class="frame wide-picture">${pictureOrSquare('pictures/surfers.webp', L('Four surfers made in the game, sitting on their boards: a heavy one with a white beard dances, a tall one in an orange wetsuit holds his head, one with tattoos lifts his joined hands to heaven, one with blue hair slaps the water', 'Quatro surfistas feitos no jogo, sentados na prancha: um pesado de barba branca dança, um alto de roupa laranja põe as mãos na cabeça, um tatuado junta as mãos para o céu e um de cabelo azul dá um tapa na água'), 1280, 600)}</div>
+  <h3 class="temper-title">${L('He has a temper of his own.', 'Ele tem gênio.')}</h3>
+  <div class="beach-cards tempers">${TEMPERS.map(([slug, name, seen, words]) => `<article class="frame beach">${picture(`pictures/temper-${slug}.webp`, seen, 800, 600)}<h4>${name}</h4><p>${words}</p></article>`).join('')}</div>
+  <p class="lead">${L('Walk away from the game and he finds something to do. Sometimes he pulls a newspaper out of his pocket.', 'E se você largar o jogo, ele arruma o que fazer. Tem hora que puxa um jornal do bolso.')}</p>
   <p class="lead">${L('Skin, hair, beard, clothes, tattoos. And the body is no costume:', 'Pele, cabelo, barba, roupa, tatuagem. E o corpo não é fantasia:')}</p>
   <dl class="builds">
     <div><dt>${L('Heavy', 'Pesado')}</dt><dd>${L('turns slowly, hard to knock over', 'vira devagar, difícil de derrubar')}</dd></div>
