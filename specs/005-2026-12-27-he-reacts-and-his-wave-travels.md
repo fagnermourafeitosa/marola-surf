@@ -83,7 +83,7 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 ### His wave travels
 
 8. **(proposal)** The video on the page is one the game itself has made, by its own button "Share", not a copy of its look. One wave is ridden for it.
-9. **(proposal)** It is an air 360 in front of the Dois Irmãos, at Cacimba do Padre. The film of a barrel could show it from inside, which the user does not want.
+9. **(proposal)** It is an air at Cacimba do Padre, with the Morro do Pico behind. An air 360 was planned, but the wave that was ridden had this one. The film of a barrel could show it from inside, which the user does not want.
 10. **(small choice)** The words that the player writes into it are "Look at this one!" in English and "Olha essa!" in Portuguese. There is one video for each language, since the words of the game in it follow the language of the player.
 11. **(proposal)** It stands upright, 9:16, beside the words on a wide window and below them on a phone. It loads and plays as every film of the page: without sound, only when it comes into view, and still for who asked for less motion.
 12. **(small choice)** The words of this part, after those of today:
@@ -95,13 +95,18 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 ### The first wave
 
 15. **(small choice)** At the top, below "Play", above the promise that is there: "Your first wave is a barrel." / "Sua primeira onda já é um tubo."
-16. **(small choice)** At the end, below "Your wave is coming.": "The first one is a barrel: the game shows you the key and waits for you. Free, in the browser." / "A primeira já é um tubo: o jogo mostra a tecla e espera por você. De graça, no navegador."
-17. **(proposal)** Nothing else in the cover moves: the same surfer, logo and menu.
+16. **(small choice)** At the end, below "Your wave is coming.": "The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser." / "A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador."
+17. **(proposal)** The surfer, the logo and the items of the menu stay as they are.
+
+### What had to move
+
+18. **(small choice)** The button that stops the main film goes to its lower left corner: in the upper right one it covered his mark.
+19. **(small choice)** The menu of the cover stands a little lower, so that the new line has room below "Play".
 
 ### For all of it
 
-18. **(user)** Nothing is published before the user has seen the finished page and said yes.
-19. **(proposal)** Everything is recorded from version 1.7.0, with fewer than 5 more waves.
+20. **(user)** Nothing is published before the user has seen the finished page and said yes.
+21. **(proposal)** Everything is recorded from version 1.7.0, with as few more waves as possible. It took 6.
 
 ---
 
