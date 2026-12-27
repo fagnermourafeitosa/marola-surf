@@ -37,3 +37,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 |---|---|---|---|
 | 001 | [Page of the Game](specs/001-2026-12-26-page-of-the-game.md) | 2026-12-26 | Implemented |
 | 002 | [The Wave Is in Charge](specs/002-2026-12-26-the-wave-is-in-charge.md) | 2026-12-26 | Implemented |
+| 003 | [Nazaré Opens the Page](specs/003-2026-12-27-nazare-opens-the-page.md) | 2026-12-27 | Implemented |
