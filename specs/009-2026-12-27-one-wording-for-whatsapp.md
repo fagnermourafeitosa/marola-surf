@@ -17,7 +17,7 @@ The green button says one thing at the top of a computer, another at the top of 
 
 ## Solution
 
-It says the same everywhere: *Send it on WhatsApp* / *Manda no zap*.
+It says the same everywhere: *WhatsApp it* / *Manda no zap*.
 
 ---
 
@@ -25,7 +25,8 @@ It says the same everywhere: *Send it on WhatsApp* / *Manda no zap*.
 
 1. **(user)** The same language on a computer and on a phone.
 2. **(user)** "Manda no zap" is the better one of the three.
-3. The sign, the green, the link and the sentence that goes with it stay.
+3. **(small choice)** In English "WhatsApp it": "Send it on WhatsApp" does not fit at the top of a phone.
+4. The sign, the green, the link and the sentence that goes with it stay.
 
 ---
 
