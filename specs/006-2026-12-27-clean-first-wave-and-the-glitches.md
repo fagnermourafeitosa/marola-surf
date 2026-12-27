@@ -3,9 +3,9 @@
 - **Specification ID**: 006
 - **Date**: 2026-12-27
 - **Slug**: clean-first-wave-and-the-glitches
-- **Status**: Waiting Approve
+- **Status**: Implemented
 - **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md), which promises the first wave on the page.
-- **Art Direction**: the decisions are written into [`docs/ART_DIRECTION.md`](../docs/ART_DIRECTION.md) when the user approves the page.
+- **Art Direction**: [The whole wave in the film](../docs/ART_DIRECTION.md#the-whole-wave-in-the-film), [The clean first wave on the phone](../docs/ART_DIRECTION.md#the-clean-first-wave-on-the-phone), [A title with a glitch](../docs/ART_DIRECTION.md#a-title-with-a-glitch).
 
 ---
 
@@ -61,7 +61,7 @@ The user also wants a joke on the page that provokes who reads it: more than 200
 - [x] 3. The title answers to a press, with a finger, a mouse and the keyboard, and stands still for who asked for less motion.
 - [x] 4. Both languages on a wide window and on a simulated phone, without an error in the console.
 - [x] 5. The main film shows the whole wave in every move, wide and square, in under 30 seconds and not heavier than the one before.
-- [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after. *Missing: the answer of the user.*
+- [x] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
 
 ---
 

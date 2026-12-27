@@ -61,6 +61,9 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | In the main film every move was so close that one did not see the wave | [The whole wave in the film](#the-whole-wave-in-the-film) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
+| 2026-12-27 | The first wave has a clean screen now, and the phones showed the old one | [The clean first wave on the phone](#the-clean-first-wave-on-the-phone) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
+| 2026-12-27 | Nothing on the page made one curious about what is hidden in the game | [A title with a glitch](#a-title-with-a-glitch) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
 | 2026-12-27 | Nazaré was grey in the main film, and the other films were better to watch | [Nazaré late in the afternoon](#nazaré-late-in-the-afternoon) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
 | 2026-12-27 | One hardly saw that the page can be sent on, and nothing invited to do it | [Send the page to a friend](#send-the-page-to-a-friend) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
 | 2026-12-27 | The page did not show that the surfers react, that a wave can be sent as a video, and that the first wave is guided | [He reacts, and his wave travels](#he-reacts-and-his-wave-travels) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
@@ -73,9 +76,45 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### The whole wave in the film
+
+**On the page:** yes. It replaces the framing of [Nazaré late in the afternoon](#nazaré-late-in-the-afternoon); wave, hour and moves stay.
+
+**The problem:** the lens came so close for every move that only the surfer was in the picture. One saw neither the wave nor the place.
+
+**The decision:** the whole wave is in the picture, from the crest to the foam, with the surfer in it. The film opens and ends with the view from the fort, with the crowd, the lighthouse and the sun. The lens comes a little nearer only for the air 360, and the wave is still around him. The camera never leaves the fort.
+
+| Before | After |
+|---|---|
+| ![The surfer fills the picture, the wave is cut off](assets/art-direction/the-whole-wave-in-the-film/before.webp) | ![The same moment: the wall, the falling crest and the foam, and he goes into the barrel](assets/art-direction/the-whole-wave-in-the-film/after.webp) |
+
+### The clean first wave on the phone
+
+**On the page:** yes.
+
+**The problem:** since version 1.8.0 a new player sees no instruments on his first wave, only one hint at a time. Two of the phones still showed five instruments and the speed.
+
+**The decision:** the two small phones show the first wave as it is now: he paddles, then he is in the barrel. The hint speaks the language of the page. The large phone stays, it shows a wave of who plays already.
+
+| Before | After |
+|---|---|
+| ![Two small phones with instruments in the corners](assets/art-direction/the-clean-first-wave-on-the-phone/before.webp) | ![Two small phones with the sea, the wave and one hint](assets/art-direction/the-clean-first-wave-on-the-phone/after.webp) |
+
+### A title with a glitch
+
+**On the page:** yes.
+
+**The problem:** the game hides things, and nothing on the page made one want to look for them.
+
+**The decision:** a joke before the end of the page dares one to find more than 200 glitches, and names none. The title itself is one: now and then its yellow words break in the teal of the wave and the red of the sunset. Who presses them has found the first. They have no [relief](#relief-on-what-can-be-clicked), so that one finds it by oneself. They stand still for who asked for less motion.
+
+Before there was nothing in this place.
+
+![Find the 200+ glitches scattered all over the game](assets/art-direction/a-title-with-a-glitch/after.webp)
+
 ### Nazaré late in the afternoon
 
-**On the page:** yes. It replaces the main film of [Nazaré opens the page](#nazaré-opens-the-page).
+**On the page:** yes, except how close the lens comes, replaced by [The whole wave in the film](#the-whole-wave-in-the-film). It replaces the main film of [Nazaré opens the page](#nazaré-opens-the-page).
 
 **The problem:** the main film was grey, and had cameras the game does not have. The other films of the page were better to watch. A first trial for this one ended with his celebration, close to us: so close, it shows how weak the model is.
 
