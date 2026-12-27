@@ -115,13 +115,9 @@ export function pageMarkup(lang) {
 
   // how he takes it, in the pictures of the reactions that each temper has in the game
   const TEMPERS = [
-    ['hot-headed', L('Hot-headed', 'Esquentado'), L('Sitting on his board, a surfer with blue hair slaps the water with both hands, and it flies up around him', 'Sentado na prancha, um surfista de cabelo azul bate na água com as duas mãos, e ela voa em volta dele'), L('Loses the wave and takes it out on the water.', 'Perde a onda e desconta na água.')],
-    ['cool', L('Cool', 'Tranquilo'), L('Sitting on his board, a surfer in an orange wetsuit opens his hands and shrugs', 'Sentado na prancha, um surfista de roupa laranja abre as mãos e dá de ombros'), L('Wiped out? He shrugs and waits for the next one.', 'Caiu? Dá de ombros e espera a próxima.')],
-    ['clown', L('Clown', 'Palhaço'), L('Sitting on his board, a heavy surfer with a white beard and a yellow shirt dances with his arms in the air', 'Sentado na prancha, um surfista pesado de barba branca e camiseta amarela dança com os braços no ar'), L('Falls and laughs at himself. When he lands it, he dances.', 'Cai e ri dele mesmo. Acertou, dança.')],
-  ];
-  const STANCES = [
-    ['regular', 'Regular', L('The surfer on a wave to the right, his chest to us', 'O surfista numa onda para a direita, de peito para nós'), L('Left foot in front. Back to the wall going right, facing it going left.', 'Pé esquerdo na frente. De costas para a parede indo para a direita, de frente indo para a esquerda.')],
-    ['goofy', 'Goofy', L('The same wave, his back to us', 'A mesma onda, de costas para nós'), L('Right foot in front, and the other way round: on this same wave he faces the wall.', 'Pé direito na frente, e tudo ao contrário: nesta mesma onda, ele fica de frente para a parede.')],
+    ['hot-headed', L('Hot-headed', 'Esquentado'), L('Sitting on his board, a surfer with blue hair slaps the water with both hands, and it flies up around him', 'Sentado na prancha, um surfista de cabelo azul bate na água com as duas mãos, e ela voa em volta dele')],
+    ['cool', L('Cool', 'Tranquilo'), L('Sitting on his board, a surfer in an orange wetsuit opens his hands and shrugs', 'Sentado na prancha, um surfista de roupa laranja abre as mãos e dá de ombros')],
+    ['clown', L('Clown', 'Palhaço'), L('Sitting on his board, a heavy surfer with a white beard and a yellow shirt dances with his arms in the air', 'Sentado na prancha, um surfista pesado de barba branca e camiseta amarela dança com os braços no ar')],
   ];
   const COUNTRIES = { br: L('Brazil', 'Brasil'), us: L('United States', 'Estados Unidos'), pt: 'Portugal' };
   const BEACHES = [
@@ -294,18 +290,8 @@ export function pageMarkup(lang) {
 
 <section class="surfer" id="surfer">
   <h2>${L('Make him yours', 'O surfista é você')}</h2>
-  <h3 class="temper-title">${L('He has a temper of his own.', 'Ele tem gênio.')}</h3>
-  <div class="beach-cards tempers">${TEMPERS.map(([slug, name, seen, words]) => `<article class="frame beach">${picture(`pictures/temper-${slug}.webp`, seen, 800, 600)}<h4>${name}</h4><p>${words}</p></article>`).join('')}</div>
-  <p class="lead">${L('Walk away from the game and he finds something to do. Sometimes he pulls a newspaper out of his pocket.', 'E se você largar o jogo, ele arruma o que fazer. Tem hora que puxa um jornal do bolso.')}</p>
-  <p class="lead">${L('Skin, hair, beard, clothes, tattoos. And the body is no costume:', 'Pele, cabelo, barba, roupa, tatuagem. E o corpo não é fantasia:')}</p>
-  <dl class="builds">
-    <div><dt>${L('Heavy', 'Pesado')}</dt><dd>${L('turns slowly, hard to knock over', 'vira devagar, difícil de derrubar')}</dd></div>
-    <div><dt>${L('Light', 'Leve')}</dt><dd>${L('quick, and thrown about more', 'rápido, e sacode mais')}</dd></div>
-    <div><dt>${L('Tall', 'Alto')}</dt><dd>${L('strong legs, slow spins', 'perna forte, giro lento')}</dd></div>
-    <div><dt>${L('Short', 'Baixo')}</dt><dd>${L('steady, spins fast', 'firme, gira rápido')}</dd></div>
-  </dl>
-  <p class="lead">${L('Left foot or right foot in front? You choose, and it changes how you face the wave:', 'Pé esquerdo ou direito na frente? Você escolhe, e isso muda como você encara a onda:')}</p>
-  <div class="beach-cards">${STANCES.map(([slug, name, seen, words]) => `<article class="frame beach stance">${picture(`pictures/stance-${slug}.webp`, seen, 1000, 750)}<h3>${name}</h3><p>${words}</p></article>`).join('')}</div>
+  <div class="frame surfer-maker"><picture><source media="(max-width: 700px)" srcset="${asset(`pictures/surfer-maker-${lang}-upright.webp`)}" width="780" height="1400">${picture(`pictures/surfer-maker-${lang}.webp`, L('The screen of the game where you make your surfer: temperament, skin, hair, beard, moustache, shirt, shorts, tattoo, weight and height, and beside it a man with blue hair and yellow shorts on the beach', 'A tela do jogo em que você monta o seu surfista: gênio, pele, cabelo, barba, bigode, camisa, bermuda, tatuagem, peso e altura, e ao lado um homem de cabelo azul e bermuda amarela na praia'), 1600, 900)}</picture></div>
+  <div class="beach-cards tempers">${TEMPERS.map(([slug, name, seen]) => `<article class="frame beach name-only">${picture(`pictures/temper-${slug}.webp`, seen, 800, 600)}<h3>${name}</h3></article>`).join('')}</div>
 </section>
 
 <section class="giant" id="giant">
