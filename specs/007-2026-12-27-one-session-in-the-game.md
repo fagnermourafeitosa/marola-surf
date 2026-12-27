@@ -3,9 +3,9 @@
 - **Specification ID**: 007
 - **Date**: 2026-12-27
 - **Slug**: one-session-in-the-game
-- **Status**: Waiting Approve
+- **Status**: Implemented
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md). This one replaces the order of its decision 6, and the place of the phone in its decision 24. [006 — The Clean First Wave, and the Glitches](006-2026-12-27-clean-first-wave-and-the-glitches.md), on which it is built.
-- **Art Direction**: [The Story](../docs/ART_DIRECTION.md#the-story). The decision with its pictures is written when the user approves the page.
+- **Art Direction**: [One session in the game](../docs/ART_DIRECTION.md#one-session-in-the-game), and [The Story](../docs/ART_DIRECTION.md#the-story).
 
 ---
 
@@ -73,7 +73,7 @@ The page is one session in the game: one wants it, sees that it is different, ma
 - [x] 2. The menu follows the page, and every item goes to its part.
 - [x] 3. The story is in `docs/ART_DIRECTION.md`.
 - [x] 4. Both languages on a wide window and on a simulated phone, without an error in the console.
-- [ ] 5. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after. *Missing: the answer of the user.*
+- [x] 5. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after.
 
 ---
 

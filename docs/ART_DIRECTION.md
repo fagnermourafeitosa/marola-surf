@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The page began strongly and then was a catalogue, without a story | [One session in the game](#one-session-in-the-game) | [007](../specs/007-2026-12-27-one-session-in-the-game.md) |
 | 2026-12-27 | In the main film every move was so close that one did not see the wave | [The whole wave in the film](#the-whole-wave-in-the-film) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
 | 2026-12-27 | The first wave has a clean screen now, and the phones showed the old one | [The clean first wave on the phone](#the-clean-first-wave-on-the-phone) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
 | 2026-12-27 | Nothing on the page made one curious about what is hidden in the game | [A title with a glitch](#a-title-with-a-glitch) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
@@ -104,6 +105,20 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### One session in the game
+
+**On the page:** yes. It replaces the order of [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game), and the place of the phone in [Made for the phone first](#made-for-the-phone-first).
+
+**The problem:** the controls of the phone came before the reason to play, and those of the keyboard near the end. The giant was hidden between a list and a setting. No part answered what the one before had made one ask.
+
+**The decision:** the page goes through one session in the game, in five acts: I want it, it is different, it is mine, my wave, go. What each part is there for stands in [The Story](#the-story). The controls are in one place, and who comes with a phone in the hand sees only those of his thumbs. The menu of the cover follows. Words, films and pictures stay.
+
+The whole page, to be read in columns from left to right:
+
+| Before | After |
+|---|---|
+| ![Cover, Nazaré, phone, no trick button, beaches, surfer, moves, giant, hour, mark, film, keyboard, glitches, the last call](assets/art-direction/one-session-in-the-game/before.webp) | ![Cover, Nazaré, no trick button, phone and keyboard, beaches, hour, surfer, giant, moves, mark, film, glitches, the last call](assets/art-direction/one-session-in-the-game/after.webp) |
 
 ### The whole wave in the film
 
