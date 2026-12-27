@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | Under Play the cover made a promise that is not needed | [A quieter cover](#a-quieter-cover) | [012](../specs/012-2026-12-27-quiet-cover.md) |
 | 2026-12-27 | The man on the cover was not the man who enters the water | [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game) | none: a new picture in the same place |
 | 2026-12-27 | The part about the surfer explained in words what one screen of the game shows | [The maker speaks for itself](#the-maker-speaks-for-itself) | [011](../specs/011-2026-12-27-the-maker-speaks.md) |
 | 2026-12-27 | The page described what he looks like, and not who he is | [He has a temper](#he-has-a-temper) | [010](../specs/010-2026-12-27-he-has-a-temper-of-his-own.md) |
@@ -124,6 +125,19 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### A quieter cover
+
+**On the page:** yes.
+
+**The problem:** under Play stood "Your first wave is a barrel." in the loud voice, between the button and the menu. It is not needed.
+
+**The decision:** the sentence goes. Under Play stands only the quiet line about phone and computer. It replaces the loud promise of [He reacts, and his wave travels](#he-reacts-and-his-wave-travels).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Play, a loud sentence and a quiet one](assets/art-direction/a-quieter-cover/before.webp) | ![Play and one quiet line](assets/art-direction/a-quieter-cover/after.webp) |
+| Phone | ![The loud sentence over his shirt](assets/art-direction/a-quieter-cover/before-phone.webp) | ![Play and one quiet line](assets/art-direction/a-quieter-cover/after-phone.webp) |
 
 ### The maker speaks for itself
 
@@ -268,6 +282,8 @@ Before there was nothing in this place.
 | The first wave | ![Play and one promise](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![Your first wave is a barrel.](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
 
 The four surfers are gone since then, and the page says that he has a temper: [He has a temper](#he-has-a-temper).
+
+The loud promise under Play is gone since then: [A quieter cover](#a-quieter-cover).
 
 ### Buy me a coffee
 
