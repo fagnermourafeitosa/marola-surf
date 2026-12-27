@@ -100,6 +100,7 @@ Each decision says who made it: **(user)**, **(market practice)** with its sourc
 ### The README of the game
 
 23. **(user)** It keeps only the technical part, and links to the page. That change is made in the repository of the game, once the page is published, so that no text is missing in between.
+24. **(user)** Most people come with a phone in the hand, so the page is made for it first. The phone stands right after the main film, on every screen, and no longer near the end. On an upright screen the films and pictures are square and cut close to the surfer, and the moves show the buttons under the thumbs instead of keys. This prevails over the order in decision 6.
 
 ---
 
