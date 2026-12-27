@@ -3,7 +3,7 @@
 - **Specification ID**: 010
 - **Date**: 2026-12-27
 - **Slug**: he-has-a-temper-of-his-own
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md). This one replaces its decisions 1 and 7: the page now says that he has a temper, and the picture of the four surfers goes.
 - **Art Direction**: none yet. The decision is written when the user approves the look.
 
