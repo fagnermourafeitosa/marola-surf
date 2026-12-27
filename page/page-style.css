@@ -110,6 +110,7 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 
 /* ---- why it is different */
 .reasons h2 { max-width: 9em; }
+.reasons h2 em { display: block; margin-top: .18em; color: var(--sun); }
 .reason { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--gap); align-items: center; margin-top: clamp(44px, 6vw, 92px); }
 .reason:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); }
 .reason:nth-of-type(even) .clip { order: 1; }
