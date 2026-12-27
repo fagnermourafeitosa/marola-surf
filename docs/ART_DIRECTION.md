@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The game has the whole screen on a phone now, and the page did not lead there | [The way in on a phone](#the-way-in-on-a-phone) | [014](../specs/014-2026-12-27-way-in-on-a-phone.md) |
 | 2026-12-27 | The green button said three different things | [One wording for WhatsApp](#one-wording-for-whatsapp) | [009](../specs/009-2026-12-27-one-wording-for-whatsapp.md) |
 | 2026-12-27 | At the end a title said what the two buttons under it say already | [Only the buttons at the end](#only-the-buttons-at-the-end) | [013](../specs/013-2026-12-27-only-the-buttons-at-the-end.md) |
 | 2026-12-27 | Under Play the cover made a promise that is not needed | [A quieter cover](#a-quieter-cover) | [012](../specs/012-2026-12-27-quiet-cover.md) |
@@ -127,6 +128,19 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### The way in on a phone
+
+**On the page:** yes.
+
+**The problem:** since version 1.15.0 the game has the whole screen on a phone, by an icon on an iPhone and by the press on Play on an Android. The page said that nothing has to be done, Play stood low on his chest, and the three pictures of a phone were older than the closer camera.
+
+**The decision:** on a phone one large yellow button stands under the name, with the icon of the game: Play, full screen. He moves down and keeps his face. The page shows no steps, because an icon made from here would lead to this page; the game says what each phone needs. The three pictures are new, and the sentence over them says how it goes on an Android and on an iPhone. On a computer and on a tablet the cover stays as it was.
+
+| | Before | After |
+|---|---|---|
+| Cover on a phone | ![Play on his chest](assets/art-direction/the-way-in-on-a-phone/before-phone.webp) | ![A large button with the icon under the name, and his face below it](assets/art-direction/the-way-in-on-a-phone/after-phone.webp) |
+| In your pocket | ![Three phones with a small surfer](assets/art-direction/the-way-in-on-a-phone/before-pocket.webp) | ![Three phones with the wave and the surfer larger](assets/art-direction/the-way-in-on-a-phone/after-pocket.webp) |
 
 ### One wording for WhatsApp
 

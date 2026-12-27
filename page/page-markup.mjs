@@ -231,6 +231,7 @@ export function pageMarkup(lang) {
   <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
   <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
+  <a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
     <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
@@ -258,11 +259,11 @@ export function pageMarkup(lang) {
 
 <section class="phone-page" id="phone">
   <h2>${L('In your pocket', 'No seu bolso')}</h2>
-  <p class="lead">${L('Open the link and you are in the water. No shop, no download. Hold the phone as you like, the game turns itself sideways.', 'Abriu o link, já está na água. Sem loja, sem baixar nada. Segure o celular como quiser, o jogo se deita sozinho.')}</p>
+  <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
   <div class="phones">${[
     ['phone', L('An off the lip on a phone held sideways, with the directions on the left and two buttons on the right', 'Uma batida num celular deitado, com as direções à esquerda e dois botões à direita'), 1688, 780],
     [`first-wave-paddle-${lang}`, L('The first wave on a phone: he paddles, the wave rises behind him, and one hint says what to hold', 'A primeira onda no celular: ele rema, a onda sobe atrás dele, e uma dica diz o que segurar'), 1000, 462],
-    [`first-wave-barrel-${lang}`, L('In the barrel on the first wave, on a phone: 2.8 seconds, and the hint to race out', 'Dentro do tubo na primeira onda, no celular: 2,7 segundos, e a dica de correr para a saída'), 1000, 462],
+    [`first-wave-barrel-${lang}`, L('In the barrel on the first wave, on a phone: 1.8 seconds, and the hint to race out', 'Dentro do tubo na primeira onda, no celular: 1,8 segundo, e a dica de correr para a saída'), 1000, 462],
   ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
   <dl class="thumbs">
     <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>

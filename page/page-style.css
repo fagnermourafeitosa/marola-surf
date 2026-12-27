@@ -108,6 +108,20 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .thumbs .touch-control { width: clamp(64px, 5.6vw, 84px); height: clamp(64px, 5.6vw, 84px); }
 .thumbs .touch-control + .touch-control { margin-left: -.2em; }
 .for-thumbs { display: none; }
+/* On a phone this is the way in, large, with the icon of the game. The game itself says what each phone needs for the whole screen: the icon has to be made there, from here it would lead to this page. A tablet plays as a computer does */
+.phone-entry { display: none; }
+@media (pointer: coarse) and (max-width: 600px), (pointer: coarse) and (max-height: 600px) {
+  .cover-menu :is(.cover-play, .cover-promise) { display: none; }
+  .phone-entry { position: absolute; left: 3.2vw; top: calc(4svh + min(42vw, 74svh) * .44 + 16px); display: flex; align-items: center; gap: 14px; width: min(93.6vw, 440px); padding: 9px 12px; background: var(--sun); color: var(--ink); font: italic 800 3.9rem/.86 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; box-shadow: 0 8px 26px rgb(18 6 13 / .6); animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
+  .phone-entry:is(:active, :focus-visible) { background: var(--cream); outline: 0; }
+  .phone-entry img { width: 78px; height: 78px; border-radius: 23%; box-shadow: 0 3px 10px rgb(18 6 13 / .45); }
+  .phone-entry small { display: block; font-size: 1.55rem; line-height: 1; }
+}
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  /* the menu lies below the first screen there, and the way in must not */
+  .phone-entry { top: auto; bottom: calc(max(100svh, 520px) - min(100svh, 390px) + 10px); width: 400px; }
+}
+
 @media (pointer: coarse) {
   .for-keys, .cover-menu a[href="#controls"] { display: none; }
   .for-thumbs { display: contents; }
@@ -373,6 +387,12 @@ main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { 
   .cover-logo { width: 80vw; left: 5vw; top: calc(3svh + 48px); }
   .cover-menu { left: 6vw; }
   .cover-corner { right: 5vw; top: 14px; }
+}
+@media (max-aspect-ratio: 1/1) and (pointer: coarse) and (max-width: 600px) {
+  /* under the logo the way in, and under it his face */
+  .cover { --entry-top: calc(3svh + 58px + 35vw); }
+  .phone-entry { left: 0; right: 0; top: var(--entry-top); margin: 0 auto; }
+  .cover-surfer { bottom: auto; top: calc(var(--entry-top) + 112px - var(--tall) * .05); }
 }
 @media (max-aspect-ratio: 1/1) and (pointer: coarse) {
   .cover-menu a:not(.cover-play) { font-size: max(21px, calc(4.6 * var(--v))); line-height: 1.5; }

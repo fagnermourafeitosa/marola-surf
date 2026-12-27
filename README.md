@@ -48,3 +48,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 011 | [The Maker Speaks for Itself](specs/011-2026-12-27-the-maker-speaks.md) | 2026-12-27 | Implemented |
 | 012 | [A Quieter Cover](specs/012-2026-12-27-quiet-cover.md) | 2026-12-27 | Implemented |
 | 013 | [Only the Buttons at the End](specs/013-2026-12-27-only-the-buttons-at-the-end.md) | 2026-12-27 | Implemented |
+| 014 | [The Way In on a Phone](specs/014-2026-12-27-way-in-on-a-phone.md) | 2026-12-27 | Implemented |
