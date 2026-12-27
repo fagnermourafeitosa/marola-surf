@@ -67,11 +67,11 @@ The four surfers react, but nothing says why each one does it. None of them is t
    |---|---|---|
    | Line above | He has a temper of his own. | Ele tem gênio. |
    | Hot-headed / Esquentado | loses the wave and takes it out on the water. | perde a onda e desconta na água. |
-   | Cool / Frio | wiped out? He shrugs and waits for the next one. | caiu? Dá de ombros e espera a próxima. |
+   | Cool / Tranquilo | wiped out? He shrugs and waits for the next one. | caiu? Dá de ombros e espera a próxima. |
    | Clown / Palhaço | falls and laughs at himself. When he lands it, he dances. | cai e ri dele mesmo. Acertou, dança. |
    | Line below | Walk away from the game and he finds something to do. Sometimes he pulls a newspaper out of his pocket. | E se você largar o jogo, ele arruma o que fazer. Tem hora que puxa um jornal do bolso. |
 
-6. **(small choice)** The names of the three are those of the game. "Walk away from the game", not "from the keyboard": on a phone there is none.
+6. **(user)** "Tranquilo", also where the game says "Frio": it is the better word. **(small choice)** "Walk away from the game", not "from the keyboard": on a phone there is none.
 7. **(proposal)** Three pictures from the published game, the same light, sea and size: the hot-headed one slaps the water, the cool one shrugs, the clown dances. Three different surfers, so that the picture still shows how different they can look.
 8. **(proposal)** They are taken with the camera that the game itself uses when he reacts. No camera is invented.
 9. **(proposal)** They stand in the same frames as the two stances further down: side by side on a wide window, one below the other on a phone.
