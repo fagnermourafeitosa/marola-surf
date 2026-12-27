@@ -6,6 +6,35 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 **Whoever opens the page is already in the game.** It looks like its opening screen, and it wants to be played and sent on. A picture that does not make one want to surf does not belong here.
 
+## The Story
+
+**The page is one session in the game.** Who scrolls goes through it in the order of a player: he wants it, sees that it is different, makes it his own, rides a wave, and goes. Every part has one job, and makes one ask what the next one answers.
+
+| Act | Part | Its job | What the visitor feels |
+|---|---|---|---|
+| **I want it** | 1. Cover | what it is, and *Play* | It is free and opens now |
+| | 2. Nazaré | the most beautiful wave we have, without an explanation | Look at that |
+| **It is different** | 3. There is no trick button | the one thing no other game has | I have never seen a game like this |
+| | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard | I can do it |
+| **It is mine** | 5. Pick your beach | the places | I want to surf there |
+| | 6. Choose the hour | their light | Like this |
+| | 7. Make him yours | the surfer | This is me |
+| **My wave** | 8. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
+| | 9. Moves | what can be done on it | What do I do now? |
+| | 10. Then the mark falls | what it was worth | Was it good? |
+| | 11. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
+| **Go** | 12. The glitches | a dare | Now I am curious |
+| | 13. Your wave is coming | *Play*, or send the page to a friend | Go |
+
+Rules:
+
+* **First what makes one want it, then how it works.** No instruction stands before the reason to play.
+* **The strongest stands at the top.** Many leave after two or three parts: these alone must be enough to press *Play*.
+* **A great picture after every stretch of reading.** Nazaré, the beaches and the giant carry the rest.
+* **One subject, one place.** What belongs together is not told in two parts of the page.
+* **A new part says its act, its job and what it makes one feel,** and gets its row here. When it has none, it does not come in.
+* **The menu of the cover follows the order of the page.**
+
 ## Design System
 
 It is the one of the menu of the game. The page has no colours or letters of its own.

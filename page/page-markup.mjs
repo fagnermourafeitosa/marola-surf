@@ -65,14 +65,15 @@ export function pageMarkup(lang) {
   const invitation = L('Look at this surfing game, it runs right in the browser. Your first wave is a barrel:', 'Olha esse jogo de surfe, roda direto no navegador. Sua primeira onda já é um tubo:'),
     whatsApp = (look, words) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(`${invitation} ${address}`)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
 
+  // in the order of the page
   const MENU = [
     ['phone', L('On your phone', 'No celular')],
+    ['controls', L('Controls', 'Controles')],
     ['beaches', L('Beaches', 'Praias')],
     ['surfer', L('Surfer', 'Surfista')],
-    ['moves', L('Moves', 'Manobras')],
     ['giant', L('The giant', 'A gigante')],
+    ['moves', L('Moves', 'Manobras')],
     ['mark', L('Your mark', 'Sua nota')],
-    ['controls', L('Controls', 'Controles')],
   ];
 
   const REASONS = [
@@ -242,6 +243,11 @@ export function pageMarkup(lang) {
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 
+<section class="reasons" id="why">
+  <h2>${L('There is no trick button.', 'Não existe botão de manobra.')} <em>${L('The wave is in charge.', 'Quem manda é a onda.')}</em></h2>
+  ${REASONS.map(([film, head, words, seen]) => `<article class="reason">${clip(film, seen, 'framed')}<div><h3>${head}</h3><p>${words}</p></div></article>`).join('\n  ')}
+</section>
+
 <section class="phone-page" id="phone">
   <h2>${L('In your pocket', 'No seu bolso')}</h2>
   <p class="lead">${L('Open the link and you are in the water. No shop, no download. Hold the phone as you like, the game turns itself sideways.', 'Abriu o link, já está na água. Sem loja, sem baixar nada. Segure o celular como quiser, o jogo se deita sozinho.')}</p>
@@ -255,17 +261,22 @@ export function pageMarkup(lang) {
     <div><dt>${touchControl('big-button-paddle')}${touchControl('big-button-wave')}${L('Big button', 'Botão grande')}</dt><dd>${L('hold to paddle, let go to stand up; on the wave, crouch and push', 'segure para remar, solte para ficar em pé; na onda, agache e dê impulso')}</dd></div>
     <div><dt>${touchControl('hand-button')}${L('The hand', 'A mão')}</dt><dd>${L('brakes in the water, to wait for the barrel', 'freia na água, para esperar o tubo')}</dd></div>
   </dl>
+  <div class="keyboard for-keys" id="controls">
+    <h3>${L('And with a keyboard', 'E no teclado')}</h3>
+    <div class="frame key-table">${KEYS.map(([where, rows]) => `<div><h3 class="strip">${where}</h3><dl>${rows.map(([keys, words]) => `<div><dt>${keys}</dt><dd>${words}</dd></div>`).join('')}</dl></div>`).join('')}</div>
+  </div>
   ${play(L('Play now', 'Jogar agora'), 'large')}
-</section>
-
-<section class="reasons" id="why">
-  <h2>${L('There is no trick button.', 'Não existe botão de manobra.')} <em>${L('The wave is in charge.', 'Quem manda é a onda.')}</em></h2>
-  ${REASONS.map(([film, head, words, seen]) => `<article class="reason">${clip(film, seen, 'framed')}<div><h3>${head}</h3><p>${words}</p></div></article>`).join('\n  ')}
 </section>
 
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
   <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+</section>
+
+<section class="skies" id="sky">
+  <h2>${L('Choose the hour', 'Escolha a hora')}</h2>
+  <div class="frame sky-view">${SKIES.map(([name, words], i) => `<img src="${asset(`pictures/sky-${name}.webp`)}" alt="${words}" width="960" height="540" loading="lazy" decoding="async" data-sky="${name}"${name === 'sunset' ? '' : ' hidden'}>`).join('')}</div>
+  <div class="sky-choice" role="group" aria-label="${L('Hour and weather', 'Hora e tempo')}">${SKIES.map(([name, words]) => `<button type="button" data-pick-sky="${name}" aria-pressed="${name === 'sunset'}">${words}</button>`).join('')}</div>
 </section>
 
 <section class="surfer" id="surfer">
@@ -282,15 +293,6 @@ export function pageMarkup(lang) {
   <div class="beach-cards">${STANCES.map(([slug, name, seen, words]) => `<article class="frame beach stance">${picture(`pictures/stance-${slug}.webp`, seen, 1000, 750)}<h3>${name}</h3><p>${words}</p></article>`).join('')}</div>
 </section>
 
-<section class="moves" id="moves">
-  <h2>${L('Moves', 'Manobras')}</h2>
-  <p class="lead">${L('Eleven of them, and none has its own button. In the game you can watch each one and practise it, step by step.', 'São onze, e nenhuma tem botão próprio. No jogo você vê cada uma e treina passo a passo.')}</p>
-  <div class="moves-page">
-    <div class="frame move-list" role="tablist" aria-label="${L('Moves', 'Manobras')}">${moves.map((move, i) => `<button type="button" role="tab" id="pick-${move.id}" aria-controls="move-${move.id}" aria-selected="${move.id === first}"${move.id === first ? '' : ' tabindex="-1"'}><i>${i + 1}</i>${move.name}</button>`).join('')}</div>
-    <div class="frame move-sheets">${moves.map(sheet).join('\n')}</div>
-  </div>
-</section>
-
 <section class="giant" id="giant">
   ${clip('giant', L('A surfer drops down a wall of water several times his height', 'Um surfista desce uma parede de água várias vezes maior que ele'), 'behind')}
   <div class="giant-words">
@@ -300,10 +302,13 @@ export function pageMarkup(lang) {
   </div>
 </section>
 
-<section class="skies" id="sky">
-  <h2>${L('Choose the hour', 'Escolha a hora')}</h2>
-  <div class="frame sky-view">${SKIES.map(([name, words], i) => `<img src="${asset(`pictures/sky-${name}.webp`)}" alt="${words}" width="960" height="540" loading="lazy" decoding="async" data-sky="${name}"${name === 'sunset' ? '' : ' hidden'}>`).join('')}</div>
-  <div class="sky-choice" role="group" aria-label="${L('Hour and weather', 'Hora e tempo')}">${SKIES.map(([name, words]) => `<button type="button" data-pick-sky="${name}" aria-pressed="${name === 'sunset'}">${words}</button>`).join('')}</div>
+<section class="moves" id="moves">
+  <h2>${L('Moves', 'Manobras')}</h2>
+  <p class="lead">${L('Eleven of them, and none has its own button. In the game you can watch each one and practise it, step by step.', 'São onze, e nenhuma tem botão próprio. No jogo você vê cada uma e treina passo a passo.')}</p>
+  <div class="moves-page">
+    <div class="frame move-list" role="tablist" aria-label="${L('Moves', 'Manobras')}">${moves.map((move, i) => `<button type="button" role="tab" id="pick-${move.id}" aria-controls="move-${move.id}" aria-selected="${move.id === first}"${move.id === first ? '' : ' tabindex="-1"'}><i>${i + 1}</i>${move.name}</button>`).join('')}</div>
+    <div class="frame move-sheets">${moves.map(sheet).join('\n')}</div>
+  </div>
 </section>
 
 <section class="mark" id="mark">
@@ -329,11 +334,6 @@ export function pageMarkup(lang) {
     <div><h3>${L('Send your wave', 'Mande a sua onda')}</h3>
     <p class="lead">${L('Save the move and the game makes an upright video of it, with sound and with your words. Then it is yours to send.', 'Salve a manobra e o jogo faz um vídeo dela, em pé, com som e com as suas palavras. Aí é só mandar.')}</p></div>
   </div>
-</section>
-
-<section class="controls" id="controls">
-  <h2>${L('And with a keyboard', 'E no teclado')}</h2>
-  <div class="frame key-table">${KEYS.map(([where, rows]) => `<div><h3 class="strip">${where}</h3><dl>${rows.map(([keys, words]) => `<div><dt>${keys}</dt><dd>${words}</dd></div>`).join('')}</dl></div>`).join('')}</div>
 </section>
 
 <section class="glitches">
