@@ -40,3 +40,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 003 | [Nazaré Opens the Page](specs/003-2026-12-27-nazare-opens-the-page.md) | 2026-12-27 | Implemented |
 | 004 | [Buy Me a Coffee](specs/004-2026-12-27-buy-me-a-coffee.md) | 2026-12-27 | Implemented |
 | 005 | [He Reacts, and His Wave Travels](specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) | 2026-12-27 | Implemented |
+| 006 | [The Clean First Wave, and the Glitches](specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) | 2026-12-27 | In Progress |

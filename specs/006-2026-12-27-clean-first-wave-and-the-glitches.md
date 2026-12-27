@@ -1,0 +1,68 @@
+# Specification: The Clean First Wave, and the Glitches
+
+- **Specification ID**: 006
+- **Date**: 2026-12-27
+- **Slug**: clean-first-wave-and-the-glitches
+- **Status**: In Progress
+- **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md), which promises the first wave on the page.
+- **Art Direction**: the decisions are written into [`docs/ART_DIRECTION.md`](../docs/ART_DIRECTION.md) when the user approves the page.
+
+---
+
+## Context & Background
+
+Since version 1.8.0 the first wave of a new player has a clean screen: nothing in the corners, and one hint at a time. The part "In your pocket" shows paddling and the barrel on a phone with the screen of before.
+
+The user also wants a joke on the page that provokes who reads it: more than 200 glitches, spread all over the game.
+
+---
+
+## Problem Statement
+
+1. Two pictures of the phone show five instruments and a speed that a new player does not see on his first wave.
+2. Nothing on the page makes one curious about what is hidden in the game.
+
+---
+
+## Solution
+
+1. The two pictures are taken again, on the first wave of the published game.
+2. A small part before the end of the page dares the visitor to find the glitches, and does not say what they are.
+
+---
+
+## User Stories
+
+- [ ] 1. As a visitor on a phone, I want to see the screen I will get when I press "Play".
+- [ ] 2. As a visitor, I want to laugh, and to want to find what is hidden.
+
+---
+
+## Implementation Decisions
+
+1. **(user)** The page shows the first wave as it looks now.
+2. **(proposal)** Paddling comes first and the barrel second, as they do on the wave. The large picture stays: it is a wave of who plays already, with all instruments, and that has not changed.
+3. **(proposal)** The hint in the picture speaks the language of the page, so there is one picture for each.
+4. **(user)** The joke: "find the more than 200 glitches scattered all over the game". It does not reveal them.
+5. **(small choice)** The words:
+   - *English*: "Find the 200+ glitches scattered all over the game." "Some are secrets. Some are plain bugs. The fun is telling which is which."
+   - *Portuguese*: "Descubra os mais de 200 glitches espalhados pelo jogo." "Uns são segredo. Outros são erro mesmo. A graça é descobrir qual é qual."
+6. **(proposal)** The title itself has a glitch: now and then it breaks in the colours of the sunset and of the wave. Who presses it finds the first one: "That was an easy one. More than 199 to go." / "Esse foi fácil. Faltam mais de 199." It does not look like a button, so that it is found. It stands still for who asked for less motion.
+7. **(proposal)** No secret of the game is named, shown or hinted at. The number is a joke, nobody has counted.
+
+---
+
+## Acceptance Criteria
+
+- [ ] 1. The two pictures come from the first wave of the published game, in the language of the page.
+- [ ] 2. The part about the glitches is on both pages, and names no secret.
+- [ ] 3. The title answers to a press, with a finger, a mouse and the keyboard, and stands still for who asked for less motion.
+- [ ] 4. Both languages on a wide window and on a simulated phone, without an error in the console.
+- [ ] 5. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
+
+---
+
+## Out of Scope
+
+- A change of the game.
+- A list or a counter of the glitches one has found.
