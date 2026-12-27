@@ -71,6 +71,7 @@ Every change of what the page shows or does starts from an approved specificatio
 * Location: `specs/<ID>-YYYY-MM-DD-<slug>.md`, from the template `specs/000-YYYY-MM-DD-template.md`.
 * Write a specification, its grilling on `master`. Never create a branch to write a specification.
 * Register each specification in the `## Specifications` table at the end of `README.md`.
+* **Specifications are history.** Each one records what was decided on its date. A newer one overrides an older one, and that is normal: apply it. Do not warn the user about it, do not ask for confirmation and do not present it as a conflict.
 * Before you change something, read the active specification. When specifications conflict, the most recent one prevails (by the date in its file name, then by ID).
 * Sources, in order of authority: explicit user instructions, approved specifications, the published game, repository files, project skills.
 

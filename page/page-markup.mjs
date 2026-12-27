@@ -113,9 +113,11 @@ export function pageMarkup(lang) {
     ],
   ];
 
-  const STANCES = [
-    ['regular', 'Regular', L('The surfer on a wave to the right, his chest to us', 'O surfista numa onda para a direita, de peito para nós'), L('Left foot in front. Back to the wall going right, facing it going left.', 'Pé esquerdo na frente. De costas para a parede indo para a direita, de frente indo para a esquerda.')],
-    ['goofy', 'Goofy', L('The same wave, his back to us', 'A mesma onda, de costas para nós'), L('Right foot in front, and the other way round: on this same wave he faces the wall.', 'Pé direito na frente, e tudo ao contrário: nesta mesma onda, ele fica de frente para a parede.')],
+  // how he takes it, in the pictures of the reactions that each temper has in the game
+  const TEMPERS = [
+    ['hot-headed', L('Hot-headed', 'Esquentado'), L('Sitting on his board, a surfer with blue hair slaps the water with both hands, and it flies up around him', 'Sentado na prancha, um surfista de cabelo azul bate na água com as duas mãos, e ela voa em volta dele')],
+    ['cool', L('Cool', 'Tranquilo'), L('Sitting on his board, a surfer in an orange wetsuit opens his hands and shrugs', 'Sentado na prancha, um surfista de roupa laranja abre as mãos e dá de ombros')],
+    ['clown', L('Clown', 'Palhaço'), L('Sitting on his board, a heavy surfer with a white beard and a yellow shirt dances with his arms in the air', 'Sentado na prancha, um surfista pesado de barba branca e camiseta amarela dança com os braços no ar')],
   ];
   const COUNTRIES = { br: L('Brazil', 'Brasil'), us: L('United States', 'Estados Unidos'), pt: 'Portugal' };
   const BEACHES = [
@@ -231,7 +233,6 @@ export function pageMarkup(lang) {
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
-    <strong class="cover-promise first-wave">${L('Your first wave is a barrel.', 'Sua primeira onda já é um tubo.')}</strong>
     <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
   </nav>
@@ -288,16 +289,8 @@ export function pageMarkup(lang) {
 
 <section class="surfer" id="surfer">
   <h2>${L('Make him yours', 'O surfista é você')}</h2>
-  <div class="frame wide-picture">${pictureOrSquare('pictures/surfers.webp', L('Four surfers made in the game, sitting on their boards: a heavy one with a white beard dances, a tall one in an orange wetsuit holds his head, one with tattoos lifts his joined hands to heaven, one with blue hair slaps the water', 'Quatro surfistas feitos no jogo, sentados na prancha: um pesado de barba branca dança, um alto de roupa laranja põe as mãos na cabeça, um tatuado junta as mãos para o céu e um de cabelo azul dá um tapa na água'), 1280, 600)}</div>
-  <p class="lead">${L('Skin, hair, beard, clothes, tattoos. And the body is no costume:', 'Pele, cabelo, barba, roupa, tatuagem. E o corpo não é fantasia:')}</p>
-  <dl class="builds">
-    <div><dt>${L('Heavy', 'Pesado')}</dt><dd>${L('turns slowly, hard to knock over', 'vira devagar, difícil de derrubar')}</dd></div>
-    <div><dt>${L('Light', 'Leve')}</dt><dd>${L('quick, and thrown about more', 'rápido, e sacode mais')}</dd></div>
-    <div><dt>${L('Tall', 'Alto')}</dt><dd>${L('strong legs, slow spins', 'perna forte, giro lento')}</dd></div>
-    <div><dt>${L('Short', 'Baixo')}</dt><dd>${L('steady, spins fast', 'firme, gira rápido')}</dd></div>
-  </dl>
-  <p class="lead">${L('Left foot or right foot in front? You choose, and it changes how you face the wave:', 'Pé esquerdo ou direito na frente? Você escolhe, e isso muda como você encara a onda:')}</p>
-  <div class="beach-cards">${STANCES.map(([slug, name, seen, words]) => `<article class="frame beach stance">${picture(`pictures/stance-${slug}.webp`, seen, 1000, 750)}<h3>${name}</h3><p>${words}</p></article>`).join('')}</div>
+  <div class="frame surfer-maker"><picture><source media="(max-width: 700px)" srcset="${asset(`pictures/surfer-maker-${lang}-upright.webp`)}" width="780" height="1400">${picture(`pictures/surfer-maker-${lang}.webp`, L('The screen of the game where you make your surfer: temperament, skin, hair, beard, moustache, shirt, shorts, tattoo, weight and height, and beside it a man with blue hair and yellow shorts on the beach', 'A tela do jogo em que você monta o seu surfista: gênio, pele, cabelo, barba, bigode, camisa, bermuda, tatuagem, peso e altura, e ao lado um homem de cabelo azul e bermuda amarela na praia'), 1600, 900)}</picture></div>
+  <div class="beach-cards tempers">${TEMPERS.map(([slug, name, seen]) => `<article class="frame beach name-only">${picture(`pictures/temper-${slug}.webp`, seen, 800, 600)}<h3>${name}</h3></article>`).join('')}</div>
 </section>
 
 <section class="giant" id="giant">
@@ -345,7 +338,7 @@ export function pageMarkup(lang) {
 
 <section class="glitches">
   <h2>${L('Find the', 'Descubra os')} <button type="button" data-glitch="${L('200+ glitches', 'mais de 200 glitches')}" data-found="${L('That was an easy one. More than 199 to go.', 'Esse foi fácil. Faltam mais de 199.')}">${L('200+ glitches', 'mais de 200 glitches')}</button> ${L('scattered all over the game.', 'espalhados pelo jogo.')}</h2>
-  <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erro mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
+  <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erros mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
 </section>
 
 <section class="last-call">
@@ -353,7 +346,6 @@ export function pageMarkup(lang) {
   <p>${L('The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser.', 'A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador.')}</p>
   ${play(L('Play', 'Jogar'), 'huge')}
   <div class="send-page">
-    <h3>${L('Better with a friend.', 'Com amigo é melhor.')}</h3>
     ${whatsApp('plate', L('WhatsApp it', 'Manda no zap'))}
     <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share the link', 'Compartilhar o link')}</button>
   </div>

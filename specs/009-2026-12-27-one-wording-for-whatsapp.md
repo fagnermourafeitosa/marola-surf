@@ -3,7 +3,8 @@
 - **Specification ID**: 009
 - **Date**: 2026-12-27
 - **Slug**: one-wording-for-whatsapp
-- **Status**: Waiting Approve
+- **Status**: Implemented
+- **Art Direction**: [One wording for WhatsApp](../docs/ART_DIRECTION.md#one-wording-for-whatsapp).
 - **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md), which brought the green button. This one replaces its words at the top.
 - **Art Direction**: written when the user approves the page.
 
@@ -34,7 +35,7 @@ It says the same everywhere: *WhatsApp it* / *Manda no zap*.
 
 - [x] 1. The button has the same words at the top and at the end, on a computer and on a phone, in both languages.
 - [x] 2. The top fits on a phone 360 wide, without an error in the console.
-- [ ] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after. *Missing: the answer of the user.*
+- [x] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after.
 
 ---
 

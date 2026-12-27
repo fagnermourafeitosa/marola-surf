@@ -90,6 +90,12 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The green button said three different things | [One wording for WhatsApp](#one-wording-for-whatsapp) | [009](../specs/009-2026-12-27-one-wording-for-whatsapp.md) |
+| 2026-12-27 | At the end a title said what the two buttons under it say already | [Only the buttons at the end](#only-the-buttons-at-the-end) | [013](../specs/013-2026-12-27-only-the-buttons-at-the-end.md) |
+| 2026-12-27 | Under Play the cover made a promise that is not needed | [A quieter cover](#a-quieter-cover) | [012](../specs/012-2026-12-27-quiet-cover.md) |
+| 2026-12-27 | The man on the cover was not the man who enters the water | [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game) | none: a new picture in the same place |
+| 2026-12-27 | The part about the surfer explained in words what one screen of the game shows | [The maker speaks for itself](#the-maker-speaks-for-itself) | [011](../specs/011-2026-12-27-the-maker-speaks.md) |
+| 2026-12-27 | The page described what he looks like, and not who he is | [He has a temper](#he-has-a-temper) | [010](../specs/010-2026-12-27-he-has-a-temper-of-his-own.md) |
 | 2026-12-27 | The page showed the old panel of the film, and said that one has to save before one can share | [Sharing takes one press](#sharing-takes-one-press) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
 | 2026-12-27 | The credits were one long line of small letters | [The credits in a panel](#the-credits-in-a-panel) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
 | 2026-12-27 | The page began strongly and then was a catalogue, without a story | [One session in the game](#one-session-in-the-game) | [007](../specs/007-2026-12-27-one-session-in-the-game.md) |
@@ -107,6 +113,87 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The man on the cover is the man of the game
+
+**On the page:** yes.
+
+**The problem:** the man on the cover was not the man who enters the water. Who pressed *Play* met somebody else on the wave.
+
+**The decision:** the drawing now shows the surfer the game begins with: light brown skin, messy reddish-brown hair and a red shirt with white piping. The 3D surfer of the game stays as he is. Pose, board, size and place are the same, so nothing else on the cover moved. The picture of a shared link has the same man, in both languages. The page keeps its own copy of the drawing.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
+| Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
+| Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### One wording for WhatsApp
+
+**On the page:** yes.
+
+**The problem:** the green button said one thing at the top of a computer, another at the top of a phone and a third at the end of the page.
+
+**The decision:** it says the same everywhere, "WhatsApp it" / "Manda no zap". The sign and the green stay as in [Send the page to a friend](#send-the-page-to-a-friend).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Tell a friend on WhatsApp](assets/art-direction/one-wording-for-whatsapp/before.webp) | ![WhatsApp it](assets/art-direction/one-wording-for-whatsapp/after.webp) |
+| Phone | ![WhatsApp](assets/art-direction/one-wording-for-whatsapp/before-phone.webp) | ![WhatsApp it](assets/art-direction/one-wording-for-whatsapp/after-phone.webp) |
+
+### Only the buttons at the end
+
+**On the page:** yes.
+
+**The problem:** under the last Play the title "Better with a friend." stood over the two buttons that send the page. The buttons say it already.
+
+**The decision:** the title goes. Under the yellow line stand only the green button and the one for the link. It replaces the title of [Send the page to a friend](#send-the-page-to-a-friend).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![A title over two buttons](assets/art-direction/only-the-buttons-at-the-end/before.webp) | ![Two buttons under the yellow line](assets/art-direction/only-the-buttons-at-the-end/after.webp) |
+| Phone | ![A title over two buttons](assets/art-direction/only-the-buttons-at-the-end/before-phone.webp) | ![Two buttons under the yellow line](assets/art-direction/only-the-buttons-at-the-end/after-phone.webp) |
+
+### A quieter cover
+
+**On the page:** yes.
+
+**The problem:** under Play stood "Your first wave is a barrel." in the loud voice, between the button and the menu. It is not needed.
+
+**The decision:** the sentence goes. Under Play stands only the quiet line about phone and computer. It replaces the loud promise of [He reacts, and his wave travels](#he-reacts-and-his-wave-travels).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Play, a loud sentence and a quiet one](assets/art-direction/a-quieter-cover/before.webp) | ![Play and one quiet line](assets/art-direction/a-quieter-cover/after.webp) |
+| Phone | ![The loud sentence over his shirt](assets/art-direction/a-quieter-cover/before-phone.webp) | ![Play and one quiet line](assets/art-direction/a-quieter-cover/after-phone.webp) |
+
+### The maker speaks for itself
+
+**On the page:** yes.
+
+**The problem:** "Make him yours" was full of explanations: temper, body, weight, height and the front foot, each with its sentence. The screen of the game where one chooses all of it was not there.
+
+**The decision:** that screen opens the part, large, in the language of the page, and on an upright phone in its upright form. Below it stand the three tempers with nothing but their names. Everything else is gone: the sentences, the four bodies, Regular and Goofy. It replaces the words of [He has a temper](#he-has-a-temper) and the two stances of [Regular, goofy and the pigdog](#regular-goofy-and-the-pigdog).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Three tempers with their sentences, four bodies, two stances](assets/art-direction/the-maker-speaks/before.webp) | ![The screen where one makes the surfer, and three pictures with a name](assets/art-direction/the-maker-speaks/after.webp) |
+| Phone | ![A long column of pictures and sentences](assets/art-direction/the-maker-speaks/before-phone.webp) | ![The upright screen of the game, and three pictures with a name](assets/art-direction/the-maker-speaks/after-phone.webp) |
+
+### He has a temper
+
+**On the page:** yes.
+
+**The problem:** "Make him yours" spoke of skin, hair, clothes and body. The surfers of the game are hot-headed, cool or clowns, and the page did not say so. In the picture of four surfers nobody could tell why each one moved as he did.
+
+**The decision:** the temper opens that part, with "He has a temper of his own." in the loud yellow voice. Three surfers stand in frames, each with a reaction that his temper has in the game and one short line: the hot-headed one slaps the water, the cool one opens his hands and shrugs, the clown dances. They sit in the same water under the same light, in clothes that stand out from it. The pictures are cut out of the picture of the game, whose own camera comes close when he reacts. Below them one line tells one thing he does when nobody plays, and leaves the rest to be found. In Portuguese the cool one is "Tranquilo". It replaces the picture of the four surfers, and the rule that the page never says that he has feelings: [He reacts, and his wave travels](#he-reacts-and-his-wave-travels).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Four surfers in one picture, then the words about the body](assets/art-direction/he-has-a-temper/before.webp) | ![Three frames, Hot-headed, Cool and Clown, then the words about the body](assets/art-direction/he-has-a-temper/after.webp) |
+| Phone | ![A square picture of the four](assets/art-direction/he-has-a-temper/before-phone.webp) | ![The three frames one below the other](assets/art-direction/he-has-a-temper/after-phone.webp) |
+
+The words are gone since then: [The maker speaks for itself](#the-maker-speaks-for-itself). The three pictures stay.
 
 ### Sharing takes one press
 
@@ -208,6 +295,8 @@ Before there was nothing in this place.
 | The top | ![A small Share in the corner](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![The green button beside the coffee](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
 | The end | ![A small button under Play](assets/art-direction/send-the-page-to-a-friend/before-end.webp) | ![A yellow line, the title and the green button](assets/art-direction/send-the-page-to-a-friend/after-end.webp) |
 
+The title over the buttons is gone since then: [Only the buttons at the end](#only-the-buttons-at-the-end).
+
 ### He reacts, and his wave travels
 
 **On the page:** yes.
@@ -221,6 +310,10 @@ Before there was nothing in this place.
 | The surfers | ![Four surfers standing still](assets/art-direction/he-reacts-and-his-wave-travels/before-surfers.webp) | ![One dances, one holds his head, one looks to heaven, one slaps the water](assets/art-direction/he-reacts-and-his-wave-travels/after-surfers.webp) |
 | The video | none | ![The upright video beside its words](assets/art-direction/he-reacts-and-his-wave-travels/after-video.webp) |
 | The first wave | ![Play and one promise](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![Your first wave is a barrel.](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
+
+The four surfers are gone since then, and the page says that he has a temper: [He has a temper](#he-has-a-temper).
+
+The loud promise under Play is gone since then: [A quieter cover](#a-quieter-cover).
 
 ### Buy me a coffee
 
@@ -260,6 +353,8 @@ Before there was nothing in this place.
 |---|---|---|
 | The surfer | ![The bodies only](assets/art-direction/regular-goofy-and-the-pigdog/before-surfer.webp) | ![Below the bodies the two stances](assets/art-direction/regular-goofy-and-the-pigdog/after-surfer.webp) |
 | The move | none | ![The pigdog as the eighth of eleven, with its film](assets/art-direction/regular-goofy-and-the-pigdog/after-moves.webp) |
+
+The two stances are gone since then: [The maker speaks for itself](#the-maker-speaks-for-itself).
 
 ### Nazaré opens the page
 

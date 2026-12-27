@@ -43,4 +43,8 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 006 | [The Clean First Wave, and the Glitches](specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) | 2026-12-27 | Implemented |
 | 007 | [One Session in the Game](specs/007-2026-12-27-one-session-in-the-game.md) | 2026-12-27 | Implemented |
 | 008 | [Sharing in One Press, and the Credits](specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) | 2026-12-27 | Implemented |
-| 009 | [One Wording for WhatsApp](specs/009-2026-12-27-one-wording-for-whatsapp.md) | 2026-12-27 | Waiting Approve |
+| 009 | [One Wording for WhatsApp](specs/009-2026-12-27-one-wording-for-whatsapp.md) | 2026-12-27 | Implemented |
+| 010 | [He Has a Temper of His Own](specs/010-2026-12-27-he-has-a-temper-of-his-own.md) | 2026-12-27 | Implemented |
+| 011 | [The Maker Speaks for Itself](specs/011-2026-12-27-the-maker-speaks.md) | 2026-12-27 | Implemented |
+| 012 | [A Quieter Cover](specs/012-2026-12-27-quiet-cover.md) | 2026-12-27 | Implemented |
+| 013 | [Only the Buttons at the End](specs/013-2026-12-27-only-the-buttons-at-the-end.md) | 2026-12-27 | Implemented |
