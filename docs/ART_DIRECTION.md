@@ -60,9 +60,22 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-26 | The main words spoke of the player, not of the wave | [The wave is in charge](#the-wave-is-in-charge) | [002](../specs/002-2026-12-26-the-wave-is-in-charge.md) |
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The wave is in charge
+
+**On the page:** yes.
+
+**The problem:** under "There is no trick button" the page spoke of keys and of the names of the moves. That the controls are few, and that the wave and the wind decide, was hard to see.
+
+**The decision:** the title goes on with "The wave is in charge", in yellow, on lines of its own, so that it is the first thing one reads. Below it each part tells one thing: few controls, the force of the wave, the wind. The clips stay.
+
+| Before | After |
+|---|---|
+| ![The title in one colour, above "You surf. The game names it."](assets/art-direction/the-wave-is-in-charge/before.webp) | ![The title goes on in yellow with "The wave is in charge"](assets/art-direction/the-wave-is-in-charge/after.webp) |
 
 ### Relief on what can be clicked
 

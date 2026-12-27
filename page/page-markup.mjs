@@ -60,28 +60,28 @@ export function pageMarkup(lang) {
   const REASONS = [
     [
       'air-360',
-      L('You surf. The game names it.', 'Você surfa. O jogo dá o nome.'),
+      L('Four directions, one button and a brake.', 'Quatro direções, um botão e um freio.'),
       L(
-        'The controls only move your weight. Speed, gravity, fins and the lip do the rest. Land it, and the whole beach shouts what it was.',
-        'Os comandos só movem o seu peso. O resto é velocidade, gravidade, quilha e crista. Pousou? A praia inteira grita o nome.',
+        'That is all you get. The rest is up to her: the force of the water, the speed, the moment the lip comes down. Read the wave, and the move comes.',
+        'É tudo que você tem. O resto é com ela: a força da água, a velocidade, a hora em que a crista cai. Leia a onda, e a manobra sai.',
       ),
       L('An air 360 in front of the Dois Irmãos', 'Um aéreo 360 na frente dos Dois Irmãos'),
     ],
     [
       'spin-360',
-      L('The water pushes the board.', 'Quem empurra é a água.'),
+      L('She carries you. Or she drops you.', 'A onda te leva. Ou te larga.'),
       L(
-        'It runs up the face of the wave, and that is your engine. Hold a good line and you fly. Stand still and you sink.',
-        'Ela sobe pela parede da onda, e esse é o seu motor. Achou a linha, você voa. Parou, afundou.',
+        'Water runs up the wall and pushes the board. Find the line and you fly. Stand still and you sink, and she leaves without you.',
+        'A água sobe pela parede e empurra a prancha. Achou a linha, você voa. Parou, afundou, e ela vai embora sem você.',
       ),
       L('A 360 on the wave at sunset, in a fan of water', 'Um 360 na onda ao pôr do sol, num leque de água'),
     ],
     [
       'barrel',
-      L('No wave comes twice.', 'Nenhuma onda se repete.'),
+      L('The wind plays too.', 'O vento também joga.'),
       L(
-        'Size, speed and barrel change from one wave to the next. The wind too: from the land it opens the barrel, from the sea it holds you up in the air.',
-        'Tamanho, velocidade e tubo mudam de uma onda para outra. O vento também: o terral abre o tubo, o maral te segura no ar.',
+        'Offshore opens the barrel. Onshore shuts it, but holds the board to your feet in the air. And no wave comes twice.',
+        'O terral abre o tubo. O maral fecha, mas segura a prancha no seu pé lá no alto. E nenhuma onda se repete.',
       ),
       L('A surfer comes out of a barrel of seven seconds', 'Um surfista sai de um tubo de sete segundos'),
     ],
@@ -233,7 +233,7 @@ export function pageMarkup(lang) {
 </section>
 
 <section class="reasons" id="why">
-  <h2>${L('There is no trick button.', 'Não existe botão de manobra.')}</h2>
+  <h2>${L('There is no trick button.', 'Não existe botão de manobra.')} <em>${L('The wave is in charge.', 'Quem manda é a onda.')}</em></h2>
   ${REASONS.map(([film, head, words, seen]) => `<article class="reason">${clip(film, seen, 'framed')}<div><h3>${head}</h3><p>${words}</p></div></article>`).join('\n  ')}
 </section>
 
