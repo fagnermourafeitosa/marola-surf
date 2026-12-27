@@ -141,10 +141,10 @@ export function pageMarkup(lang) {
   ].map(([name, size]) => [name, pt ? size.replaceAll('.', ',') : size]);
 
   const WORTH = [
-    [L('Barrel of 8 s', 'Tubo de 8 s'), 9.5],
-    [L('Barrel of 5 s', 'Tubo de 5 s'), 8.4],
+    [L('Barrel or pigdog of 8 s', 'Tubo ou pigdog de 8 s'), 9.5],
+    [L('Barrel or pigdog of 5 s', 'Tubo ou pigdog de 5 s'), 8.4],
     [L('Air 360', 'Aéreo 360'), 7.6],
-    [L('Barrel of 3 s', 'Tubo de 3 s'), 6.7],
+    [L('Barrel or pigdog of 3 s', 'Tubo ou pigdog de 3 s'), 6.7],
     [L('Air', 'Aéreo'), 6.4],
     ['360', 5.8],
     [L('Tail slide', 'Rabetada'), 5.2],
