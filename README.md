@@ -4,11 +4,11 @@
 
 The landing page of **Marola**, a surfing game for the browser where the wave, the wind and your weight decide what happens. There is no trick button.
 
-**[Play it](https://marola.xokepoint.com)**
+**[See the page](https://fagnermourafeitosa.github.io/marola-surf/)** · **[Play it](https://marola.xokepoint.com)**
 
 ## State
 
-The page is built and not published yet. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it is.
+The page is published: <https://fagnermourafeitosa.github.io/marola-surf/>, in Portuguese at <https://fagnermourafeitosa.github.io/marola-surf/pt/>. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it is.
 
 ## See it
 
@@ -18,7 +18,7 @@ It needs Node.js and nothing else. `dist/` is written anew each time and is not 
 node build-page.mjs && python3 -m http.server 4173 -d dist
 ```
 
-English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. A push to `master` publishes it, once the repository is public and Pages is set to *GitHub Actions*.
+English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. A push to `master` publishes it.
 
 ## Where things are
 

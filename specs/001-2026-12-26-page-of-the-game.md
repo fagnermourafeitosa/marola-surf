@@ -125,9 +125,9 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 - [x] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
 - [x] 4. *Play* opens the game.
 - [x] 5. A shared link has title, text and picture.
-- [ ] 6. The checks of Testing Decisions ran. *Missing: those after the publication.*
+- [x] 6. The checks of Testing Decisions ran.
 - [x] 7. Neither the files nor the history hold something internal of the game.
-- [ ] 8. The README of the game holds only its technical part and links to the page. *Missing: it is cut after the publication.*
+- [x] 8. The README of the game holds only its technical part and links to the page.
 
 ---
 
