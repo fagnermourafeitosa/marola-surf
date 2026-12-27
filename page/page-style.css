@@ -217,13 +217,28 @@ main > .last-call { padding-top: clamp(90px, 13vw, 200px); padding-bottom: clamp
 .last-call .plain-button { margin-top: 26px; }
 footer { padding: 34px var(--side) 44px; background: rgb(18 6 13 / .82); font-size: .82em; }
 /* who made it: a flat shape, one stronger red on the dark of the footer */
-.author { display: flex; align-items: center; gap: 14px; float: right; margin: -10px -10px 0 24px; font-weight: 600; }
+.author { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 -10px 24px 0; font-weight: 600; }
 .author p { white-space: nowrap; }
 .author .heart { display: inline-block; width: .95em; height: .95em; margin-left: .15em; fill: #d8392b; vertical-align: -.1em; }
 .author-links { display: flex; }
 .author-links a { display: grid; place-items: center; width: 44px; height: 44px; color: #d8392b; transition: color .16s; }
 .author-links a:is(:hover, :focus-visible) { color: var(--sun); }
 .author-links svg { width: 26px; height: 26px; fill: currentColor; }
+/* yellow as Play, smaller than Play: at the top of the page and in the footer */
+.coffee-button { display: inline-flex; align-items: center; gap: .4em; border: 0; color: var(--ink); cursor: pointer; }
+.coffee-button svg { width: 1.15em; height: 1.15em; margin-top: -.12em; fill: currentColor; }
+.coffee-button .short { display: none; }
+.cover-corner { align-items: center; }
+.cover-corner .coffee-button { font-size: 1.45rem; }
+.author .plate { margin-right: auto; font-size: clamp(1.9rem, 3vw, 2.6rem); }
+/* a coffee: the code to scan, and for who reads this on the phone he pays with, the code to copy */
+.coffee { width: min(340px, calc(100vw - 48px)); margin: auto; padding: 26px 24px 22px; color: var(--cream); text-align: center; }
+.coffee[open] { display: grid; justify-items: center; gap: 14px; }
+.coffee::backdrop { background: rgb(18 6 13 / .78); }
+.coffee h3 { color: var(--sun); font: italic 800 2.1rem/1 var(--loud); text-transform: uppercase; }
+.coffee p { text-wrap: balance; }
+.coffee img { width: 240px; height: 240px; }
+.coffee .plate { font-size: 1.35rem; border: 0; cursor: pointer; }
 footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size: .92em; }
 
 /* ---- what can be pressed stands out a little: a line of light above, a darker edge below, and it goes down under the finger.
@@ -235,7 +250,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   --light: rgb(255 217 160 / .5);
   background: linear-gradient(var(--light) 0 2px, transparent 2px calc(100% - var(--rise)), var(--under) calc(100% - var(--rise))), var(--face);
 }
-main a.plate, .cover-menu .cover-play::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
+main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
 .plate { --rise: 5px; padding-bottom: calc(.08em + 5px); }
 .plate.large, .cover-menu .cover-play::before { --rise: 7px; }
 .plate.large { padding-bottom: calc(.08em + 7px); }
@@ -252,7 +267,7 @@ main a.plate, .cover-menu .cover-play::before { --face: var(--sun); --under: #c0
 .move-list button::before { transform: none; transition: none; }
 /* under the pointer it lights up */
 :is(.plate, .corner-button, .plain-button, .sky-choice button, .film-button):is(:hover, :focus-visible), :is(.cover-menu a, .move-list button):is(:hover, :focus-visible)::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
-main a.plate:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :focus-visible)::before { --face: var(--cream); --under: #c9a873; --light: #fff; }
+:is(main a, .coffee button).plate:is(:hover, :focus-visible), .coffee-button:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :focus-visible)::before { --face: var(--cream); --under: #c9a873; --light: #fff; }
 :is(.corner-button, .plain-button, .sky-choice button, .move-list button):is(:hover, :focus-visible) { color: var(--ink); }
 .move-list button:is(:hover, :focus-visible) i { color: inherit; }
 .film-button:is(:hover, :focus-visible)::before { filter: brightness(.1); }
@@ -275,7 +290,13 @@ main a.plate:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :foc
   .film-strip img { scroll-snap-align: center; max-width: none; }
 }
 @media (max-width: 700px) {
-  .author { float: none; justify-content: space-between; margin: 0 -10px 14px 0; }
+  .author { justify-content: space-between; margin-bottom: 14px; }
+  .author .plate { margin: 0 40px 10px 0; }
+  .cover-corner { gap: 7px; }
+  .cover-corner .coffee-button { font-size: 1.05rem; }
+  .cover-corner .corner-button { padding-left: .7em; padding-right: .7em; }
+  .coffee-button .long { display: none; }
+  .coffee-button .short { display: inline; }
   h2 { font-size: clamp(3rem, 15.5vw, 6rem); }
   .clip, .beach img, .sky-view img { aspect-ratio: 1; }
   .clip.framed, .phones, .beach-cards, .sky-view, .mark-page .frame, .wide-picture { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }

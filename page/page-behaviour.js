@@ -94,6 +94,18 @@ for (const button of document.querySelectorAll('[data-share]'))
     } catch {} // he closed it again
   });
 
+// ---- a coffee for the author: a small page with the code of Pix
+const coffee = document.querySelector('.coffee');
+for (const button of document.querySelectorAll('[data-coffee]')) button.addEventListener('click', () => coffee.showModal());
+coffee.addEventListener('click', e => e.target === coffee && coffee.close()); // a click beside it
+const copy = coffee.querySelector('[data-copy-pix]');
+copy.addEventListener('click', async () => {
+  const words = copy.textContent;
+  await navigator.clipboard.writeText(copy.dataset.copyPix);
+  copy.textContent = copy.dataset.copied;
+  setTimeout(() => (copy.textContent = words), 1800);
+});
+
 // ---- the cover gives way a little under the pointer, as in the game
 const cover = document.querySelector('.cover');
 if (!calm && matchMedia('(pointer: fine)').matches)
