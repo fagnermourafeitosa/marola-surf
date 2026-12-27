@@ -338,7 +338,7 @@ export function pageMarkup(lang) {
 
 <section class="glitches">
   <h2>${L('Find the', 'Descubra os')} <button type="button" data-glitch="${L('200+ glitches', 'mais de 200 glitches')}" data-found="${L('That was an easy one. More than 199 to go.', 'Esse foi fácil. Faltam mais de 199.')}">${L('200+ glitches', 'mais de 200 glitches')}</button> ${L('scattered all over the game.', 'espalhados pelo jogo.')}</h2>
-  <p aria-live="polite">${L('Some are secrets. Some are plain bugs. The fun is telling which is which.', 'Uns são segredo. Outros são erro mesmo. A graça é descobrir qual é qual.')}</p>
+  <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erro mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
 </section>
 
 <section class="last-call">
