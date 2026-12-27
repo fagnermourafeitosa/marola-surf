@@ -90,6 +90,8 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The page showed the old panel of the film, and said that one has to save before one can share | [Sharing takes one press](#sharing-takes-one-press) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
+| 2026-12-27 | The credits were one long line of small letters | [The credits in a panel](#the-credits-in-a-panel) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
 | 2026-12-27 | The page began strongly and then was a catalogue, without a story | [One session in the game](#one-session-in-the-game) | [007](../specs/007-2026-12-27-one-session-in-the-game.md) |
 | 2026-12-27 | In the main film every move was so close that one did not see the wave | [The whole wave in the film](#the-whole-wave-in-the-film) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
 | 2026-12-27 | The first wave has a clean screen now, and the phones showed the old one | [The clean first wave on the phone](#the-clean-first-wave-on-the-phone) | [006](../specs/006-2026-12-27-clean-first-wave-and-the-glitches.md) |
@@ -105,6 +107,31 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Sharing takes one press
+
+**On the page:** yes.
+
+**The problem:** in the game one press shares a wave now, right after the film, and keeps it too. The page showed the old panel, with a button to save and none to share.
+
+**The decision:** the picture in the middle of the strip shows the panel of today, in the language of the page. It is the same air as in the shared video below, so both tell of one wave. The words begin with "One press".
+
+| Before | After |
+|---|---|
+| ![The panel with Save, and the words Save the move](assets/art-direction/sharing-takes-one-press/before.webp) | ![The panel with Share, and the words One press](assets/art-direction/sharing-takes-one-press/after.webp) |
+
+### The credits in a panel
+
+**On the page:** yes.
+
+**The problem:** face, shorts and skin tones stood in one long line at the end of the page, hard to read, and in the way.
+
+**The decision:** in the footer stands only a small underlined word, *Credits*. It opens a panel like the one of the coffee, with one credit below the other: what it is, who made it, and the licence.
+
+| Before | After |
+|---|---|
+| ![A long line of small letters](assets/art-direction/the-credits-in-a-panel/before.webp) | ![One small word](assets/art-direction/the-credits-in-a-panel/after-footer.webp) |
+| none | ![The panel with three credits](assets/art-direction/the-credits-in-a-panel/after-panel.webp) |
 
 ### One session in the game
 

@@ -65,6 +65,13 @@ export function pageMarkup(lang) {
   const invitation = L('Look at this surfing game, it runs right in the browser. Your first wave is a barrel:', 'Olha esse jogo de surfe, roda direto no navegador. Sua primeira onda já é um tubo:'),
     whatsApp = (look, words) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(`${invitation} ${address}`)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
 
+  const CC_BY = version => `<a href="https://creativecommons.org/licenses/by/${version}/">CC BY ${version}</a>`;
+  // what others made, who made it, and the licence, which asks to be named
+  const CREDITS = [
+    [L('Face of the surfer', 'Rosto do surfista'), `${L('The scan "Infinite", by Lee Perry-Smith', 'Escaneamento "Infinite", de Lee Perry-Smith')}, <a href="https://www.triplegangers.com">Triplegangers</a>`, CC_BY('3.0')],
+    [L('Short shorts', 'Sunga'), 'Mindfront, MakeHuman Community', CC_BY('4.0')],
+    [L('Skin tones', 'Tons de pele'), `Monk Skin Tone Scale, ${L('by', 'de')} Ellis Monk`, CC_BY('4.0')],
+  ];
   // in the order of the page
   const MENU = [
     ['phone', L('On your phone', 'No celular')],
@@ -326,13 +333,13 @@ export function pageMarkup(lang) {
   <p class="lead">${L('A good wave comes back in slow motion, with a camera for each move. Keep the best ones in your gallery. A good fall gets its picture too.', 'Onda boa volta em câmera lenta, com uma câmera para cada manobra. Guarde as melhores na sua galeria. Vaca boa também ganha foto.')}</p>
   <div class="film-strip">${[
     ['replay-barrel', L('A barrel on the strip of film', 'Um tubo na tira de filme')],
-    ['replay-choice', L('An air 360 on film, with a button to save it', 'Um aéreo 360 no filme, com o botão de salvar')],
+    [`replay-choice-${lang}`, L('An air on film, with the buttons to share it and to save it', 'Um aéreo no filme, com os botões de compartilhar e de salvar')],
     ['replay-wave', L('A wipeout cracks the film in two', 'Uma vaca racha o filme ao meio')],
   ].map(([name, words]) => picture(`pictures/${name}.webp`, words, 960, 540)).join('')}</div>
   <div class="send-wave">
     ${clip(`shared-air-${lang}`, L('The video the game makes to share: a strip of film with the name of the move, the card of Cacimba do Padre, the words "Look at this one!", the surfer in the air, and the logo of Marola', 'O vídeo que o jogo faz para compartilhar: uma tira de filme com o nome da manobra, o cartão da Cacimba do Padre, as palavras "Olha essa!", o surfista no ar e a marca Marola'), 'framed', true)}
     <div><h3>${L('Send your wave', 'Mande a sua onda')}</h3>
-    <p class="lead">${L('Save the move and the game makes an upright video of it, with sound and with your words. Then it is yours to send.', 'Salve a manobra e o jogo faz um vídeo dela, em pé, com som e com as suas palavras. Aí é só mandar.')}</p></div>
+    <p class="lead">${L('One press, right after the film: the game makes an upright video of the move, with sound, and it is yours to send. Add your words if you like. The move also stays in your gallery.', 'Um toque, logo depois do filme: o jogo faz um vídeo da manobra, em pé e com som, e é só mandar. Se quiser, escreva algo. A manobra ainda fica na sua galeria.')}</p></div>
   </div>
 </section>
 
@@ -356,8 +363,14 @@ export function pageMarkup(lang) {
 <footer>
   <div class="author">${coffee('plate', coffeeWords)}<p>${L('Made by', 'Feito por')} Fagner Moura <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="${L('with love', 'com amor')}"><path d="M12 21.4C5.2 16.2 1 12.4 1 7.6 1 4.2 3.6 1.8 6.7 1.8c2.2 0 4.2 1.2 5.3 3.2 1.100-2 3.100-3.2 5.300-3.200C20.400 1.800 23 4.2 23 7.600c0 4.800-4.2 8.600-11 13.800Z"/></svg></p><div class="author-links">${AUTHOR_LINKS.map(([name, address, shape]) => `<a href="${address}" rel="me noopener" aria-label="${name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${shape}"/></svg></a>`).join('')}</div></div>
   <p><i>Marola</i> ${L('is Brazilian Portuguese for a small wave. Don\'t believe it.', 'é onda pequena. Não acredite.')}</p>
-  <p>${L('The surfer\'s face is made from the scan "Infinite" by Lee Perry-Smith', 'O rosto do surfista é feito do escaneamento "Infinite", de Lee Perry-Smith')} (<a href="https://www.triplegangers.com">Triplegangers</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). ${L('Short shorts by Mindfront, MakeHuman Community', 'Sunga de Mindfront, MakeHuman Community')} (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). ${L('Skin tones after the Monk Skin Tone Scale by Ellis Monk', 'Tons de pele a partir da Monk Skin Tone Scale, de Ellis Monk')} (CC BY 4.0). ${L('All three were changed for the game.', 'Os três foram modificados para o jogo.')}</p>
+  <p><button type="button" class="credits-link" data-credits>${L('Credits', 'Créditos')}</button></p>
 </footer>
+<dialog class="frame credits" aria-labelledby="credits-title">
+  <h3 id="credits-title">${L('Credits', 'Créditos')}</h3>
+  <dl>${CREDITS.map(([what, made, licence]) => `<div><dt>${what}</dt><dd>${made}</dd><dd>${licence}</dd></div>`).join('')}</dl>
+  <p>${L('All three were changed for the game.', 'Os três foram modificados para o jogo.')}</p>
+  <form method="dialog"><button class="plain-button">${L('Close', 'Fechar')}</button></form>
+</dialog>
 <dialog class="frame coffee" aria-labelledby="coffee-title">
   <h3 id="coffee-title">${coffeeWords}</h3>
   <p>${L('Any amount you like, by Pix, from a bank in Brazil.', 'Por Pix, no valor que você quiser.')}</p>
