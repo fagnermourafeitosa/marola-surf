@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The man on the cover was not the man who enters the water | [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game) | none: a new picture in the same place |
 | 2026-12-27 | The part about the surfer explained in words what one screen of the game shows | [The maker speaks for itself](#the-maker-speaks-for-itself) | [011](../specs/011-2026-12-27-the-maker-speaks.md) |
 | 2026-12-27 | The page described what he looks like, and not who he is | [He has a temper](#he-has-a-temper) | [010](../specs/010-2026-12-27-he-has-a-temper-of-his-own.md) |
 | 2026-12-27 | The page showed the old panel of the film, and said that one has to save before one can share | [Sharing takes one press](#sharing-takes-one-press) | [008](../specs/008-2026-12-27-sharing-in-one-press-and-the-credits.md) |
@@ -109,6 +110,20 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The man on the cover is the man of the game
+
+**On the page:** yes.
+
+**The problem:** the man on the cover was not the man who enters the water. Who pressed *Play* met somebody else on the wave.
+
+**The decision:** the drawing now shows the surfer the game begins with: light brown skin, messy reddish-brown hair and a red shirt with white piping. The 3D surfer of the game stays as he is. Pose, board, size and place are the same, so nothing else on the cover moved. The picture of a shared link has the same man, in both languages. The page keeps its own copy of the drawing.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
+| Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
+| Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
 
 ### The maker speaks for itself
 
