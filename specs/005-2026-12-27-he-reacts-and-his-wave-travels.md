@@ -73,11 +73,11 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 ### He reacts
 
 1. **(user)** The page never says that he has emotions or a temperament. It is only seen. No new part, title or sentence about it.
-2. **(user)** The reaction is in the main film.
-3. **(proposal)** The film is the trial the user has seen: 29.2 seconds, the rides of the film of today without the tail slide, then the lip, the air, the fall, the mark and the dance. It stays under 30 seconds. The tail slide is still in the list of the mark, and has its own film in the list of the moves.
-4. **(proposal)** At the end the camera stands in front of him, on the water. The one of the game shows him from the side. The shouts of the crowd and the change of picture are left out there, because they cover him. His movement, his face and his mark are those of the game.
-5. **(small choice)** The logo stands small in the lower right corner in the last second, so that it does not cover him.
-6. **(proposal)** The words beside the film stay. Its description for a screen reader tells the new end, in both languages.
+2. **(user)** The first trial ended the main film with his celebration, close to us. The user saw it and did not want it: so close, it shows how weak the model is. He is seen reacting in the picture of the four surfers.
+3. **(user)** The main film is a new wave at Nazaré, late in the afternoon, with a pigdog, an air, a floater and an air 360. No barrel from inside. It is one wave of 4 metres with a mark of 8.9, cut from five parts of it, 26 seconds.
+4. **(user)** Only cameras of the game: the one on the fort, and its own lens that comes close. The camera never leaves the fort.
+5. **(small choice)** The logo comes in the last second, below the mark and clear of the button.
+6. **(proposal)** The words beside the film and its description for a screen reader name what this wave has, in both languages. They no longer say that the game surfed it by itself.
 7. **(proposal)** The picture of the four surfers is the trial the user has seen, wide and for an upright screen. Its description tells what each one does. The words beside it stay.
 
 ### His wave travels
@@ -89,7 +89,7 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 12. **(small choice)** The words of this part, after those of today:
     - *English*: title "Send your wave", text "Save the move and the game makes an upright video of it, with sound and with your words. Then it is yours to send."
     - *Portuguese*: title "Mande a sua onda", text "Salve a manobra e o jogo faz um vídeo dela, em pé, com som e com as suas palavras. Aí é só mandar."
-13. **(proposal)** The words do not name an app or a phone. Sending from the share sheet of a real phone has not been confirmed yet.
+13. **(user)** The page itself is sent to a friend on WhatsApp, as a link, from the top and from the end. The button opens WhatsApp with a sentence and the address of the page in the language of the visitor, and he picks the friend. At the top it takes the place of "Share". At the end it has its own part under "Play", with the title "Better with a friend." / "Com amigo é melhor.", and the general share stands beside it. The words about the video still name no app: sending it from a real phone has not been confirmed yet.
 14. **(proposal)** The picture of the choice, `replay-choice`, is compared with the published game. When the game looks different there, it is taken again.
 
 ### The first wave
@@ -106,7 +106,7 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 ### For all of it
 
 20. **(user)** Nothing is published before the user has seen the finished page and said yes.
-21. **(proposal)** Everything is recorded from version 1.7.0, with as few more waves as possible. It took 6.
+21. **(proposal)** Everything is recorded from version 1.7.0, with as few more waves as possible. It took 6, and 10 more to find the wave of the main film.
 
 ---
 
@@ -122,13 +122,14 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 
 ## Acceptance Criteria
 
-- [ ] 1. The main film ends with his mark and his reaction, wide and square, in under 30 seconds and not heavier than the one of today.
+- [ ] 1. The main film shows a pigdog, an air, a floater and an air 360 at Nazaré late in the afternoon, only with the cameras of the game, wide and square, in under 30 seconds and not heavier than the one of today.
 - [ ] 2. The four surfers react in the picture, wide and square.
 - [ ] 3. No word on the page announces emotions or temperaments.
 - [ ] 4. A video made by the game plays in the part about the film, in the language of the page.
 - [ ] 5. The first wave is promised at the top and at the end, and the promise is true in the published game.
 - [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
 - [ ] 7. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
+- [ ] 8. A visitor can send the page to a friend on WhatsApp from the top and from the end, with the link in his language.
 
 ---
 
