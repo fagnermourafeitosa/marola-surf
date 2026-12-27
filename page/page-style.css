@@ -94,6 +94,9 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 
 /* ---- the phone, right after the wave: most people come with one in the hand */
 .phone-page .lead { margin-top: 1.2em; }
+/* the other way to play, in the same part. Who comes with a phone in the hand does not see it */
+.keyboard { margin: clamp(48px, 6vw, 84px) 0 44px; scroll-margin-top: 34px; }
+.keyboard .key-table { margin-top: clamp(22px, 2.4vw, 34px); }
 .phones { display: grid; grid-template-columns: 2.16fr 1fr; gap: 26px; margin-top: clamp(30px, 4vw, 56px); }
 .phone { overflow: hidden; border: clamp(7px, .8vw, 12px) solid var(--ink); border-radius: clamp(20px, 2.6vw, 38px); background: var(--ink); box-shadow: 0 0 0 3px var(--cream), 12px 14px 0 4px rgb(18 6 13 / .5); }
 .phone:first-child { grid-row: span 2; }
@@ -107,7 +110,7 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .thumbs .touch-control + .touch-control { margin-left: -.2em; }
 .for-thumbs { display: none; }
 @media (pointer: coarse) {
-  .for-keys { display: none; }
+  .for-keys, .cover-menu a[href="#controls"] { display: none; }
   .for-thumbs { display: contents; }
 }
 
@@ -215,6 +218,29 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .key-table dl > div { display: grid; grid-template-columns: 6em 1fr; gap: .8em; align-items: center; margin-top: 16px; }
 .key-table dt { display: flex; gap: 6px; }
 .key-table dd { font-size: .95em; line-height: 1.3; }
+
+/* ---- the glitches: the title breaks now and then. It does not look like something to press, so that one finds it */
+/* a broken piece never makes the page wider */
+.glitches { overflow-x: clip; }
+.glitches h2 { max-width: 12em; }
+.glitches p { margin-top: 1em; font-size: 1.12em; }
+[data-glitch] { position: relative; padding: 0; border: 0; background: none; color: var(--sun); font: inherit; letter-spacing: inherit; text-transform: inherit; text-shadow: inherit; text-align: inherit; cursor: pointer; }
+[data-glitch]:focus-visible { outline: 4px solid var(--cream); outline-offset: 6px; }
+[data-glitch]::before, [data-glitch]::after { content: attr(data-glitch) / ""; position: absolute; inset: 0; opacity: 0; text-shadow: none; pointer-events: none; }
+[data-glitch]::before { color: #17b3a6; }
+[data-glitch]::after { color: #f0503f; }
+@keyframes glitch-breaks {
+  0%, 90%, 100% { opacity: 0; clip-path: inset(0 0 100%); transform: none; }
+  91% { opacity: 1; clip-path: inset(12% -9% 62%); transform: translateX(-.09em); }
+  93% { opacity: 1; clip-path: inset(58% -9% 14%); transform: translateX(.12em) skewX(-14deg); }
+  95% { opacity: 1; clip-path: inset(34% -9% 48%); transform: translateX(-.16em); }
+  97% { opacity: 1; clip-path: inset(76% -9% 4%); transform: translateX(.07em); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-glitch]::before { animation: glitch-breaks 4.6s steps(1) infinite; }
+  [data-glitch]::after { animation: glitch-breaks 4.6s steps(1) .07s infinite reverse; }
+  [data-glitch].found::before, [data-glitch].found::after { animation-duration: .5s; animation-iteration-count: 3; }
+}
 
 /* ---- the last call */
 main > .last-call { padding-top: clamp(90px, 13vw, 200px); padding-bottom: clamp(80px, 10vw, 150px); }
@@ -345,7 +371,6 @@ main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { 
   .cover-corner { right: 5vw; top: 14px; }
 }
 @media (max-aspect-ratio: 1/1) and (pointer: coarse) {
-  .cover-menu a[href="#controls"] { display: none; }
   .cover-menu a:not(.cover-play) { font-size: max(21px, calc(4.6 * var(--v))); line-height: 1.5; }
   .cover-menu .cover-play { font-size: max(52px, calc(9.4 * var(--v))); }
 }
