@@ -338,7 +338,7 @@ export function pageMarkup(lang) {
 
 <section class="glitches">
   <h2>${L('Find the', 'Descubra os')} <button type="button" data-glitch="${L('200+ glitches', 'mais de 200 glitches')}" data-found="${L('That was an easy one. More than 199 to go.', 'Esse foi fácil. Faltam mais de 199.')}">${L('200+ glitches', 'mais de 200 glitches')}</button> ${L('scattered all over the game.', 'espalhados pelo jogo.')}</h2>
-  <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erro mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
+  <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erros mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
 </section>
 
 <section class="last-call">
@@ -346,7 +346,6 @@ export function pageMarkup(lang) {
   <p>${L('The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser.', 'A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador.')}</p>
   ${play(L('Play', 'Jogar'), 'huge')}
   <div class="send-page">
-    <h3>${L('Better with a friend.', 'Com amigo é melhor.')}</h3>
     ${whatsApp('plate', L('Send it on WhatsApp', 'Manda no zap'))}
     <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share the link', 'Compartilhar o link')}</button>
   </div>

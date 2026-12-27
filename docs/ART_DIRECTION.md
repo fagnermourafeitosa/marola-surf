@@ -90,6 +90,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | At the end a title said what the two buttons under it say already | [Only the buttons at the end](#only-the-buttons-at-the-end) | [013](../specs/013-2026-12-27-only-the-buttons-at-the-end.md) |
 | 2026-12-27 | Under Play the cover made a promise that is not needed | [A quieter cover](#a-quieter-cover) | [012](../specs/012-2026-12-27-quiet-cover.md) |
 | 2026-12-27 | The man on the cover was not the man who enters the water | [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game) | none: a new picture in the same place |
 | 2026-12-27 | The part about the surfer explained in words what one screen of the game shows | [The maker speaks for itself](#the-maker-speaks-for-itself) | [011](../specs/011-2026-12-27-the-maker-speaks.md) |
@@ -125,6 +126,19 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### Only the buttons at the end
+
+**On the page:** yes.
+
+**The problem:** under the last Play the title "Better with a friend." stood over the two buttons that send the page. The buttons say it already.
+
+**The decision:** the title goes. Under the yellow line stand only the green button and the one for the link. It replaces the title of [Send the page to a friend](#send-the-page-to-a-friend).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![A title over two buttons](assets/art-direction/only-the-buttons-at-the-end/before.webp) | ![Two buttons under the yellow line](assets/art-direction/only-the-buttons-at-the-end/after.webp) |
+| Phone | ![A title over two buttons](assets/art-direction/only-the-buttons-at-the-end/before-phone.webp) | ![Two buttons under the yellow line](assets/art-direction/only-the-buttons-at-the-end/after-phone.webp) |
 
 ### A quieter cover
 
@@ -266,6 +280,8 @@ Before there was nothing in this place.
 |---|---|---|
 | The top | ![A small Share in the corner](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![The green button beside the coffee](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
 | The end | ![A small button under Play](assets/art-direction/send-the-page-to-a-friend/before-end.webp) | ![A yellow line, the title and the green button](assets/art-direction/send-the-page-to-a-friend/after-end.webp) |
+
+The title over the buttons is gone since then: [Only the buttons at the end](#only-the-buttons-at-the-end).
 
 ### He reacts, and his wave travels
 

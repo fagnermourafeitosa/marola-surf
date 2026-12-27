@@ -47,3 +47,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 010 | [He Has a Temper of His Own](specs/010-2026-12-27-he-has-a-temper-of-his-own.md) | 2026-12-27 | Implemented |
 | 011 | [The Maker Speaks for Itself](specs/011-2026-12-27-the-maker-speaks.md) | 2026-12-27 | Implemented |
 | 012 | [A Quieter Cover](specs/012-2026-12-27-quiet-cover.md) | 2026-12-27 | Implemented |
+| 013 | [Only the Buttons at the End](specs/013-2026-12-27-only-the-buttons-at-the-end.md) | 2026-12-27 | Implemented |
