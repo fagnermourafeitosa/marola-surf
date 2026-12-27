@@ -20,6 +20,7 @@ It is the one of the menu of the game. The page has no colours or letters of its
 | `--peach` | `#ffd9a0` | small labels |
 | `--wine` | `rgb(38 9 19 / .985)` | the inside of a panel |
 | teal | `#17b3a6`, `#0b8f96` | the wave in the drawings of the moves |
+| green | `#2fd36b` | only what opens WhatsApp |
 | sunset | `#f0503f`, `#ff8a3d`, `#ffb84a` | the sky in the drawings of the moves |
 
 ### Letters
@@ -60,6 +61,9 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | Nazaré was grey in the main film, and the other films were better to watch | [Nazaré late in the afternoon](#nazaré-late-in-the-afternoon) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
+| 2026-12-27 | One hardly saw that the page can be sent on, and nothing invited to do it | [Send the page to a friend](#send-the-page-to-a-friend) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
+| 2026-12-27 | The page did not show that the surfers react, that a wave can be sent as a video, and that the first wave is guided | [He reacts, and his wave travels](#he-reacts-and-his-wave-travels) | [005](../specs/005-2026-12-27-he-reacts-and-his-wave-travels.md) |
 | 2026-12-27 | Who likes the game had no way to thank its author, and a small cup in the footer was too shy | [Buy me a coffee](#buy-me-a-coffee) | [004](../specs/004-2026-12-27-buy-me-a-coffee.md) |
 | 2026-12-27 | The page did not say who made the game | [Who made it](#who-made-it) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
 | 2026-12-27 | The stance and the pigdog are new in the game, and in the game the lip hides the pigdog | [Regular, goofy and the pigdog](#regular-goofy-and-the-pigdog) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
@@ -68,6 +72,45 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Nazaré late in the afternoon
+
+**On the page:** yes. It replaces the main film of [Nazaré opens the page](#nazaré-opens-the-page).
+
+**The problem:** the main film was grey, and had cameras the game does not have. The other films of the page were better to watch. A first trial for this one ended with his celebration, close to us: so close, it shows how weak the model is.
+
+**The decision:** one wave late in the afternoon, with the sun in the water, and with the moves that few games have: a pigdog, an air, a floater and an air 360, for 8.9. Only the camera of the game on the fort, and its own lens that comes close. No barrel from inside, and no celebration from near.
+
+| Before | After |
+|---|---|
+| ![A giant under a grey sky, behind the crowd](assets/art-direction/nazare-late-in-the-afternoon/before.webp) | ![The surfer goes into the barrel, the low sun in the wave](assets/art-direction/nazare-late-in-the-afternoon/after.webp) |
+
+### Send the page to a friend
+
+**On the page:** yes.
+
+**The problem:** at the top "Share" was a small dark button among others, and at the end it was hidden under Play. Nothing invited to send the page to somebody.
+
+**The decision:** a green button with the sign of WhatsApp, at the top in the place of "Share", and at the end in a part of its own under Play, with the title "Better with a friend." It opens WhatsApp with a sentence and the link ready. Green is for this alone, so that one knows without reading where it goes. The general share stands beside it at the end.
+
+| | Before | After |
+|---|---|---|
+| The top | ![A small Share in the corner](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![The green button beside the coffee](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
+| The end | ![A small button under Play](assets/art-direction/send-the-page-to-a-friend/before-end.webp) | ![A yellow line, the title and the green button](assets/art-direction/send-the-page-to-a-friend/after-end.webp) |
+
+### He reacts, and his wave travels
+
+**On the page:** yes.
+
+**The problem:** the surfer now takes each wave in his own way, a move can be sent as a video, and the first wave is guided. None of it was on the page.
+
+**The decision:** the page never says that he has feelings, one sees it: the four surfers sit in the water, and each reacts in his own way. The video that the game itself makes stands upright in the part about the film. The first wave is promised in the loud voice under Play, at the top, and again at the end.
+
+| | Before | After |
+|---|---|---|
+| The surfers | ![Four surfers standing still](assets/art-direction/he-reacts-and-his-wave-travels/before-surfers.webp) | ![One dances, one holds his head, one looks to heaven, one slaps the water](assets/art-direction/he-reacts-and-his-wave-travels/after-surfers.webp) |
+| The video | none | ![The upright video beside its words](assets/art-direction/he-reacts-and-his-wave-travels/after-video.webp) |
+| The first wave | ![Play and one promise](assets/art-direction/send-the-page-to-a-friend/before-top.webp) | ![Your first wave is a barrel.](assets/art-direction/send-the-page-to-a-friend/after-top.webp) |
 
 ### Buy me a coffee
 
@@ -110,7 +153,7 @@ Rules:
 
 ### Nazaré opens the page
 
-**On the page:** yes.
+**On the page:** yes, except the main film, replaced by [Nazaré late in the afternoon](#nazaré-late-in-the-afternoon).
 
 **The problem:** the main film was a wave of 9.7 at Cacimba do Padre. Nazaré, seen from the fort, with giants nearly all the time, is the beach that is like no other, and it was missing.
 

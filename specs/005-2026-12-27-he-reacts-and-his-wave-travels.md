@@ -3,9 +3,9 @@
 - **Specification ID**: 005
 - **Date**: 2026-12-27
 - **Slug**: he-reacts-and-his-wave-travels
-- **Status**: Waiting Approve
+- **Status**: Implemented
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), [003 — Nazaré Opens the Page](003-2026-12-27-nazare-opens-the-page.md). This one replaces the end of the main film of 003.
-- **Art Direction**: the decisions are written into [`docs/ART_DIRECTION.md`](../docs/ART_DIRECTION.md) when the user approves the page.
+- **Art Direction**: [Nazaré late in the afternoon](../docs/ART_DIRECTION.md#nazaré-late-in-the-afternoon), [Send the page to a friend](../docs/ART_DIRECTION.md#send-the-page-to-a-friend), [He reacts, and his wave travels](../docs/ART_DIRECTION.md#he-reacts-and-his-wave-travels).
 
 ---
 
@@ -127,7 +127,7 @@ The page shows giants, barrels and airs. Nothing says that the game helps with t
 - [x] 3. No word on the page announces emotions or temperaments.
 - [x] 4. A video made by the game plays in the part about the film, in the language of the page.
 - [x] 5. The first wave is promised at the top and at the end, and the promise is true in the published game.
-- [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after. *Missing: the user has not approved the finished page yet.*
+- [x] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
 - [x] 7. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
 - [x] 8. A visitor can send the page to a friend on WhatsApp from the top and from the end, with the link in his language.
 
