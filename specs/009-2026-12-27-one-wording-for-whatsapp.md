@@ -6,7 +6,6 @@
 - **Status**: Implemented
 - **Art Direction**: [One wording for WhatsApp](../docs/ART_DIRECTION.md#one-wording-for-whatsapp).
 - **Related Specification**: [005 — He Reacts, and His Wave Travels](005-2026-12-27-he-reacts-and-his-wave-travels.md), which brought the green button. This one replaces its words at the top.
-- **Art Direction**: written when the user approves the page.
 
 ---
 
