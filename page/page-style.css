@@ -134,9 +134,11 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .sizes dd { text-transform: none; }
 
 /* ---- the beaches */
-.beach-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: clamp(34px, 4vw, 60px); }
+.beach-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--gap) * 1.2) var(--gap); margin-top: clamp(34px, 4vw, 60px); }
 .beach { transition: transform .16s cubic-bezier(.2, .9, .3, 1.2); }
 .beach img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: var(--edge) solid var(--ink); }
+/* the feet are what these two pictures are about */
+.stance img { object-position: 50% 100%; }
 .beach h3 { display: flex; align-items: center; justify-content: space-between; gap: .5em; padding: .5em .7em .1em; font-size: clamp(1.4rem, 2.2vw, 2.1rem); text-shadow: none; }
 .beach .flag { flex: none; width: 1.35em; height: .9em; transform: skewX(-12deg); box-shadow: 0 0 0 2px var(--cream), 0 0 0 5px var(--ink); }
 .beach p { padding: .3em 1em 1.1em; font-size: .95em; }
@@ -154,7 +156,8 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .move-list [aria-selected=true] i { color: inherit; opacity: .7; }
 .move-views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--edge); background: var(--ink); border-bottom: var(--edge) solid var(--ink); }
 .move-views.only-drawing { grid-template-columns: 1fr; }
-.move-drawing { overflow: hidden; aspect-ratio: 16 / 9; background: #0b6f86; }
+/* the colours of the touch buttons, as the game names them: they stand in its drawings */
+.move-drawing { --lit: #18c6aa; --wall: #028f8b; --deep: #02547d; --night: #03263d; --board: #fdd82f; --foam: #eef3f8; --soft: rgb(238 243 248 / .8); overflow: hidden; aspect-ratio: 16 / 9; background: #0b6f86; }
 .only-drawing .move-drawing { aspect-ratio: 32 / 9; }
 .move-drawing svg:not(svg svg) { width: 100%; height: 100%; overflow: visible; stroke: var(--ink); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
 .move-drawing :is(.n, .k) { font: italic 800 13px var(--loud); text-anchor: middle; fill: var(--ink); stroke: none; }
@@ -185,7 +188,7 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 
 /* ---- the mark */
 .mark-page { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: calc(var(--gap) * 1.4); align-items: center; margin-top: clamp(34px, 4vw, 60px); }
-.mark-page img { width: 100%; }
+.mark-words { margin-top: 1.9em; font-weight: 600; }
 .worth { margin-top: 1.4em; }
 .worth div { position: relative; isolation: isolate; display: flex; justify-content: space-between; align-items: center; min-height: 38px; margin-top: 5px; padding: 0 .8em; background: rgb(18 6 13 / .66); font: italic 800 1.25rem/1 var(--loud); text-transform: uppercase; }
 .worth div::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 0; width: calc((100% - 3.6em) * var(--worth)); background: #0b7f86; clip-path: polygon(0 0, 100% 0, calc(100% - .4em) 100%, 0 100%); }
@@ -213,6 +216,14 @@ main > .last-call { padding-top: clamp(90px, 13vw, 200px); padding-bottom: clamp
 .last-call .plate { display: block; width: fit-content; }
 .last-call .plain-button { margin-top: 26px; }
 footer { padding: 34px var(--side) 44px; background: rgb(18 6 13 / .82); font-size: .82em; }
+/* who made it: a flat shape, one stronger red on the dark of the footer */
+.author { display: flex; align-items: center; gap: 14px; float: right; margin: -10px -10px 0 24px; font-weight: 600; }
+.author p { white-space: nowrap; }
+.author .heart { display: inline-block; width: .95em; height: .95em; margin-left: .15em; fill: #d8392b; vertical-align: -.1em; }
+.author-links { display: flex; }
+.author-links a { display: grid; place-items: center; width: 44px; height: 44px; color: #d8392b; transition: color .16s; }
+.author-links a:is(:hover, :focus-visible) { color: var(--sun); }
+.author-links svg { width: 26px; height: 26px; fill: currentColor; }
 footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size: .92em; }
 
 /* ---- what can be pressed stands out a little: a line of light above, a darker edge below, and it goes down under the finger.
@@ -264,6 +275,7 @@ main a.plate:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :foc
   .film-strip img { scroll-snap-align: center; max-width: none; }
 }
 @media (max-width: 700px) {
+  .author { float: none; justify-content: space-between; margin: 0 -10px 14px 0; }
   h2 { font-size: clamp(3rem, 15.5vw, 6rem); }
   .clip, .beach img, .sky-view img { aspect-ratio: 1; }
   .clip.framed, .phones, .beach-cards, .sky-view, .mark-page .frame, .wide-picture { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }

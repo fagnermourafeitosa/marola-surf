@@ -9,12 +9,17 @@ export const PAGE_ADDRESS = 'https://fagnermourafeitosa.github.io/marola-surf/';
 const GAME_ADDRESS = 'https://marola.xokepoint.com';
 
 // the clip of each move, by the name the game gives it. A carve has none: its drawing says it
-const CLIP_OF_MOVE = { lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', spin: 'spin-360', air: 'air', air360: 'air-360' };
+const CLIP_OF_MOVE = { lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', pigdog: 'pigdog', spin: 'spin-360', air: 'air', air360: 'air-360' };
 
 const FLAGS = {
+  pt: '<path fill="#d8392b" d="M0 0h30v20H0z"/><path fill="#1e9a52" d="M0 0h12v20H0z"/><circle cx="12" cy="10" r="5.6" fill="#ffc53a"/><path fill="#d8392b" stroke="#fff3d6" stroke-width=".9" d="M8.9 6.6h6.2v3.7q0 2.6-3.1 3.9-3.1-1.3-3.1-3.9z"/><path fill="#fff3d6" d="M10.4 8h3.2v2.2q0 1.4-1.6 2.2-1.6-.8-1.6-2.2z"/><circle cx="12" cy="9.9" r=".95" fill="#223a78"/>',
   br: '<path fill="#1e9a52" d="M0 0h30v20H0z"/><path fill="#ffc53a" d="M15 2 27.4 10 15 18 2.6 10z"/><circle cx="15" cy="10" r="4.5" fill="#223a78"/><path fill="none" stroke="#fff3d6" stroke-width="1.3" d="M10.8 8.9q4.9-.9 8.3 2.6"/>',
   us: `<path fill="#fff3d6" d="M0 0h30v20H0z"/>${[0, 1, 2, 3].map(i => `<path fill="#d8392b" d="M0 ${((i * 40) / 7).toFixed(2)}h30v2.86H0z"/>`).join('')}<path fill="#223a78" d="M0 0h13v11.43H0z"/>${[2.6, 6.5, 10.4].flatMap(x => [2.7, 5.7, 8.7].map(y => `<circle cx="${x}" cy="${y}" r=".95" fill="#fff3d6"/>`)).join('')}`,
 };
+const AUTHOR_LINKS = [
+  ['LinkedIn', 'https://www.linkedin.com/in/seufagner/', 'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'],
+  ['GitHub', 'https://github.com/fagnermourafeitosa', 'M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'],
+];
 const ARROW_TURN = { up: 0, right: 90, down: 180, left: 270 };
 const arrow = way => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6" transform="rotate(${ARROW_TURN[way]} 12 12)"/></svg>`;
 
@@ -45,7 +50,7 @@ export function pageMarkup(lang) {
   const picture = (path, words, width, height) => `<img src="${asset(path)}" alt="${words}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
   // the same picture, but on an upright screen a square cut of it
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
-  const play = (words, extra = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}">${words}</a>`;
+  const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
   const MENU = [
     ['phone', L('On your phone', 'No celular')],
@@ -87,7 +92,13 @@ export function pageMarkup(lang) {
     ],
   ];
 
+  const STANCES = [
+    ['regular', 'Regular', L('The surfer on a wave to the right, his chest to us', 'O surfista numa onda para a direita, de peito para nós'), L('Left foot in front. Back to the wall going right, facing it going left.', 'Pé esquerdo na frente. De costas para a parede indo para a direita, de frente indo para a esquerda.')],
+    ['goofy', 'Goofy', L('The same wave, his back to us', 'A mesma onda, de costas para nós'), L('Right foot in front, and the other way round: on this same wave he faces the wall.', 'Pé direito na frente, e tudo ao contrário: nesta mesma onda, ele fica de frente para a parede.')],
+  ];
+  const COUNTRIES = { br: L('Brazil', 'Brasil'), us: L('United States', 'Estados Unidos'), pt: 'Portugal' };
   const BEACHES = [
+    ['nazare', 'Nazaré', 'pt', L('Praia do Norte, Portugal, seen from the fort, behind the crowd. Only big waves come in, and more than half are giants of 6 to 8 metres.', 'Praia do Norte, Portugal, vista do forte, atrás da torcida. Só entra onda grande, e mais da metade são gigantes de 6 a 8 metros.')],
     ['ze-pequeno', 'Zé Pequeno', 'br', L('Invented, and very Brazilian. Palms, straw bars, a lighthouse on the rocks and a village with its church.', 'Inventada, e bem brasileira. Coqueiro, quiosque de palha, farol na pedra e vila com igreja.')],
     ['pipeline', 'Pipeline', 'us', L('The real one, on the North Shore of Oahu. Nothing under 2.5 metres comes in, and almost one wave in three is a giant.', 'A de verdade, no North Shore de Oahu. Não entra nada abaixo de 2,5 metros, e quase uma em cada três é gigante.')],
     ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('Fernando de Noronha. The Dois Irmãos in the sea, Morro do Pico behind, black lava between you and the wave.', 'Fernando de Noronha. Os Dois Irmãos no mar, o Morro do Pico atrás e pedra preta entre você e a onda.')],
@@ -210,10 +221,10 @@ export function pageMarkup(lang) {
 
 <main>
 <section class="wave" id="wave">
-  <div class="band-title"><h2>${L('One wave. 9.7.', 'Uma onda. 9,7.')}</h2>
-  <p>${L('4.7 metres at Cacimba do Padre. Seven seconds in the barrel. One take, surfed by the game itself with the same controls you get.', '4,7 metros na Cacimba do Padre. Sete segundos de tubo. Sem corte, surfada pelo próprio jogo com os mesmos comandos que você tem.')}</p></div>
-  ${clip('main-film', L('One wave from the takeoff to its mark: three floaters, a barrel of seven seconds, an off the lip, and 9.7 falls on the screen', 'Uma onda do começo até a nota: três floaters, um tubo de sete segundos, uma batida, e o 9,7 cai na tela'), 'wide')}
-  ${play(L('Beat it', 'Faça melhor'), 'large')}
+  <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
+  <p>${L('Almost 7 metres at Praia do Norte, seen from the fort, behind the crowd. Eight and a half seconds in the barrel. Surfed by the game itself.', 'Quase 7 metros na Praia do Norte, vista do forte, atrás da torcida. Oito segundos e meio de tubo. Surfada pelo próprio jogo.')}</p></div>
+  ${clip('nazare-giant', L('A giant at Nazaré from the fort: the crowd and the red lighthouse in front, a tiny surfer under the wall, then a barrel and two hits on the lip', 'Uma gigante em Nazaré vista do forte: a torcida e o farol vermelho na frente, um surfista minúsculo embaixo da parede, depois um tubo e duas batidas'), 'wide')}
+  ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 
 <section class="phone-page" id="phone">
@@ -239,7 +250,7 @@ export function pageMarkup(lang) {
 
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
-  <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${country === 'br' ? L('Brazil', 'Brasil') : L('United States', 'Estados Unidos')}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+  <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
 </section>
 
 <section class="surfer" id="surfer">
@@ -252,11 +263,13 @@ export function pageMarkup(lang) {
     <div><dt>${L('Tall', 'Alto')}</dt><dd>${L('strong legs, slow spins', 'perna forte, giro lento')}</dd></div>
     <div><dt>${L('Short', 'Baixo')}</dt><dd>${L('steady, spins fast', 'firme, gira rápido')}</dd></div>
   </dl>
+  <p class="lead">${L('Left foot or right foot in front? You choose, and it changes how you face the wave:', 'Pé esquerdo ou direito na frente? Você escolhe, e isso muda como você encara a onda:')}</p>
+  <div class="beach-cards">${STANCES.map(([slug, name, seen, words]) => `<article class="frame beach stance">${picture(`pictures/stance-${slug}.webp`, seen, 1000, 750)}<h3>${name}</h3><p>${words}</p></article>`).join('')}</div>
 </section>
 
 <section class="moves" id="moves">
   <h2>${L('Moves', 'Manobras')}</h2>
-  <p class="lead">${L('Ten of them, and none has its own button. In the game you can watch each one and practise it, step by step.', 'São dez, e nenhuma tem botão próprio. No jogo você vê cada uma e treina passo a passo.')}</p>
+  <p class="lead">${L('Eleven of them, and none has its own button. In the game you can watch each one and practise it, step by step.', 'São onze, e nenhuma tem botão próprio. No jogo você vê cada uma e treina passo a passo.')}</p>
   <div class="moves-page">
     <div class="frame move-list" role="tablist" aria-label="${L('Moves', 'Manobras')}">${moves.map((move, i) => `<button type="button" role="tab" id="pick-${move.id}" aria-controls="move-${move.id}" aria-selected="${move.id === first}"${move.id === first ? '' : ' tabindex="-1"'}><i>${i + 1}</i>${move.name}</button>`).join('')}</div>
     <div class="frame move-sheets">${moves.map(sheet).join('\n')}</div>
@@ -281,7 +294,8 @@ export function pageMarkup(lang) {
 <section class="mark" id="mark">
   <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
   <div class="mark-page">
-    <div class="frame">${pictureOrSquare('pictures/score.webp', L('The mark of a wave: 8.5, excellent', 'A nota de uma onda: 8,5, excelente'), 1280, 720)}</div>
+    <div>${clip('nine-seven', L('The end of a wave: an off the lip, a kickout, and 9.7 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima, e o 9,7 cai na tela'), 'framed')}
+    <p class="mark-words">${L('4.7 metres at Cacimba do Padre, seven seconds in the barrel: 9.7.', '4,7 metros na Cacimba do Padre, sete segundos de tubo: 9,7.')}</p></div>
     <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
     <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
   </div>
@@ -311,6 +325,7 @@ export function pageMarkup(lang) {
 </main>
 
 <footer>
+  <div class="author"><p>${L('Made by', 'Feito por')} Fagner Moura <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="${L('with love', 'com amor')}"><path d="M12 21.4C5.2 16.2 1 12.4 1 7.6 1 4.2 3.6 1.8 6.7 1.8c2.2 0 4.2 1.2 5.3 3.2 1.100-2 3.100-3.2 5.300-3.200C20.400 1.800 23 4.2 23 7.600c0 4.800-4.2 8.600-11 13.800Z"/></svg></p><div class="author-links">${AUTHOR_LINKS.map(([name, address, shape]) => `<a href="${address}" rel="me noopener" aria-label="${name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${shape}"/></svg></a>`).join('')}</div></div>
   <p><i>Marola</i> ${L('is Brazilian Portuguese for a small wave. Don\'t believe it.', 'é onda pequena. Não acredite.')}</p>
   <p>${L('The surfer\'s face is made from the scan "Infinite" by Lee Perry-Smith', 'O rosto do surfista é feito do escaneamento "Infinite", de Lee Perry-Smith')} (<a href="https://www.triplegangers.com">Triplegangers</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). ${L('Short shorts by Mindfront, MakeHuman Community', 'Sunga de Mindfront, MakeHuman Community')} (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). ${L('Skin tones after the Monk Skin Tone Scale by Ellis Monk', 'Tons de pele a partir da Monk Skin Tone Scale, de Ellis Monk')} (CC BY 4.0). ${L('All three were changed for the game.', 'Os três foram modificados para o jogo.')}</p>
 </footer>

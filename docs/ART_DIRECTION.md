@@ -60,10 +60,52 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The page did not say who made the game | [Who made it](#who-made-it) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
+| 2026-12-27 | The stance and the pigdog are new in the game, and in the game the lip hides the pigdog | [Regular, goofy and the pigdog](#regular-goofy-and-the-pigdog) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
+| 2026-12-27 | The beach that is like no other was not on the page | [Nazaré opens the page](#nazaré-opens-the-page) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
 | 2026-12-26 | The main words spoke of the player, not of the wave | [The wave is in charge](#the-wave-is-in-charge) | [002](../specs/002-2026-12-26-the-wave-is-in-charge.md) |
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Who made it
+
+**On the page:** yes.
+
+**The problem:** nobody could see who made the game, or write to the author.
+
+**The decision:** "Made by Fagner Moura" with a heart, and beside it LinkedIn and GitHub as flat shapes in one red, stronger than the dark of the footer. Under the pointer they turn yellow. They have no [relief](#relief-on-what-can-be-clicked): they are the quiet end of the page.
+
+| Before | After |
+|---|---|
+| ![The footer with the credits only](assets/art-direction/who-made-it/before.webp) | ![The name, a heart and the two shapes at the right](assets/art-direction/who-made-it/after.webp) |
+
+### Regular, goofy and the pigdog
+
+**On the page:** yes.
+
+**The problem:** the player can now choose the front foot, and there is an eleventh move. The pigdog happens inside the barrel, where the lip hides it from the camera of the game.
+
+**The decision:** the two stances are two pictures of the same wave at the same moment, with the feet in sight: once his chest looks at us, once his back. The film of the pigdog is taken from the front, before the mouth of the barrel and never from inside, so that one sees the hand on the rail and the knee on the deck.
+
+| | Before | After |
+|---|---|---|
+| The surfer | ![The bodies only](assets/art-direction/regular-goofy-and-the-pigdog/before-surfer.webp) | ![Below the bodies the two stances](assets/art-direction/regular-goofy-and-the-pigdog/after-surfer.webp) |
+| The move | none | ![The pigdog as the eighth of eleven, with its film](assets/art-direction/regular-goofy-and-the-pigdog/after-moves.webp) |
+
+### Nazaré opens the page
+
+**On the page:** yes.
+
+**The problem:** the main film was a wave of 9.7 at Cacimba do Padre. Nazaré, seen from the fort, with giants nearly all the time, is the beach that is like no other, and it was missing.
+
+**The decision:** the main film is a giant of Nazaré, seen from behind the crowd and the red lighthouse. Nazaré is also the first of the beaches, which now stand two by two as in the game. The wave of 9.7 goes to the part about the mark, cut to its end, in the place of a still picture.
+
+| | Before | After |
+|---|---|---|
+| The main film | ![One wave. 9.7.](assets/art-direction/nazare-opens-the-page/before-film.webp) | ![Nazaré. No small waves here.](assets/art-direction/nazare-opens-the-page/after-film.webp) |
+| The beaches | ![Three in a row](assets/art-direction/nazare-opens-the-page/before-beaches.webp) | ![Four, two by two, Nazaré first](assets/art-direction/nazare-opens-the-page/after-beaches.webp) |
+| The mark | ![A still picture of 8.5](assets/art-direction/nazare-opens-the-page/before-mark.webp) | ![The film of the 9.7](assets/art-direction/nazare-opens-the-page/after-mark.webp) |
 
 ### The wave is in charge
 
