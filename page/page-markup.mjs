@@ -22,6 +22,8 @@ const AUTHOR_LINKS = [
 ];
 // a coffee for the author, paid with Pix: only banks in Brazil know it, and the English page says so. The same code is drawn in assets/pictures/coffee-pix.svg
 const COFFEE_PIX = '00020126670014BR.GOV.BCB.PIX0121fagnermoura@gmail.com0220Marola surf agradece5204000053039865802BR5920Fagner Moura Feitosa6009SAO PAULO62140510Vo3htDubFi6304A3E8';
+// the sign of WhatsApp, from simple-icons (CC0)
+const WHATSAPP_SIGN = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z';
 const COFFEE_CUP = 'M3 8h14v7.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 9h1.6a3.9 3.9 0 0 1 0 7.8h-2l.5-2.1h1.5a1.8 1.8 0 0 0 0-3.6H17zM2 21.7h16v1.7H2zM6.4 1c-1.5 1.9 1.4 3 0 5.2h1.9c1.4-2.2-1.5-3.3 0-5.2zM11 1c-1.5 1.9 1.4 3 0 5.2h1.9c1.4-2.2-1.5-3.3 0-5.2z';
 const ARROW_TURN = { up: 0, right: 90, down: 180, left: 270 };
 const arrow = way => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6" transform="rotate(${ARROW_TURN[way]} 12 12)"/></svg>`;
@@ -58,6 +60,10 @@ export function pageMarkup(lang) {
   // opens the small page with the code of Pix
   const coffeeWords = L('Buy me a coffee', 'Me paga um café');
   const coffee = (look, words) => `<button type="button" class="${look} coffee-button" data-coffee aria-label="${coffeeWords}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${COFFEE_CUP}"/></svg>${words}</button>`;
+
+  // the page goes to a friend as a link: WhatsApp opens with the words ready, and he only picks the friend
+  const invitation = L('Look at this surfing game, it runs right in the browser. Your first wave is a barrel:', 'Olha esse jogo de surfe, roda direto no navegador. Sua primeira onda já é um tubo:'),
+    whatsApp = (look, words) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(`${invitation} ${address}`)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
 
   const MENU = [
     ['phone', L('On your phone', 'No celular')],
@@ -223,7 +229,7 @@ export function pageMarkup(lang) {
   </nav>
   <div class="cover-corner">
     ${coffee('corner-button', `<span class="long">${coffeeWords}</span><span class="short" aria-hidden="true">${L('Coffee', 'Café')}</span>`)}
-    <button type="button" class="corner-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share', 'Compartilhar')}</button>
+    ${whatsApp('corner-button', `<span class="long">${L('Tell a friend on WhatsApp', 'Chama um amigo no zap')}</span><span class="short">${L('WhatsApp', 'Chama no zap')}</span>`)}
     <a class="corner-button" href="${pt ? '../' : 'pt/'}" hreflang="${pt ? 'en' : 'pt'}" lang="${pt ? 'en' : 'pt-BR'}">${pt ? 'English' : 'Português'}</a>
   </div>
 </header>
@@ -231,8 +237,8 @@ export function pageMarkup(lang) {
 <main>
 <section class="wave" id="wave">
   <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
-  <p>${L('Almost 7 metres at Praia do Norte, seen from the fort, behind the crowd. Eight and a half seconds in the barrel. Surfed by the game itself.', 'Quase 7 metros na Praia do Norte, vista do forte, atrás da torcida. Oito segundos e meio de tubo. Surfada pelo próprio jogo.')}</p></div>
-  ${clip('nazare-giant', L('A giant at Nazaré from the fort: the crowd and the red lighthouse in front, a tiny surfer under the wall, a barrel, a hit on the lip, an air and a fall. Then he sits on his board, close to us, shouting and dancing with his arms under a mark of 8.6', 'Uma gigante em Nazaré vista do forte: a torcida e o farol vermelho na frente, um surfista minúsculo embaixo da parede, um tubo, uma batida, um aéreo e uma vaca. Depois ele senta na prancha, perto da gente, gritando e dançando com os braços embaixo de uma nota 8,6'), 'wide')}
+  <p>${L('Praia do Norte at the end of the day, seen from the fort, behind the crowd. A pigdog, an air, a floater and an air 360, all on the same wave: 8.9.', 'Praia do Norte no fim de tarde, vista do forte, atrás da torcida. Pigdog, aéreo, floater e aéreo 360, tudo na mesma onda: 8,9.')}</p></div>
+  ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The lens comes close: a surfer in red with a hand in the wall comes out of the barrel, flies, floats over the foam and spins in the air, and 8.9 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A lente chega perto: um surfista de vermelho sai do tubo com a mão na parede, voa, passa flutuando por cima da espuma, gira no ar, e o 8,9 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 
@@ -334,7 +340,11 @@ export function pageMarkup(lang) {
   <h2>${L('Your wave is coming.', 'Sua onda está vindo.')}</h2>
   <p>${L('The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser.', 'A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador.')}</p>
   ${play(L('Play', 'Jogar'), 'huge')}
-  <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Send it to a friend', 'Mande para um amigo')}</button>
+  <div class="send-page">
+    <h3>${L('Better with a friend.', 'Com amigo é melhor.')}</h3>
+    ${whatsApp('plate', L('Send it on WhatsApp', 'Manda no zap'))}
+    <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share the link', 'Compartilhar o link')}</button>
+  </div>
 </section>
 </main>
 
