@@ -1,5 +1,7 @@
 # raw films, frames and tools to record them
 work/
+# the page as it is published: build-page.mjs
+dist/
 # dependencies
 node_modules/
 # secrets and local settings
