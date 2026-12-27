@@ -238,7 +238,7 @@ export function pageMarkup(lang) {
 <section class="wave" id="wave">
   <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
   <p>${L('Praia do Norte at the end of the day, seen from the fort, behind the crowd. A pigdog, an air, a floater and an air 360, all on the same wave: 8.9.', 'Praia do Norte no fim de tarde, vista do forte, atrás da torcida. Pigdog, aéreo, floater e aéreo 360, tudo na mesma onda: 8,9.')}</p></div>
-  ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The lens comes close: a surfer in red with a hand in the wall comes out of the barrel, flies, floats over the foam and spins in the air, and 8.9 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A lente chega perto: um surfista de vermelho sai do tubo com a mão na parede, voa, passa flutuando por cima da espuma, gira no ar, e o 8,9 cai na tela'), 'wide')}
+  ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The whole wave from side to side: a surfer in red goes into the barrel and comes out, flies over the crest, floats over the foam and spins in the air, and 8.9 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A onda inteira, de ponta a ponta: um surfista de vermelho entra no tubo e sai, voa por cima da crista, passa flutuando por cima da espuma, gira no ar, e o 8,9 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 
