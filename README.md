@@ -23,4 +23,4 @@ There is no page yet. [Specification 001](specs/001-2026-12-26-page-of-the-game.
 
 | ID | Specification | Date | Status |
 |---|---|---|---|
-| 001 | [Page of the Game](specs/001-2026-12-26-page-of-the-game.md) | 2026-12-26 | Proposed |
+| 001 | [Page of the Game](specs/001-2026-12-26-page-of-the-game.md) | 2026-12-26 | Not Implemented |
