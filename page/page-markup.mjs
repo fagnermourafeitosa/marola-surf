@@ -247,8 +247,8 @@ export function pageMarkup(lang) {
   <p class="lead">${L('Open the link and you are in the water. No shop, no download. Hold the phone as you like, the game turns itself sideways.', 'Abriu o link, já está na água. Sem loja, sem baixar nada. Segure o celular como quiser, o jogo se deita sozinho.')}</p>
   <div class="phones">${[
     ['phone', L('An off the lip on a phone held sideways, with the directions on the left and two buttons on the right', 'Uma batida num celular deitado, com as direções à esquerda e dois botões à direita'), 1688, 780],
-    ['phone-brake', L('In the barrel on a phone', 'Dentro do tubo no celular'), 1000, 462],
-    ['phone-paddle', L('Paddling for a wave on a phone', 'Remando para uma onda no celular'), 1000, 462],
+    [`first-wave-paddle-${lang}`, L('The first wave on a phone: he paddles, the wave rises behind him, and one hint says what to hold', 'A primeira onda no celular: ele rema, a onda sobe atrás dele, e uma dica diz o que segurar'), 1000, 462],
+    [`first-wave-barrel-${lang}`, L('In the barrel on the first wave, on a phone: 2.8 seconds, and the hint to race out', 'Dentro do tubo na primeira onda, no celular: 2,7 segundos, e a dica de correr para a saída'), 1000, 462],
   ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
   <dl class="thumbs">
     <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>
@@ -334,6 +334,11 @@ export function pageMarkup(lang) {
 <section class="controls" id="controls">
   <h2>${L('And with a keyboard', 'E no teclado')}</h2>
   <div class="frame key-table">${KEYS.map(([where, rows]) => `<div><h3 class="strip">${where}</h3><dl>${rows.map(([keys, words]) => `<div><dt>${keys}</dt><dd>${words}</dd></div>`).join('')}</dl></div>`).join('')}</div>
+</section>
+
+<section class="glitches">
+  <h2>${L('Find the', 'Descubra os')} <button type="button" data-glitch="${L('200+ glitches', 'mais de 200 glitches')}" data-found="${L('That was an easy one. More than 199 to go.', 'Esse foi fácil. Faltam mais de 199.')}">${L('200+ glitches', 'mais de 200 glitches')}</button> ${L('scattered all over the game.', 'espalhados pelo jogo.')}</h2>
+  <p aria-live="polite">${L('Some are secrets. Some are plain bugs. The fun is telling which is which.', 'Uns são segredo. Outros são erro mesmo. A graça é descobrir qual é qual.')}</p>
 </section>
 
 <section class="last-call">

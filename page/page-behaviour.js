@@ -96,6 +96,16 @@ for (const button of document.querySelectorAll('[data-share]'))
     } catch {} // he closed it again
   });
 
+// ---- the first glitch is the title itself: who presses it has found one
+const glitch = document.querySelector('[data-glitch]');
+glitch.addEventListener('click', () => {
+  glitch.closest('section').querySelector('p').textContent = glitch.dataset.found;
+  // taken off and put on again, so that it breaks at every press
+  glitch.classList.remove('found');
+  void glitch.offsetWidth;
+  glitch.classList.add('found');
+});
+
 // ---- a coffee for the author: a small page with the code of Pix
 const coffee = document.querySelector('.coffee');
 for (const button of document.querySelectorAll('[data-coffee]')) button.addEventListener('click', () => coffee.showModal());
