@@ -49,6 +49,8 @@ The user also wants a joke on the page that provokes who reads it: more than 200
    - *Portuguese*: "Descubra os mais de 200 glitches espalhados pelo jogo." "Uns são segredo. Outros são erro mesmo. A graça é descobrir qual é qual."
 6. **(proposal)** The title itself has a glitch: now and then it breaks in the colours of the sunset and of the wave. Who presses it finds the first one: "That was an easy one. More than 199 to go." / "Esse foi fácil. Faltam mais de 199." It does not look like a button, so that it is found. It stands still for who asked for less motion.
 7. **(proposal)** No secret of the game is named, shown or hinted at. The number is a joke, nobody has counted.
+8. **(user)** The main film shows the whole scene, not only the surfer. In the film of 005 every move was so close that one did not see the wave.
+9. **(proposal)** It is the same wave at Nazaré, with the camera on the fort. The film opens and ends as the game shows it, with the crowd, the lighthouse and the sun. Between them the lens of the game takes in the whole wave, and comes a little nearer only for the air 360. The lens shows more of the wave than it does in the game, where it comes close to his face.
 
 ---
 
@@ -58,7 +60,8 @@ The user also wants a joke on the page that provokes who reads it: more than 200
 - [ ] 2. The part about the glitches is on both pages, and names no secret.
 - [ ] 3. The title answers to a press, with a finger, a mouse and the keyboard, and stands still for who asked for less motion.
 - [ ] 4. Both languages on a wide window and on a simulated phone, without an error in the console.
-- [ ] 5. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
+- [ ] 5. The main film shows the whole wave in every move, wide and square, in under 30 seconds and not heavier than the one before.
+- [ ] 6. The user approved the look, and the decisions are in `docs/ART_DIRECTION.md`, with pictures before and after.
 
 ---
 
