@@ -60,6 +60,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | Who likes the game had no way to thank its author, and a small cup in the footer was too shy | [Buy me a coffee](#buy-me-a-coffee) | [004](../specs/004-2026-12-27-buy-me-a-coffee.md) |
 | 2026-12-27 | The page did not say who made the game | [Who made it](#who-made-it) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
 | 2026-12-27 | The stance and the pigdog are new in the game, and in the game the lip hides the pigdog | [Regular, goofy and the pigdog](#regular-goofy-and-the-pigdog) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
 | 2026-12-27 | The beach that is like no other was not on the page | [Nazaré opens the page](#nazaré-opens-the-page) | [003](../specs/003-2026-12-27-nazare-opens-the-page.md) |
@@ -67,6 +68,20 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Buy me a coffee
+
+**On the page:** yes.
+
+**The problem:** who likes the game had no way to thank its author. The first try, a small cup beside the shapes of [who made it](#who-made-it), was too shy.
+
+**The decision:** a yellow button with a cup, first in the corner at the top and first in the footer. Yellow as Play, and smaller than Play, so that the game stays the first thing to press. On a phone the one at the top says only "Coffee". Both open a small framed page with the code of Pix, dark on white so that every bank can read it, and a button that copies the code for who pays with the same phone.
+
+| | Before | After |
+|---|---|---|
+| The top | Share and the language only | ![The yellow button before Share](assets/art-direction/buy-me-a-coffee/after-top.webp) |
+| The footer | ![The name and two shapes](assets/art-direction/buy-me-a-coffee/before-footer.webp) | ![The yellow button opens the footer](assets/art-direction/buy-me-a-coffee/after-footer.webp) |
+| Opened | none | ![The code, the button that copies it, and Close](assets/art-direction/buy-me-a-coffee/after-open.webp) |
 
 ### Who made it
 
