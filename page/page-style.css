@@ -68,7 +68,6 @@ kbd:has(svg) { padding: 0 0 .18em; }
 .cover-menu a:is(:hover, :focus-visible)::before, .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play::before { transform: none; }
 /* what a visitor with a phone wants to know first */
 .cover-promise { margin: 0 0 calc(1 * var(--v)) .3em; font: 600 max(15px, calc(2 * var(--v)))/1.25 var(--quiet); text-shadow: 0 1px 6px rgb(58 12 24 / .9); }
-.cover-promise.first-wave { margin-bottom: 0; font: italic 800 max(21px, calc(3.1 * var(--v)))/1.1 var(--loud); text-transform: uppercase; text-shadow: .05em .06em 0 var(--ink), .08em .11em 0 var(--ink); }
 .cover-corner { position: absolute; right: 2vw; top: 2.4svh; display: flex; gap: 10px; }
 .corner-button { padding: .5em .9em .4em; border: 0; background: rgb(18 6 13 / .72); color: var(--cream); clip-path: var(--lean); font: italic 800 1.05rem/1.1 var(--loud); text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .corner-button:is(:hover, :focus-visible) { outline: 0; }

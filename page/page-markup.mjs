@@ -233,7 +233,6 @@ export function pageMarkup(lang) {
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
-    <strong class="cover-promise first-wave">${L('Your first wave is a barrel.', 'Sua primeira onda já é um tubo.')}</strong>
     <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
   </nav>
