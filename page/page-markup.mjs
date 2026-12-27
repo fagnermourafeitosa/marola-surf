@@ -237,7 +237,7 @@ export function pageMarkup(lang) {
   </nav>
   <div class="cover-corner">
     ${coffee('corner-button', `<span class="long">${coffeeWords}</span><span class="short" aria-hidden="true">${L('Coffee', 'Café')}</span>`)}
-    ${whatsApp('corner-button', `<span class="long">${L('Tell a friend on WhatsApp', 'Chama um amigo no zap')}</span><span class="short">${L('WhatsApp', 'Chama no zap')}</span>`)}
+    ${whatsApp('corner-button', L('WhatsApp it', 'Manda no zap'))}
     <a class="corner-button" href="${pt ? '../' : 'pt/'}" hreflang="${pt ? 'en' : 'pt'}" lang="${pt ? 'en' : 'pt-BR'}">${pt ? 'English' : 'Português'}</a>
   </div>
 </header>
@@ -354,7 +354,7 @@ export function pageMarkup(lang) {
   ${play(L('Play', 'Jogar'), 'huge')}
   <div class="send-page">
     <h3>${L('Better with a friend.', 'Com amigo é melhor.')}</h3>
-    ${whatsApp('plate', L('Send it on WhatsApp', 'Manda no zap'))}
+    ${whatsApp('plate', L('WhatsApp it', 'Manda no zap'))}
     <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share the link', 'Compartilhar o link')}</button>
   </div>
 </section>
