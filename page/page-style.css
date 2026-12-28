@@ -166,18 +166,18 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .ask-address h3 { text-shadow: none; }
 .ask-address h3 + p { margin-top: .5em; }
 .address-field { display: flex; gap: 10px; }
-.ask-address input { flex: 1; min-width: 0; height: 58px; padding: 0 1.1em; border: 0; border-radius: 0; background: var(--cream); color: var(--ink); box-shadow: inset 0 5px 0 #d8b98a; clip-path: var(--lean); font: 600 1.1em/1.2 var(--quiet); }
-.ask-address input::placeholder { color: #7a5a4c; opacity: 1; }
+.address-field input { flex: 1; min-width: 0; height: 58px; padding: 0 1.1em; border: 0; border-radius: 0; background: var(--cream); color: var(--ink); box-shadow: inset 0 5px 0 #d8b98a; clip-path: var(--lean); font: 600 1.1em/1.2 var(--quiet); }
+.address-field input::placeholder { color: #7a5a4c; opacity: 1; }
 /* the lean of the field would cut an outline off, so the mark of the focus stands inside */
-.ask-address input:focus-visible { outline: 0; box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--sun), inset 0 -9px 0 var(--ink); }
-.ask-address input[aria-invalid=true] { box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--foam-red); }
+.address-field input:focus-visible { outline: 0; box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--sun), inset 0 -9px 0 var(--ink); }
+.address-field input[aria-invalid=true] { box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--foam-red); }
 .ask-address .plain-button { flex: none; min-height: 58px; font-size: 1.6rem; }
 .address-promise, .address-answer { margin-top: .7em; color: var(--peach); font-size: .92em; }
 .address-answer:empty { display: none; }
-.address-answer { color: #ff8a7e; font-weight: 700; }
+.ask-address.wrong .address-answer { color: #ff8a7e; font-weight: 700; }
 /* it worked: he is asked for nothing any more, and the answer is only to be read */
 .ask-address.worked h3 + p { display: none; }
-.ask-address.worked .address-answer { outline: 0; margin: 0; color: var(--sun); font: italic 800 clamp(1.9rem, 3.2vw, 2.9rem)/1 var(--loud); text-transform: uppercase; }
+.ask-address.worked .address-answer { outline: 0; margin: 0; text-wrap: balance; color: var(--sun); font: italic 800 clamp(1.9rem, 3.2vw, 2.9rem)/1 var(--loud); text-transform: uppercase; }
 
 /* ---- the moves: the page of the game */
 .moves .lead { margin-top: 1.2em; }
@@ -419,7 +419,7 @@ main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { 
   .clip.framed, .phones, .beach-cards, .ask-address, .surfer-maker, .board-view, .sky-view, .mark-page .frame { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
   .next-waves { margin: 40px 8px 0 6px; }
   .address-field { flex-direction: column; } /* a whole address has to fit in the field */
-  .ask-address input { flex: none; }
+  .address-field input { flex: none; }
   .board-view > img { aspect-ratio: 1; object-fit: cover; object-position: 88% 50%; }
   .board-choice { position: static; width: auto; padding: 14px 10px 18px; gap: 6px 10px; }
   .board-choice button { min-height: 44px; font-size: 1.25rem; }

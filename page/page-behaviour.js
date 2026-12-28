@@ -91,27 +91,44 @@ for (const choice of ['sky', 'board']) {
     });
 }
 
-// ---- who wants to hear of the next beach or the next waves leaves his address. A wrong one stays in the field, and the words under it say so
+// ---- who wants to hear of the next beach or the next waves leaves his address: it goes to the form at Google that the markup names. Until it has left it stays in the field, and the words under it say why
 for (const form of document.querySelectorAll('.ask-address')) {
-  const address = form.querySelector('input'),
+  const address = form.querySelector('[type=email]'),
     promise = form.querySelector('.address-promise'),
     answer = form.querySelector('.address-answer');
-  const answerAddress = (words, wrong) => {
+  let sending = false;
+  const answerAddress = (words, wrong = false) => {
     answer.textContent = words;
+    form.classList.toggle('wrong', wrong);
     if (promise) promise.hidden = !!words;
-    address.setAttribute('aria-invalid', wrong);
   };
-  address.addEventListener('input', () => answerAddress('', false));
-  form.addEventListener('submit', e => {
+  address.addEventListener('input', () => {
+    if (sending) return;
+    address.setAttribute('aria-invalid', false);
+    answerAddress('');
+  });
+  form.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sending) return;
     address.value = address.value.trim();
-    if (!address.checkValidity()) {
+    const looksRight = address.checkValidity();
+    address.setAttribute('aria-invalid', !looksRight);
+    if (!looksRight) {
       answerAddress(form.dataset.wrong, true);
       address.focus();
       return;
     }
-    // NOT SENT YET: the address goes nowhere until the form of Brevo is there (specification 019). This must not be published before
-    answerAddress(form.dataset.worked, false);
+    sending = true;
+    answerAddress(form.dataset.sending);
+    let left = false;
+    try {
+      // Google lets no other page read its answer: this only tells whether the address has left
+      await fetch(form.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)), signal: AbortSignal.timeout(20000) });
+      left = true;
+    } catch {} // no network
+    sending = false;
+    if (!left) return answerAddress(form.dataset.failed, true);
+    answerAddress(form.dataset.worked);
     form.classList.add('worked');
     form.querySelector('.address-field').hidden = true;
     // the button he pressed is gone: whoever uses the keyboard goes on from the answer
