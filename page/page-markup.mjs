@@ -158,6 +158,16 @@ export function pageMarkup(lang) {
     ['rain', L('Heavy rain', 'Chuva forte')],
   ];
 
+  // the boards of the game, in its order and with its names. A new one is one more line and its two pictures
+  const BOARDS = [
+    ['yellow-nose', L('Yellow nose', 'Bico amarelo')],
+    ['brazil', L('Brazil', 'Brasil')],
+    ['sea', L('Sea', 'Mar')],
+    ['sunset', L('Sunset', 'Pôr do sol')],
+    ['hand-painted', L('Hand-painted', 'Grafismo')],
+    ['two-colours', L('Two colours', 'Duas cores')],
+  ];
+
   const SIZES = [
     [L('Small', 'Pequena'), '1.2–2 m'],
     [L('Medium', 'Média'), '2–3.5 m'],
@@ -298,8 +308,16 @@ export function pageMarkup(lang) {
 
 <section class="surfer" id="surfer">
   <h2>${L('Make him yours', 'O surfista é você')}</h2>
-  <div class="frame surfer-maker"><picture><source media="(max-width: 700px)" srcset="${asset(`pictures/surfer-maker-${lang}-upright.webp`)}" width="780" height="1400">${picture(`pictures/surfer-maker-${lang}.webp`, L('The screen of the game where you make your surfer: temperament, skin, hair, beard, moustache, shirt, shorts, tattoo, weight and height, and beside it a man with blue hair and yellow shorts on the beach', 'A tela do jogo em que você monta o seu surfista: gênio, pele, cabelo, barba, bigode, camisa, bermuda, tatuagem, peso e altura, e ao lado um homem de cabelo azul e bermuda amarela na praia'), 1600, 900)}</picture></div>
+  <div class="frame surfer-maker"><picture><source media="(max-width: 700px)" srcset="${asset(`pictures/surfer-maker-${lang}-upright.webp`)}" width="780" height="1400">${picture(`pictures/surfer-maker-${lang}.webp`, L('The screen of the game where you make your surfer: temperament, skin, hair, beard, moustache, shirt, shorts, tattoo, weight and height, and beside it a man with blue hair and yellow shorts on the beach, his hand on his board', 'A tela do jogo em que você monta o seu surfista: gênio, pele, cabelo, barba, bigode, camisa, bermuda, tatuagem, peso e altura, e ao lado um homem de cabelo azul e bermuda amarela na praia, com a mão na prancha'), 1600, 900)}</picture></div>
   <div class="beach-cards tempers">${TEMPERS.map(([slug, name, seen]) => `<article class="frame beach name-only">${picture(`pictures/temper-${slug}.webp`, seen, 800, 600)}<h3>${name}</h3></article>`).join('')}</div>
+</section>
+
+<section class="boards" id="boards">
+  <h2>${L('Pick your board', 'A prancha é sua')}</h2>
+  <div class="frame board-view">
+    ${BOARDS.map(([name, words]) => `<img src="${asset(`pictures/with-board-${name}.webp`)}" alt="${L('A surfer with blue hair on the beach, his hand on a board that stands in the sand', 'Um surfista de cabelo azul na praia, com a mão numa prancha enterrada na areia')}: ${words}" width="1600" height="900" loading="lazy" decoding="async" data-board="${name}"${name === 'brazil' ? '' : ' hidden'}>`).join('')}
+    <div class="board-choice" role="group" aria-label="${L('Boards', 'Pranchas')}">${BOARDS.map(([name, words]) => `<button type="button" data-pick-board="${name}" aria-pressed="${name === 'brazil'}"><img src="${asset(`pictures/board-${name}.webp`)}" alt="" width="560" height="176" loading="lazy" decoding="async"><span>${words}</span></button>`).join('')}</div>
+  </div>
 </section>
 
 <section class="giant" id="giant">
