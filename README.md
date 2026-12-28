@@ -55,4 +55,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 018 | [Pick Your Board](specs/018-2026-12-27-pick-your-board.md) | 2026-12-27 | Implemented |
 | 019 | [Tell Me the Next Beach](specs/019-2026-12-28-tell-me-the-next-beach.md) | 2026-12-28 | Implemented |
 | 020 | [Mobile Is Being Optimized](specs/020-2026-12-28-mobile-is-being-optimized.md) | 2026-12-28 | In Progress |
-| 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | Not Implemented |
+| 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | In Progress |

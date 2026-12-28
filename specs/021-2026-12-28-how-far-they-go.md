@@ -3,7 +3,7 @@
 - **Specification ID**: 021
 - **Date**: 2026-12-28
 - **Slug**: how-far-they-go
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), which left the counting of visits out, [019 — Tell Me the Next Beach](019-2026-12-28-tell-me-the-next-beach.md) and [020 — Mobile Is Being Optimized](020-2026-12-28-mobile-is-being-optimized.md), which have the fields for the e-mail address.
 - **Art Direction**: none. Nothing that one sees changes.
 
