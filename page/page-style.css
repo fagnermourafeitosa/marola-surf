@@ -211,6 +211,28 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .worth div:first-child::before { background: var(--sun); }
 .worth div:first-child dt { color: var(--ink); }
 
+/* ---- the levels: a dare over the whole width. Above it the words, in the sea below the sign of the game and the way in */
+main > .levels { position: relative; display: grid; grid-template: "dare dare" 1fr "sign play" auto / minmax(0, 1fr) auto; align-items: end; gap: 20px var(--gap); min-height: 56.25vw; margin-top: clamp(80px, 11vw, 170px); padding: calc(2.6vw + clamp(26px, 3.4vw, 60px)) var(--side) calc(2.6vw + clamp(26px, 3.4vw, 60px)); scroll-margin-top: 0; clip-path: polygon(0 0, 100% 2.6vw, 100% 100%, 0 calc(100% - 2.6vw)); isolation: isolate; }
+.levels > picture { position: absolute; z-index: -1; inset: 0; }
+.levels > picture img { width: 100%; height: 100%; object-fit: cover; }
+.levels > picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(18 6 13 / .5), transparent 44%); }
+.levels-dare { grid-area: dare; align-self: start; }
+.levels-dare h2 { font-size: clamp(2.9rem, 7.7vw, 7.4rem); }
+.levels-dare h2 em { display: block; margin-top: .18em; color: var(--sun); }
+.levels-dare p { max-width: 30em; margin-top: .7em; font-size: clamp(1.25em, 1.9vw, 1.7em); font-weight: 600; text-wrap: balance; text-shadow: 0 1px 10px rgb(18 6 13 / .9); }
+.levels > .plate { grid-area: play; }
+.level-sign { grid-area: sign; width: min(41vw, 760px); overflow: visible; filter: drop-shadow(0 8px 22px rgb(3 20 34 / .55)); }
+.level-sign text { fill: #eef3f8; font: italic 800 42px/1 var(--loud); text-anchor: middle; }
+.level-sign .level-word { font-size: 14px; letter-spacing: .4px; text-transform: uppercase; }
+.level-under { fill: rgb(3 38 61 / .87); }
+.level-ball { fill: #03263d; stroke: rgb(238 243 248 / .72); stroke-width: 4; }
+.level-edge, .level-crest, .level-part { fill: none; stroke: #eef3f8; stroke-width: 3.5; stroke-linecap: round; }
+.level-part { stroke-width: 2.5; opacity: .55; }
+.level-drop { fill: #eef3f8; opacity: 0; }
+.level-round { transform-origin: 246px 46px; }
+.level-sign.last .level-ball { stroke: #fdd82f; stroke-width: 5; }
+.level-sign.last .level-number { fill: #fdd82f; }
+
 /* ---- the film */
 .replay .lead { margin-top: 1.2em; }
 .film-strip { --hole: 26px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 40px calc(-1 * var(--side)) 0; padding: 44px var(--side); background:
@@ -247,6 +269,10 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
   97% { opacity: 1; clip-path: inset(76% -9% 4%); transform: translateX(.07em); }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .level-sign.splash .level-drop { animation: level-drop .9s ease-out; }
+  .level-sign.splash .level-round { animation: level-hit .5s cubic-bezier(.2, .9, .3, 1.3); }
+  @keyframes level-drop { 0% { opacity: 1; transform: scale(.55); } 55% { opacity: 1; } 100% { opacity: 0; transform: scale(1.35); } }
+  @keyframes level-hit { 30% { transform: scale(1.18); } }
   [data-glitch]::before { animation: glitch-breaks 4.6s steps(1) infinite; }
   [data-glitch]::after { animation: glitch-breaks 4.6s steps(1) .07s infinite reverse; }
   [data-glitch].found::before, [data-glitch].found::after { animation-duration: .5s; animation-iteration-count: 3; }
@@ -360,10 +386,16 @@ main a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { 
   .send-wave { grid-template-columns: 1fr; }
   .send-wave .clip { order: 1; width: min(78vw, 340px); margin: 0 auto; aspect-ratio: 9 / 16; }
   main > .giant { --film: 100vw; }
+  main > .levels { grid-template: "dare" 1fr "sign" auto "play" auto / minmax(0, 1fr); min-height: 150vw; }
+  .levels > .plate { justify-self: start; }
+  .levels-dare h2 { font-size: min(2.9rem, 10.8vw); } /* its longest line fills a phone */
+  .levels > picture img { object-position: 75% 50%; }
+  .level-sign { width: 100%; }
   .phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 30px calc(-1 * var(--side)) 0; padding: 4px var(--side) 18px; scrollbar-width: none; }
   .phone { flex: none; width: 86vw; scroll-snap-align: center; }
   .thumbs { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 26px; }
   .film-strip img { aspect-ratio: 1; object-fit: cover; object-position: 38% 50%; }
+  .film-strip img:nth-child(2) { object-position: 87% 50%; } /* what he can press stands on its right */
 }
 @media (max-width: 380px) {
   .cover-corner { gap: 5px; }

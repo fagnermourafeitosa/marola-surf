@@ -1,4 +1,4 @@
-// page-behaviour.js — the little that moves: films, the list of the moves, the hours, sharing, the cover under the pointer.
+// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the sign of the level, sharing, the cover under the pointer.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
@@ -105,6 +105,68 @@ glitch.addEventListener('click', () => {
   void glitch.offsetWidth;
   glitch.classList.add('found');
 });
+
+// ---- the sign of the level: three good waves come in, water splashes and the number goes up, until he stands on the last one. Then it begins again
+const levelSign = document.querySelector('.level-sign');
+if (!calm) {
+  const wave = levelSign.querySelector('.level-wave'),
+    rest = levelSign.querySelector('.level-rest'),
+    number = levelSign.querySelector('.level-number');
+  // where the front of the wave stands with 0, 1, 2 and 3 good waves; the ball begins at 214
+  const FRONTS = [-34, 78, 146, 262],
+    LAST_LEVEL = 3,
+    WAVE_EVERY = 1.1, // s from one good wave to the next
+    STAYS_ON_LAST = 5; // s
+  let level, waves, front, speed, waits, before;
+  const write = () => {
+    number.textContent = level;
+    levelSign.classList.toggle('last', level === LAST_LEVEL);
+  };
+  const begin = () => {
+    level = 1;
+    waves = speed = 0;
+    front = FRONTS[0];
+    waits = WAVE_EVERY;
+    write();
+  };
+  const reachesLevel = () => {
+    level++;
+    waves = level === LAST_LEVEL ? 3 : 0;
+    waits = level === LAST_LEVEL ? STAYS_ON_LAST : WAVE_EVERY * 1.6;
+    write();
+    levelSign.classList.remove('splash');
+    void levelSign.getBoundingClientRect(); // so that it begins anew
+    levelSign.classList.add('splash');
+  };
+  let running = 0;
+  const frame = now => {
+    const seconds = Math.min((now - (before ?? now)) / 1000, 0.05);
+    before = now;
+    waits -= seconds;
+    if (waits <= 0) {
+      if (level === LAST_LEVEL) begin();
+      else if (waves < 3) waves++;
+      waits += WAVE_EVERY;
+    }
+    // the wave runs as in the game: drawn to its place, and a little beyond it
+    for (let left = seconds; left > 0; left -= 1 / 120) {
+      const step = Math.min(left, 1 / 120);
+      speed += (26 * (FRONTS[waves] - front) - 8.5 * speed) * step;
+      front = Math.max(FRONTS[0], Math.min(FRONTS[3], front + speed * step));
+    }
+    if (waves === 3 && level < LAST_LEVEL && front > 214) reachesLevel();
+    wave.setAttribute('transform', `translate(${front.toFixed(1)} 0)`);
+    const rises = Math.max(0, Math.min(1, (front - 214) / 48));
+    rest.setAttribute('y', rises ? 33 - 25 * rises : 70);
+    running = requestAnimationFrame(frame);
+  };
+  begin();
+  new IntersectionObserver(([{ isIntersecting }]) => {
+    cancelAnimationFrame(running);
+    before = undefined;
+    if (isIntersecting) running = requestAnimationFrame(frame);
+  }).observe(levelSign);
+}
 
 // ---- the credits: a small page that opens from the footer
 const credits = document.querySelector('.credits');
