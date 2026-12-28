@@ -18,18 +18,24 @@ It needs Node.js and nothing else. `dist/` is written anew each time and is not 
 node build-page.mjs && python3 -m http.server 4173 -d dist
 ```
 
-English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. A push to `master` publishes it.
+English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. The open roadmap is at `roadmap/` below each. A push to `master` publishes it.
 
 ## Where things are
 
 | Folder | What it holds |
 |---|---|
-| [`page/`](page) | the page: its words in both languages (`page-markup.mjs`), its look, its little JavaScript, and the moves as the game teaches them (`moves-of-the-game.json`) |
+| [`page/`](page) | the page: its words in both languages (`page-markup.mjs`), its look, its little JavaScript, and the moves as the game teaches them (`moves-of-the-game.json`); the open roadmap (`roadmap-markup.mjs`), whose rows are in `roadmap-entries.mjs`; and what both have in common (`shared-parts.mjs`) |
 | [`build-page.mjs`](build-page.mjs) | writes the page in both languages into `dist/` |
 | [`assets/`](assets) | what the page shows: logo, cover, beaches, films, pictures, the picture of a shared link |
 | [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md) | the design system and the decisions about the look |
 | [`specs/`](specs) | the specifications |
 | [`AGENTS.md`](AGENTS.md) | the rules of the page and of the work |
+
+## Open Roadmap
+
+Its rows are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), always in the same form: feature, day, status. A release goes in with the deploy of a *major* or *minor* version of the game. Everything else goes in when the author says so.
+
+**A row never reveals a mechanic of the game.** It says what is new, not how it works: no rule, no key, no condition, no what happens if. "Tiger shark, at Cacimba do Padre" stands there; when it comes and what it does, the player finds out. This holds for releases and proposals, in both languages.
 
 ## Specifications
 
@@ -56,4 +62,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 019 | [Tell Me the Next Beach](specs/019-2026-12-28-tell-me-the-next-beach.md) | 2026-12-28 | Implemented |
 | 020 | [Mobile Is Being Optimized](specs/020-2026-12-28-mobile-is-being-optimized.md) | 2026-12-28 | Implemented |
 | 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | Implemented |
-| 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | In Progress |
+| 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | Implemented |

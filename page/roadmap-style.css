@@ -1,0 +1,61 @@
+/* roadmap-style.css — what only the open roadmap has: its low cover and its tables. Everything else is page-style.css. */
+
+/* ---- the cover: half as tall as the one of the page, with the wave in the place of the bay */
+.cover.roadmap-cover { --low: clamp(400px, 61svh + 30px, 680px); height: var(--low); min-height: 0; background: linear-gradient(#7fc9bb, #0c9f80 26%, #08808a 58%, #04566c); border-bottom: clamp(5px, .55vw, 9px) solid var(--sun); }
+/* cut so that he fits from his hair, clear of the buttons in the corner, to the nose of the board. Its left side runs out into the water behind it */
+.roadmap-surfer { position: absolute; z-index: -1; right: 0; top: calc(var(--low) * -.1); height: calc(var(--low) * 1.28); aspect-ratio: 1728 / 1080; -webkit-mask-image: linear-gradient(90deg, transparent, #000 32%); mask-image: linear-gradient(90deg, transparent, #000 32%); animation: surfer-arrives .7s cubic-bezier(.16, .9, .24, 1.02) backwards; }
+.roadmap-surfer img { width: 100%; height: 100%; object-fit: cover; }
+.roadmap-cover::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(80deg, rgb(3 38 61 / .78), rgb(3 38 61 / .3) 34%, transparent 52%); }
+.roadmap-logo { position: absolute; left: var(--side); top: 2.4svh; width: clamp(112px, min(13vw, 21svh), 210px); }
+.roadmap-title { position: absolute; left: var(--side); bottom: clamp(24px, 4.4svh, 46px); }
+.roadmap-title h1 { width: min-content; margin: 0; font: italic 800 clamp(3.2rem, min(8.4vw, 12svh), 8rem)/.88 var(--loud); letter-spacing: -.01em; text-transform: uppercase; text-shadow: .035em .05em 0 var(--ink), .07em .1em 0 var(--ink); }
+.roadmap-title p { max-width: min(21em, 34vw); margin: .8em 0 1em; font-weight: 600; text-wrap: balance; text-shadow: 0 1px 10px rgb(3 20 34 / .9); }
+
+/* ---- the tables */
+.roadmap-part:first-child { padding-top: clamp(48px, 6vw, 92px); scroll-margin-top: 0; }
+.feature-table { width: 100%; margin-top: clamp(30px, 3.4vw, 52px); border-collapse: separate; border-spacing: 0; text-align: left; }
+.feature-table :is(th, td) { padding: .85em clamp(14px, 1.8vw, 30px); vertical-align: middle; }
+.feature-table thead th { color: var(--peach); font-size: .82em; font-weight: 600; white-space: nowrap; }
+/* the same widths in both tables, so that their columns stand below each other */
+.feature-table { table-layout: fixed; }
+.feature-table thead th:nth-child(2) { width: 13.5em; }
+.feature-table thead th:nth-child(3) { width: 11em; }
+.feature-table td { white-space: nowrap; }
+.feature-table tbody tr:not(.release-name) > * { border-top: 2px solid rgb(255 243 214 / .16); }
+.feature-table [scope=row] { font: italic 800 clamp(1.4rem, 2vw, 1.9rem)/1.05 var(--loud); text-transform: uppercase; }
+.feature-table [scope=row] small { display: block; margin-top: .45em; font: 500 1rem/1.4 var(--quiet); text-transform: none; }
+.feature-table time { font-weight: 600; }
+.release-name th { padding-top: 1.5em; padding-bottom: 1em; }
+.release-name .strip { display: block; font: italic 800 clamp(1.5rem, 2.4vw, 2.2rem)/1.1 var(--loud); }
+.release-name .strip small { font-size: .56em; }
+/* flat: it is only to be read */
+.feature-status { display: inline-block; padding: .28em 1em .16em .9em; background: #0b7f86; clip-path: var(--lean); font: italic 800 1.2rem/1.1 var(--loud); text-transform: uppercase; }
+.feature-status.expected { background: var(--sun); color: var(--ink); }
+.feature-status.proposal { background: rgb(255 243 214 / .18); }
+.no-feature td { padding-block: 1.6em; color: var(--peach); }
+
+/* ---- the form for an idea, under the proposals. The field is the one of the address, but tall */
+.proposal.ask-address { margin-top: calc(var(--gap) * 1.2); align-items: start; }
+.idea-field { display: block; width: 100%; margin-bottom: 12px; padding: .95em 1.1em .8em; border: 0; border-radius: 0; resize: none; background: var(--cream); color: var(--ink); box-shadow: inset 0 5px 0 #d8b98a; clip-path: var(--lean); font: 600 1.1em/1.4 var(--quiet); }
+.idea-field::placeholder { color: #7a5a4c; opacity: 1; }
+.idea-field:focus-visible { outline: 0; box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--sun), inset 0 -9px 0 var(--ink); }
+.idea-field[aria-invalid=true] { box-shadow: inset 0 5px 0 #d8b98a, inset 0 -6px 0 var(--foam-red); }
+
+@media (max-width: 700px) {
+  .feature-table { width: auto; margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
+  /* each feature is a small block: its name, and below it the day and the status side by side */
+  .feature-table, .feature-table tbody, .release-name, .release-name th, .no-feature, .no-feature td { display: block; }
+  .feature-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .feature-table tbody tr:not(.release-name, .no-feature) { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 16px; border-top: 2px solid rgb(255 243 214 / .16); }
+  .feature-table tbody tr:not(.release-name, .no-feature) > * { width: auto; padding: 0; border: 0; }
+  .feature-table [scope=row] { grid-column: 1 / -1; }
+  .release-name .strip small { display: inline; margin: 0 0 0 .6em; }
+}
+/* on an upright screen he stands above and the words below him */
+@media (max-aspect-ratio: 1/1) {
+  .cover.roadmap-cover { --low: clamp(500px, 66svh, 620px); min-height: 0; }
+  .roadmap-surfer { right: auto; left: 50%; top: 0; height: max(var(--low) * .78, 72vw); translate: -56% 0; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
+  .roadmap-cover::after { background: linear-gradient(transparent 40%, rgb(3 38 61 / .82) 74%); }
+  .roadmap-logo { top: 66px; width: 118px; }
+  .roadmap-title p { max-width: 21em; margin: .5em 0 .7em; }
+}

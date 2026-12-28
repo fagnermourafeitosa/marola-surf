@@ -2,7 +2,7 @@
 //
 // Does:      loads the tag on the published page, and tells three events: part_seen, play_press and address_left.
 // Does not:  tell the address, or anything else that he wrote; count on the computer of the author; hold the page up: without the tag it goes on the same.
-// Used by:   page-markup.mjs, as a script of the page. page-behaviour.js says when an address has left.
+// Used by:   shared-parts.mjs, as a script of every page. page-address.js says when an address has left.
 const MEASUREMENT = 'G-Z7560028MD', // public by nature. The game has a property of its own
   SEEN_AFTER = 1000; // ms in the middle of the screen: who flies past has not seen it
 
@@ -34,7 +34,10 @@ function countVisit() {
 // the name of the part of the page in which something stands: a new part counts by itself
 function placeOf(element) {
   const part = element.closest('header, section, footer');
-  return part ? part.id || part.classList[0] || part.localName : 'page';
+  const place = part ? part.id || part.classList[0] || part.localName : 'page',
+    page = document.body.dataset.page;
+  // the last call and the footer stand on every page: only the page of the game leaves its name out
+  return page ? `${page}-${place}` : place;
 }
 
 // each part once for each load of the page
