@@ -51,3 +51,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 014 | [The Way In on a Phone](specs/014-2026-12-27-way-in-on-a-phone.md) | 2026-12-27 | Implemented |
 | 015 | [Three Levels, and None Is Easy](specs/015-2026-12-27-levels.md) | 2026-12-27 | Implemented |
 | 016 | [Nothing Under Play](specs/016-2026-12-27-nothing-under-play.md) | 2026-12-27 | Implemented |
+| 017 | [The Giant with the Board of Brazil](specs/017-2026-12-27-giant-with-the-brazil-board.md) | 2026-12-27 | Implemented |
