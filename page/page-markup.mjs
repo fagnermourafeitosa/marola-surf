@@ -20,6 +20,9 @@ const AUTHOR_LINKS = [
   ['LinkedIn', 'https://www.linkedin.com/in/seufagner/', 'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'],
   ['GitHub', 'https://github.com/fagnermourafeitosa', 'M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'],
 ];
+// the form "Marola landing - próxima praia" at Google Forms: who sends his address to it stands among its answers, and only the author sees them. Public by nature, it can only add somebody
+const ADDRESS_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfV07ZxuKO3R3lZuYY7OKc-yj_2GQ44RfMMrWESOIrO5FJuIg/formResponse',
+  ADDRESS_QUESTION = 'entry.1199842890';
 // a coffee for the author, paid with Pix: only banks in Brazil know it, and the English page says so. The same code is drawn in assets/pictures/coffee-pix.svg
 const COFFEE_PIX = '00020126670014BR.GOV.BCB.PIX0121fagnermoura@gmail.com0220Marola surf agradece5204000053039865802BR5920Fagner Moura Feitosa6009SAO PAULO62140510Vo3htDubFi6304A3E8';
 // the sign of WhatsApp, from simple-icons (CC0)
@@ -56,6 +59,21 @@ export function pageMarkup(lang) {
   // the same picture, but on an upright screen a square cut of it
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
   const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
+
+  // who wants to hear of something leaves his address. The words on the left hold the label of the field: page-behaviour.js answers him
+  const askAddress = (subject, words, promise = '') => `<form class="frame ask-address ${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')}">
+    <div>
+      ${words}
+    </div>
+    <div>
+      <div class="address-field">
+        <input id="${subject}-email" name="${ADDRESS_QUESTION}" type="email" required pattern=".+@.+\\..+" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="${L('your email', 'seu email')}" aria-describedby="${promise ? `${subject}-promise ` : ''}${subject}-answer">
+        <button class="plain-button">${L('Tell me', 'Me avisa')}</button>
+      </div>
+      ${promise ? `<p class="address-promise" id="${subject}-promise">${promise}</p>` : ''}
+      <p class="address-answer" id="${subject}-answer" role="status"></p>
+    </div>
+  </form>`;
 
   // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level
   const LEVEL_BOARD = 'M4 36C30 17 84 13 150 14L232 17L232 55L150 58C84 59 30 55 4 36Z',
@@ -269,6 +287,7 @@ export function pageMarkup(lang) {
   ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The whole wave from side to side: a surfer in red goes into the barrel and comes out, flies over the crest, floats over the foam and spins in the air, and 8.9 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A onda inteira, de ponta a ponta: um surfista de vermelho entra no tubo e sai, voa por cima da crista, passa flutuando por cima da espuma, gira no ar, e o 8,9 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
+${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to know more about the next waves', 'Quero saber mais das próximas ondas')}</label></h3>`)}
 
 <section class="reasons" id="why">
   <h2>${L('There is no trick button.', 'Não existe botão de manobra.')} <em>${L('The wave is in charge.', 'Quem manda é a onda.')}</em></h2>
@@ -298,6 +317,9 @@ export function pageMarkup(lang) {
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
   <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+  ${askAddress('next-beach', `<h3>${L('A new beach is coming.', 'Vem praia nova aí.')}</h3>
+      <p>${L('Leave your email and I\'ll tell you the day it opens.', 'Deixe seu email e eu te aviso no dia em que ela abrir.')}</p>
+      <label class="unseen" for="next-beach-email">${L('Your email', 'Seu email')}</label>`, L('One email per beach. Nothing else.', 'Um email por praia. Mais nada.'))}
 </section>
 
 <section class="skies" id="sky">

@@ -1,4 +1,4 @@
-// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the sign of the level, sharing, the cover under the pointer.
+// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the address he leaves, the sign of the level, sharing, the cover under the pointer.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
@@ -89,6 +89,52 @@ for (const choice of ['sky', 'board']) {
       // he may have picked another one meanwhile
       for (const picture of pictures) picture.hidden = picture !== pictureOf(picked());
     });
+}
+
+// ---- who wants to hear of the next beach or the next waves leaves his address: it goes to the form at Google that the markup names. Until it has left it stays in the field, and the words under it say why
+for (const form of document.querySelectorAll('.ask-address')) {
+  const address = form.querySelector('[type=email]'),
+    promise = form.querySelector('.address-promise'),
+    answer = form.querySelector('.address-answer');
+  let sending = false;
+  const answerAddress = (words, wrong = false) => {
+    answer.textContent = words;
+    form.classList.toggle('wrong', wrong);
+    if (promise) promise.hidden = !!words;
+  };
+  address.addEventListener('input', () => {
+    if (sending) return;
+    address.setAttribute('aria-invalid', false);
+    answerAddress('');
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (sending) return;
+    address.value = address.value.trim();
+    const looksRight = address.checkValidity();
+    address.setAttribute('aria-invalid', !looksRight);
+    if (!looksRight) {
+      answerAddress(form.dataset.wrong, true);
+      address.focus();
+      return;
+    }
+    sending = true;
+    answerAddress(form.dataset.sending);
+    let left = false;
+    try {
+      // Google lets no other page read its answer: this only tells whether the address has left
+      await fetch(form.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)), signal: AbortSignal.timeout(20000) });
+      left = true;
+    } catch {} // no network
+    sending = false;
+    if (!left) return answerAddress(form.dataset.failed, true);
+    answerAddress(form.dataset.worked);
+    form.classList.add('worked');
+    form.querySelector('.address-field').hidden = true;
+    // the button he pressed is gone: whoever uses the keyboard goes on from the answer
+    answer.tabIndex = -1;
+    answer.focus();
+  });
 }
 
 // ---- sharing: the way of the system, and where there is none the link is copied
