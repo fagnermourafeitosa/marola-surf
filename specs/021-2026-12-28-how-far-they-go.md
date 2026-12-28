@@ -100,7 +100,7 @@ The form at Google has only the address. It does not tell which field it came fr
     - the property "Marola landing", with the time zone of São Paulo and the Brazilian real, and one web stream with the address of the page;
     - of Google's automatic measures only page views and scrolls;
     - `page_place` and `email_intent` as custom dimensions, with the names "Place on the page" and "What the email is for". Without them the reports do not show the two fields;
-    - `play_press` and `address_left` as key events, so that they stand out in the reports;
+    - `address_left` as a key event, so that it stands out in the reports. **(user)** `play_press` is not one: Google sends a key event at once, the page closes as the game opens, and the tag took the cut for a failure and told the press twice;
     - the time that data is kept: [14 months instead of 2](https://support.google.com/analytics/answer/7667196), so that one season can be compared with another;
     - one exploration, "How far they go", with a sheet for each question: *Scroll*, *Jogar* and *Email*. The places, or what the address is for, stand down the side, phone and desktop across, and each cell counts people.
 15. **(proposal)** The property of the game is not touched.
@@ -126,8 +126,8 @@ There are no unit tests. Every check is made in the browser.
 - [x] 5. No address, and no part of one, is in anything sent to Analytics.
 - [x] 6. Nothing is sent from a page on the author's computer.
 - [x] 7. With Analytics blocked the page works the same, without an error in the console.
-- [ ] 8. The visit, a part seen, a press on *Play* and an address left are seen in the realtime report of "Marola landing". *Missing: the page has to be published first.*
-- [ ] 9. The exploration "How far they go" shows the places, one or two days after the page is published. *Missing: the exploration is made and still empty.*
+- [x] 8. The visit, a part seen, a press on *Play* and an address left are seen in the realtime report of "Marola landing". Seen on 2026-12-28, with one visit in each language: 2 visits, 6 parts, 2 addresses, and 3 presses for the 2 that were made. The third was the press told twice. Without the key event, 32 presses of 32 were told once.
+- [ ] 9. The exploration "How far they go" shows the places, one or two days after the page is published. *Missing: published on 2026-12-28, and Google needs these days to fill it.*
 - [x] 10. The page looks as before. Checked in the code: no style and no words changed.
 
 ---
