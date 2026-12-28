@@ -61,7 +61,7 @@ export function pageMarkup(lang) {
   const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
   // who wants to hear of something leaves his address. The words on the left hold the label of the field: page-behaviour.js answers him
-  const askAddress = (subject, words, promise = '') => `<form class="frame ask-address ${subject}" data-email-intent="${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')}">
+  const askAddress = (subject, words, promise = '', worked = L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')) => `<form class="frame ask-address ${subject}" data-email-intent="${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${worked}">
     <div>
       ${words}
     </div>
@@ -74,6 +74,10 @@ export function pageMarkup(lang) {
       <p class="address-answer" id="${subject}-answer" role="status"></p>
     </div>
   </form>`;
+
+  // the field for who waits for the mobile mode, on the cover of a phone and in the part of the phone
+  const mobileReady = L('Want to know when it\'s ready?', 'Quer saber quando ficar pronto?'),
+    mobileNoted = L('Got it.', 'Anotado.');
 
   // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level
   const LEVEL_BOARD = 'M4 36C30 17 84 13 150 14L232 17L232 55L150 58C84 59 30 55 4 36Z',
@@ -265,11 +269,13 @@ export function pageMarkup(lang) {
 <script src="${root}page-visits.js" type="module"></script>
 </head>
 <body>
+<a class="mobile-notice" href="#phone"><b class="strip">Alpha</b><span class="read-on-computer">${L('Mobile mode is being optimized.', 'O modo mobile está sendo otimizado.')}</span><span class="read-on-phone">${L('Still being optimized on phones.', 'No celular ainda está sendo otimizado.')} <em>${L('On a computer it\'s already at 100%.', 'No computador já está 100%.')}</em></span></a>
 <header class="cover">
   <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
   <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"></h1>
-  <a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a>
+  <div class="cover-phone"><a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a>
+  ${askAddress('mobile-ready-cover', `<label for="mobile-ready-cover-email">${mobileReady}</label>`, '', mobileNoted)}</div>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
@@ -298,6 +304,9 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="phone-page" id="phone">
   <h2>${L('In your pocket', 'No seu bolso')}</h2>
   <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
+  ${askAddress('mobile-ready', `<b class="strip">Alpha</b>
+      <p>${L('It still stutters, for real.', 'Ainda engasga mesmo.')}</p>
+      <h3><label for="mobile-ready-email">${mobileReady}</label></h3>`, '', mobileNoted)}
   <div class="phones">${[
     [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
     [`first-wave-paddle-${lang}`, L('The first wave on a phone: he paddles, the wave rises behind him, and one hint says what to hold', 'A primeira onda no celular: ele rema, a onda sobe atrás dele, e uma dica diz o que segurar'), 1000, 462],

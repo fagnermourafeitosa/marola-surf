@@ -3,9 +3,9 @@
 - **Specification ID**: 020
 - **Date**: 2026-12-28
 - **Slug**: mobile-is-being-optimized
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: [014 — The Way In on a Phone](014-2026-12-27-way-in-on-a-phone.md), [019 — Tell Me the Next Beach](019-2026-12-28-tell-me-the-next-beach.md), which has the field for the e-mail address.
-- **Art Direction**: none yet. The decision is taken with pictures of the running page.
+- **Art Direction**: [Mobile says that it is an alpha](../docs/ART_DIRECTION.md#mobile-says-that-it-is-an-alpha)
 
 ---
 
@@ -48,10 +48,10 @@ Who plays on a phone today takes what he sees for the finished game, and does no
 
 ## User Stories
 
-- [ ] 1. As a visitor on a phone, I want to know before I press *Play* that the mobile mode is not finished.
-- [ ] 2. As a visitor on a phone, I want to know that the game works better on a desktop, so that I can play it there.
-- [ ] 3. As a visitor, I want to leave my e-mail address and be told when mobile is at 100%.
-- [ ] 4. As a visitor on a desktop, I want to know it without being held up.
+- [x] 1. As a visitor on a phone, I want to know before I press *Play* that the mobile mode is not finished.
+- [x] 2. As a visitor on a phone, I want to know that the game works better on a desktop, so that I can play it there.
+- [x] 3. As a visitor, I want to leave my e-mail address and be told when mobile is at 100%.
+- [x] 4. As a visitor on a desktop, I want to know it without being held up.
 
 ---
 
@@ -86,12 +86,12 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 
 ## Acceptance Criteria
 
-- [ ] 1. The notice is seen without scrolling, on a desktop and on a phone, in both languages.
-- [ ] 2. On a phone *Play* and the field are both seen on the cover, and neither lies over the name or over his face.
-- [ ] 3. Everything the page had for phones is still there.
-- [ ] 4. The new fields answer as those of 019: worked, wrong address, no network.
-- [ ] 5. No error in the console, and no new sideways scroll.
-- [ ] 6. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after, and in The Story.
+- [x] 1. The notice is seen without scrolling, on a desktop and on a phone, in both languages.
+- [x] 2. On a phone *Play* and the field are both seen on the cover, and neither lies over the name or over his face.
+- [x] 3. Everything the page had for phones is still there.
+- [x] 4. The new fields answer as those of 019: worked, wrong address, no network.
+- [x] 5. No error in the console, and no new sideways scroll.
+- [x] 6. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after, and in The Story.
 
 ---
 
