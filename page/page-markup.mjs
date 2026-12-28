@@ -61,7 +61,7 @@ export function pageMarkup(lang) {
   const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
   // who wants to hear of something leaves his address. The words on the left hold the label of the field: page-behaviour.js answers him
-  const askAddress = (subject, words, promise = '') => `<form class="frame ask-address ${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')}">
+  const askAddress = (subject, words, promise = '') => `<form class="frame ask-address ${subject}" data-email-intent="${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')}">
     <div>
       ${words}
     </div>
@@ -262,6 +262,7 @@ export function pageMarkup(lang) {
 <link rel="preload" as="image" href="${asset('title/surfer.webp')}">
 <link rel="stylesheet" href="${root}page-style.css">
 <script src="${root}page-behaviour.js" defer></script>
+<script src="${root}page-visits.js" type="module"></script>
 </head>
 <body>
 <header class="cover">

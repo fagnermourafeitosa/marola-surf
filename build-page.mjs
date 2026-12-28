@@ -8,7 +8,7 @@ import { pageMarkup } from './page/page-markup.mjs';
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist/pt', { recursive: true });
 cpSync('assets', 'dist/assets', { recursive: true });
-for (const file of ['page-style.css', 'page-behaviour.js']) cpSync(`page/${file}`, `dist/${file}`);
+for (const file of ['page-style.css', 'page-behaviour.js', 'page-visits.js']) cpSync(`page/${file}`, `dist/${file}`);
 
 const missing = new Set();
 for (const [lang, folder] of [['en', 'dist/'], ['pt', 'dist/pt/']]) {
