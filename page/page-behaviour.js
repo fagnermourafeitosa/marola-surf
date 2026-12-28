@@ -1,4 +1,4 @@
-// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the sign of the level, sharing, the cover under the pointer.
+// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the address he leaves, the sign of the level, sharing, the cover under the pointer.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
@@ -89,6 +89,35 @@ for (const choice of ['sky', 'board']) {
       // he may have picked another one meanwhile
       for (const picture of pictures) picture.hidden = picture !== pictureOf(picked());
     });
+}
+
+// ---- who wants to hear of the next beach or the next waves leaves his address. A wrong one stays in the field, and the words under it say so
+for (const form of document.querySelectorAll('.ask-address')) {
+  const address = form.querySelector('input'),
+    promise = form.querySelector('.address-promise'),
+    answer = form.querySelector('.address-answer');
+  const answerAddress = (words, wrong) => {
+    answer.textContent = words;
+    if (promise) promise.hidden = !!words;
+    address.setAttribute('aria-invalid', wrong);
+  };
+  address.addEventListener('input', () => answerAddress('', false));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    address.value = address.value.trim();
+    if (!address.checkValidity()) {
+      answerAddress(form.dataset.wrong, true);
+      address.focus();
+      return;
+    }
+    // NOT SENT YET: the address goes nowhere until the form of Brevo is there (specification 019). This must not be published before
+    answerAddress(form.dataset.worked, false);
+    form.classList.add('worked');
+    form.querySelector('.address-field').hidden = true;
+    // the button he pressed is gone: whoever uses the keyboard goes on from the answer
+    answer.tabIndex = -1;
+    answer.focus();
+  });
 }
 
 // ---- sharing: the way of the system, and where there is none the link is copied

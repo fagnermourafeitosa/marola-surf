@@ -5,7 +5,7 @@
 - **Slug**: tell-me-the-next-beach
 - **Status**: In Progress
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), which has the part of the beaches.
-- **Art Direction**: none yet. The decision is added when the user has approved the look.
+- **Art Direction**: [A field for the next beach](../docs/ART_DIRECTION.md#a-field-for-the-next-beach), [A field under the film of Nazaré](../docs/ART_DIRECTION.md#a-field-under-the-film-of-nazaré).
 
 ---
 
@@ -28,8 +28,9 @@ He sees the beaches there are, and nothing tells him that another one is coming,
 ## Solution
 
 1. Under the cards of the beaches stands a promise, a field for the e-mail address and a button.
-2. The address goes from the browser straight into a list of the author at Brevo. There is no server of our own.
-3. The answer comes in the same place, without leaving the page.
+2. The same field stands a second time under *Drop in* / *Desce essa*, the button of the film of Nazaré, with other words.
+3. The address goes from the browser straight into a list of the author at Brevo. There is no server of our own.
+4. The answer comes in the same place, without leaving the page.
 
 ---
 
@@ -84,6 +85,9 @@ He sees the beaches there are, and nothing tells him that another one is coming,
 11. The form at Brevo has no captcha: with one, a field of our own cannot send.
 12. The address of the form is public and stands in the page. The API key of Brevo never enters the repository.
 13. The page keeps no address: not in the browser, not in the address bar, not in the console.
+14. **(user)** The second field, under *Desce essa*, is the same one with another label: "Quero saber mais das próximas ondas". In English: "I want to know more about the next waves".
+15. **(proposal)** The second one has only its label, the field and the button. The sentence about one email per beach stays with the first one.
+16. **(proposal)** Both fields send to the same list.
 
 ---
 

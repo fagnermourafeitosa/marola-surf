@@ -13,10 +13,10 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
 | **I want it** | 1. Cover | what it is, and *Play* | It is free and opens now |
-| | 2. Nazaré | the most beautiful wave we have, without an explanation | Look at that |
+| | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
 | **It is different** | 3. There is no trick button | the one thing no other game has | I have never seen a game like this |
 | | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard | I can do it |
-| **It is mine** | 5. Pick your beach | the places | I want to surf there |
+| **It is mine** | 5. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
 | | 6. Choose the hour | their light | Like this |
 | | 7. Make him yours | the surfer | This is me |
 | | 8. Pick your board | the choice of the game, to press right there | Which one is mine? |
@@ -92,6 +92,8 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-28 | Who has just seen the best wave could not ask for more of them | [A field under the film of Nazaré](#a-field-under-the-film-of-nazaré) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
+| 2026-12-28 | Who wants more beaches could not say so | [A field for the next beach](#a-field-for-the-next-beach) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
 | 2026-12-27 | A player can pick his board now, and the page did not show it | [Pick your board](#pick-your-board) | [018](../specs/018-2026-12-27-pick-your-board.md) |
 | 2026-12-27 | The film of the giant was from an older version of the game | [The giant with the board of Brazil](#the-giant-with-the-board-of-brazil) | [017](../specs/017-2026-12-27-giant-with-the-brazil-board.md) |
 | 2026-12-27 | Under Play stood one more sentence that is not needed | [Nothing under Play](#nothing-under-play) | [016](../specs/016-2026-12-27-nothing-under-play.md) |
@@ -134,6 +136,33 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### A field under the film of Nazaré
+
+**On the page:** not yet. The look is approved; the field still has to send the address.
+
+**The problem:** the film of Nazaré is what makes one want more, and there was nothing to ask for it. The one field stood further down, under the beaches.
+
+**The decision:** the same frame, field and button as in [A field for the next beach](#a-field-for-the-next-beach), a second time, under *Desce essa*. Only the words are others: "Quero saber mais das próximas ondas", and no sentence beside them. The yellow plate still hangs over the edge of the film, and the frame stays clear of it.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The end of the film with the plate "Desce essa", and after it the next part](assets/art-direction/a-field-under-the-film-of-nazare/before.webp) | ![Under the plate a frame with "Quero saber mais das próximas ondas", a field and a button](assets/art-direction/a-field-under-the-film-of-nazare/after.webp) |
+| Phone | ![The plate under the film, and after it the next part](assets/art-direction/a-field-under-the-film-of-nazare/before-phone.webp) | ![Under the plate the frame, with the button under the field](assets/art-direction/a-field-under-the-film-of-nazare/after-phone.webp) |
+
+### A field for the next beach
+
+**On the page:** not yet. The look is approved; the field still has to send the address.
+
+**The problem:** the visitor saw the beaches there are, and nothing told him that another one is coming, or let him ask to be told.
+
+**The decision:** under the cards of the beaches one more frame of the same kind. On the left the promise, on the right the field and its button. The field is cream like a key, but it lies deeper than the panel. The button is a dark one: *Play* stays the one main button. On a phone the button stands under the field, so that a whole address fits. A wrong address gets a red line and one sentence under it. When it worked, field and sentence go, and only the answer stays, in yellow.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The cards of the beaches, and after them the next part](assets/art-direction/a-field-for-the-next-beach/before.webp) | ![Under the cards a frame with "Vem praia nova aí.", a field and a button](assets/art-direction/a-field-for-the-next-beach/after.webp) |
+| Phone | ![The last card, and after it the next part](assets/art-direction/a-field-for-the-next-beach/before-phone.webp) | ![Under the last card the frame, with the button under the field](assets/art-direction/a-field-for-the-next-beach/after-phone.webp) |
+| The answers | There was nothing. | ![A wrong address, an address being written, and the answer that it worked](assets/art-direction/a-field-for-the-next-beach/after-answers.webp) |
 
 ### Pick your board
 

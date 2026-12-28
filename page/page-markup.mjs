@@ -57,6 +57,21 @@ export function pageMarkup(lang) {
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
   const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
+  // who wants to hear of something leaves his address. The words on the left hold the label of the field: page-behaviour.js answers him
+  const askAddress = (subject, words, promise = '') => `<form class="frame ask-address ${subject}" method="post" novalidate data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')}">
+    <div>
+      ${words}
+    </div>
+    <div>
+      <div class="address-field">
+        <input id="${subject}-email" name="EMAIL" type="email" required pattern=".+@.+\\..+" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="${L('your email', 'seu email')}" aria-describedby="${promise ? `${subject}-promise ` : ''}${subject}-answer">
+        <button class="plain-button">${L('Tell me', 'Me avisa')}</button>
+      </div>
+      ${promise ? `<p class="address-promise" id="${subject}-promise">${promise}</p>` : ''}
+      <p class="address-answer" id="${subject}-answer" role="status"></p>
+    </div>
+  </form>`;
+
   // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level
   const LEVEL_BOARD = 'M4 36C30 17 84 13 150 14L232 17L232 55L150 58C84 59 30 55 4 36Z',
     LEVEL_DROPS = [[-46, -14, 5], [-37, -35, 3.5], [-15, -46, 4.5], [11, -47, 3], [33, -38, 4.5], [46, -16, 3], [47, 13, 3.5]],
@@ -269,6 +284,7 @@ export function pageMarkup(lang) {
   ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The whole wave from side to side: a surfer in red goes into the barrel and comes out, flies over the crest, floats over the foam and spins in the air, and 8.9 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A onda inteira, de ponta a ponta: um surfista de vermelho entra no tubo e sai, voa por cima da crista, passa flutuando por cima da espuma, gira no ar, e o 8,9 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
+${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to know more about the next waves', 'Quero saber mais das próximas ondas')}</label></h3>`)}
 
 <section class="reasons" id="why">
   <h2>${L('There is no trick button.', 'Não existe botão de manobra.')} <em>${L('The wave is in charge.', 'Quem manda é a onda.')}</em></h2>
@@ -298,6 +314,9 @@ export function pageMarkup(lang) {
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
   <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+  ${askAddress('next-beach', `<h3>${L('A new beach is coming.', 'Vem praia nova aí.')}</h3>
+      <p>${L('Leave your email and I\'ll tell you the day it opens.', 'Deixe seu email e eu te aviso no dia em que ela abrir.')}</p>
+      <label class="unseen" for="next-beach-email">${L('Your email', 'Seu email')}</label>`, L('One email per beach. Nothing else.', 'Um email por praia. Mais nada.'))}
 </section>
 
 <section class="skies" id="sky">
