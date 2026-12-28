@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '2.10.0',
+    title: ['He shakes the water off sooner', 'Ele se seca mais cedo'],
+    features: [
+      { name: ['Drying off sooner', 'Ele se seca mais cedo'], words: ['Now you get to see it.', 'Agora dá para ver.'], day: '2026-12-28', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.9.0',
     title: ['He shakes the water off', 'Ele se seca'],
     features: [
