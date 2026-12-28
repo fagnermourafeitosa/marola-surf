@@ -22,9 +22,10 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 | **My wave** | 8. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
 | | 9. Moves | what can be done on it | What do I do now? |
 | | 10. Then the mark falls | what it was worth | Was it good? |
-| | 11. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
-| **Go** | 12. The glitches | a dare | Now I am curious |
-| | 13. Your wave is coming | *Play*, or send the page to a friend | Go |
+| | 11. Three levels, and none is easy | the dare: nobody tells you which wave is the good one | I know the sea, let me try |
+| | 12. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
+| **Go** | 13. The glitches | a dare | Now I am curious |
+| | 14. Your wave is coming | *Play*, or send the page to a friend | Go |
 
 Rules:
 
@@ -90,6 +91,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The game has levels now, and neither the words nor the pictures of the page showed them | [Three levels, and none is easy](#three-levels-and-none-is-easy) | [015](../specs/015-2026-12-27-levels.md) |
 | 2026-12-27 | The game has the whole screen on a phone now, and the page did not lead there | [The way in on a phone](#the-way-in-on-a-phone) | [014](../specs/014-2026-12-27-way-in-on-a-phone.md) |
 | 2026-12-27 | The green button said three different things | [One wording for WhatsApp](#one-wording-for-whatsapp) | [009](../specs/009-2026-12-27-one-wording-for-whatsapp.md) |
 | 2026-12-27 | At the end a title said what the two buttons under it say already | [Only the buttons at the end](#only-the-buttons-at-the-end) | [013](../specs/013-2026-12-27-only-the-buttons-at-the-end.md) |
@@ -128,6 +130,21 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### Three levels, and none is easy
+
+**On the page:** yes.
+
+**The problem:** since version 2.0.0 the game has levels, and the page did not say so. The large phone showed a screen without them, and the film after a wave a panel that has left the game. Three levels also sound like few.
+
+**The decision:** a part of its own after the mark, over the whole width. The small number stands there first, and the answer to it right below: "There are 3 levels. Don't think it's easy." Then why: nobody tells you which wave is the good one, one has to know the sea. How one goes up or down is not told. In the sea lies the sign of the game, large, and runs: waves come in and the number goes up. The picture is the end of the day at Cacimba do Padre, a wave that stands up behind a surfer who paddles. The large phone and the three pictures of the film are new, from version 2.0.0; the large phone of [The way in on a phone](#the-way-in-on-a-phone) goes. The films stay as they are.
+
+| | Before | After |
+|---|---|---|
+| Levels | There was nothing. | ![The end of the day, three levels, a board with a wave in it and the number](assets/art-direction/three-levels-and-none-is-easy/after-levels.webp) |
+| Levels on a phone | There was nothing. | ![The same on an upright phone](assets/art-direction/three-levels-and-none-is-easy/after-levels-phone.webp) |
+| The large phone | ![Without the sign of the level](assets/art-direction/three-levels-and-none-is-easy/before-large-phone.webp) | ![With the sign of the level](assets/art-direction/three-levels-and-none-is-easy/after-large-phone.webp) |
+| The film | ![A panel with buttons beside the picture](assets/art-direction/three-levels-and-none-is-easy/before-film.webp) | ![Clip that! over the picture](assets/art-direction/three-levels-and-none-is-easy/after-film.webp) |
 
 ### The way in on a phone
 

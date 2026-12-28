@@ -57,6 +57,15 @@ export function pageMarkup(lang) {
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
   const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
+  // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level
+  const LEVEL_BOARD = 'M4 36C30 17 84 13 150 14L232 17L232 55L150 58C84 59 30 55 4 36Z',
+    LEVEL_DROPS = [[-46, -14, 5], [-37, -35, 3.5], [-15, -46, 4.5], [11, -47, 3], [33, -38, 4.5], [46, -16, 3], [47, 13, 3.5]],
+    levelSign = `<svg class="level-sign last" viewBox="-4 -14 304 108" role="img" aria-label="${L('The sign of the level in the game: a board in which a wave comes in, and at its end the number', 'O sinal de nível do jogo: uma prancha em que uma onda vem vindo e, na ponta, o número')}">
+    <defs><clipPath id="level-board"><path d="${LEVEL_BOARD}"/></clipPath><linearGradient id="level-water" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="58"><stop offset="0" stop-color="#18c6aa"/><stop offset="1" stop-color="#028f8b"/></linearGradient></defs>
+    <g transform="translate(0 10)"><path class="level-under" d="${LEVEL_BOARD}"/><g clip-path="url(#level-board)"><g class="level-wave" transform="translate(262 0)"><path d="M-300 70V31L-96 32C-66 33-44 32-24 25C-14 20-4 17 5 21C13 25 14 33 8 37C9 31 3 28-2 31C-8 36-5 48 10 70Z" fill="url(#level-water)"/><path class="level-crest" d="M-24 25C-14 20-4 17 5 21C13 25 14 33 8 37"/></g><rect class="level-rest" x="0" y="8" width="240" height="62" fill="url(#level-water)"/><path class="level-part" d="M78 8V64M146 8V64"/></g><path class="level-edge" d="${LEVEL_BOARD}"/></g>
+    <g transform="translate(246 46)">${LEVEL_DROPS.map(([x, y, size]) => `<circle class="level-drop" cx="${x}" cy="${y}" r="${size}"/>`).join('')}</g>
+    <g class="level-round"><circle class="level-ball" cx="246" cy="46" r="34"/><text class="level-word" x="245" y="34">${L('Level', 'Nível')}</text><text class="level-number" x="243" y="69">3</text></g></svg>`;
+
   // opens the small page with the code of Pix
   const coffeeWords = L('Buy me a coffee', 'Me paga um café');
   const coffee = (look, words) => `<button type="button" class="${look} coffee-button" data-coffee aria-label="${coffeeWords}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${COFFEE_CUP}"/></svg>${words}</button>`;
@@ -261,7 +270,7 @@ export function pageMarkup(lang) {
   <h2>${L('In your pocket', 'No seu bolso')}</h2>
   <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
   <div class="phones">${[
-    ['phone', L('An off the lip on a phone held sideways, with the directions on the left and two buttons on the right', 'Uma batida num celular deitado, com as direções à esquerda e dois botões à direita'), 1688, 780],
+    [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
     [`first-wave-paddle-${lang}`, L('The first wave on a phone: he paddles, the wave rises behind him, and one hint says what to hold', 'A primeira onda no celular: ele rema, a onda sobe atrás dele, e uma dica diz o que segurar'), 1000, 462],
     [`first-wave-barrel-${lang}`, L('In the barrel on the first wave, on a phone: 1.8 seconds, and the hint to race out', 'Dentro do tubo na primeira onda, no celular: 1,8 segundo, e a dica de correr para a saída'), 1000, 462],
   ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
@@ -322,18 +331,28 @@ export function pageMarkup(lang) {
   </div>
 </section>
 
+<section class="levels" id="levels">
+  ${pictureOrSquare('pictures/levels-sea.webp', L('The end of the day at Cacimba do Padre: a wave stands up behind a surfer who paddles for it', 'Fim de tarde na Cacimba do Padre: uma onda se levanta atrás de um surfista que rema para ela'), 1920, 1080)}
+  <div class="levels-dare">
+    <h2>${L('There are 3 levels.', 'São 3 níveis.')} <em>${L('Don\'t think it\'s easy.', 'Não&nbsp;pense que&nbsp;é&nbsp;moleza.')}</em></h2>
+    <p>${L('Waves keep coming, and nobody tells you which is the good one. You have to know the sea.', 'Vem onda o tempo todo, e ninguém te diz qual é a boa. Tem que conhecer o mar.')}</p>
+  </div>
+  ${levelSign}
+  ${play(L('You\'re on', 'Valendo'), 'large')}
+</section>
+
 <section class="replay" id="replay">
   <h2>${L('Watch it again on film', 'Reveja em filme')}</h2>
   <p class="lead">${L('A good wave comes back in slow motion, with a camera for each move. Keep the best ones in your gallery. A good fall gets its picture too.', 'Onda boa volta em câmera lenta, com uma câmera para cada manobra. Guarde as melhores na sua galeria. Vaca boa também ganha foto.')}</p>
   <div class="film-strip">${[
     ['replay-barrel', L('A barrel on the strip of film', 'Um tubo na tira de filme')],
-    [`replay-choice-${lang}`, L('An air on film, with the buttons to share it and to save it', 'Um aéreo no filme, com os botões de compartilhar e de salvar')],
+    [`replay-choice-${lang}`, L('A floater on film, and over it the words to press: Clip that!', 'Um floater no filme, e em cima dele as palavras para apertar: Clipa isso!')],
     ['replay-wave', L('A wipeout cracks the film in two', 'Uma vaca racha o filme ao meio')],
   ].map(([name, words]) => picture(`pictures/${name}.webp`, words, 960, 540)).join('')}</div>
   <div class="send-wave">
     ${clip(`shared-air-${lang}`, L('The video the game makes to share: a strip of film with the name of the move, the card of Cacimba do Padre, the words "Look at this one!", the surfer in the air, and the logo of Marola', 'O vídeo que o jogo faz para compartilhar: uma tira de filme com o nome da manobra, o cartão da Cacimba do Padre, as palavras "Olha essa!", o surfista no ar e a marca Marola'), 'framed', true)}
     <div><h3>${L('Send your wave', 'Mande a sua onda')}</h3>
-    <p class="lead">${L('One press, right after the film: the game makes an upright video of the move, with sound, and it is yours to send. Add your words if you like. The move also stays in your gallery.', 'Um toque, logo depois do filme: o jogo faz um vídeo da manobra, em pé e com som, e é só mandar. Se quiser, escreva algo. A manobra ainda fica na sua galeria.')}</p></div>
+    <p class="lead">${L('One press, right after the film: the game makes an upright video of the move, with sound, and it is yours to send. The move also stays in your gallery.', 'Um toque, logo depois do filme: o jogo faz um vídeo da manobra, em pé e com som, e é só mandar. A manobra ainda fica na sua galeria.')}</p></div>
   </div>
 </section>
 
