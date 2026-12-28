@@ -243,7 +243,6 @@ export function pageMarkup(lang) {
   <a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
-    <span class="cover-promise">${L('On your phone or computer. Nothing to install.', 'No celular ou no computador. Sem instalar nada.')}</span>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
   </nav>
   <div class="cover-corner">
