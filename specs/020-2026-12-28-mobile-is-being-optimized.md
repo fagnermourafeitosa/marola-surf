@@ -30,7 +30,7 @@ Who plays on a phone today takes what he sees for the finished game, and does no
 ## Solution
 
 1. A notice at the very top of the page says that the mobile mode is being optimized.
-2. The part *In your pocket* says it too, and that on a computer the game is already at 100%. On a phone the notice at the top says that too.
+2. On a phone the same notice says that on a computer the game is already at 100%. The part *In your pocket* says that the game still stutters.
 3. In both places one can leave the e-mail address, to be told when the mobile mode is at 100%.
 
 ---
@@ -67,11 +67,14 @@ Who plays on a phone today takes what he sees for the finished game, and does no
    | Where | English | Portuguese |
    |---|---|---|
    | Mark | Alpha | Alpha |
-   | Notice at the top | Mobile mode is being optimized. | O modo mobile está sendo otimizado. |
-   | The same notice on a phone, after it **(user)** | On your computer it's already at 100%. | No seu computador já está 100%. |
-   | In your pocket | It may not run very well on a phone yet. On your computer it's already at 100%. | No celular ainda pode não funcionar muito bem. No seu computador já está 100%. |
-   | Label of the field | I'll tell you when mobile is at 100%. | Eu te aviso quando o mobile estiver 100%. |
-   | Button, answers and errors | as in 019 | as in 019 |
+   | Notice at the top, on a computer | Mobile mode is being optimized. | O modo mobile está sendo otimizado. |
+   | Notice at the top, on a phone **(user)** | Still being optimized on phones. On a computer it's already at 100%. | No celular ainda está sendo otimizado. No computador já está 100%. |
+   | In your pocket | It still stutters, for real. | Ainda engasga mesmo. |
+   | Label of the field | Want to know when it's ready? | Quer saber quando ficar pronto? |
+   | It worked | Got it. | Anotado. |
+   | Button, and what else it answers | as in 019 | as in 019 |
+
+7. **(user)** Nothing is said twice.
 
 ---
 
