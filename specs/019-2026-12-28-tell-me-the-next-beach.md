@@ -3,7 +3,7 @@
 - **Specification ID**: 019
 - **Date**: 2026-12-28
 - **Slug**: tell-me-the-next-beach
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), which has the part of the beaches.
 - **Art Direction**: none yet. The decision is added when the user has approved the look.
 
