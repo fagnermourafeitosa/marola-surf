@@ -130,6 +130,8 @@ for (const form of document.querySelectorAll('.ask-address')) {
     if (!left) return answerAddress(form.dataset.failed, true);
     answerAddress(form.dataset.worked);
     form.classList.add('worked');
+    // page-visits.js counts it
+    form.dispatchEvent(new Event('address-left', { bubbles: true }));
     form.querySelector('.address-field').hidden = true;
     // the button he pressed is gone: whoever uses the keyboard goes on from the answer
     answer.tabIndex = -1;
