@@ -91,6 +91,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | Under Play stood one more sentence that is not needed | [Nothing under Play](#nothing-under-play) | [016](../specs/016-2026-12-27-nothing-under-play.md) |
 | 2026-12-27 | The game has levels now, and neither the words nor the pictures of the page showed them | [Three levels, and none is easy](#three-levels-and-none-is-easy) | [015](../specs/015-2026-12-27-levels.md) |
 | 2026-12-27 | The game has the whole screen on a phone now, and the page did not lead there | [The way in on a phone](#the-way-in-on-a-phone) | [014](../specs/014-2026-12-27-way-in-on-a-phone.md) |
 | 2026-12-27 | The green button said three different things | [One wording for WhatsApp](#one-wording-for-whatsapp) | [009](../specs/009-2026-12-27-one-wording-for-whatsapp.md) |
@@ -130,6 +131,18 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### Nothing under Play
+
+**On the page:** yes.
+
+**The problem:** under Play stood "On your phone or computer. Nothing to install." It is not needed.
+
+**The decision:** the sentence goes, and the menu follows right after Play. It replaces the quiet line of [A quieter cover](#a-quieter-cover). The large button on a phone stays as it is.
+
+| Before | After |
+|---|---|
+| ![Play, a quiet sentence and the menu](assets/art-direction/nothing-under-play/before.webp) | ![Play and the menu](assets/art-direction/nothing-under-play/after.webp) |
 
 ### Three levels, and none is easy
 

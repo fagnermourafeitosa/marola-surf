@@ -66,8 +66,6 @@ kbd:has(svg) { padding: 0 0 .18em; }
 /* one item is always the chosen one: Play, until he points at another */
 .cover-menu a:is(:hover, :focus-visible), .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play { color: var(--ink); text-shadow: none; outline: 0; }
 .cover-menu a:is(:hover, :focus-visible)::before, .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play::before { transform: none; }
-/* what a visitor with a phone wants to know first */
-.cover-promise { margin: 0 0 calc(1 * var(--v)) .3em; font: 600 max(15px, calc(2 * var(--v)))/1.25 var(--quiet); text-shadow: 0 1px 6px rgb(58 12 24 / .9); }
 .cover-corner { position: absolute; right: 2vw; top: 2.4svh; display: flex; gap: 10px; }
 .corner-button { padding: .5em .9em .4em; border: 0; background: rgb(18 6 13 / .72); color: var(--cream); clip-path: var(--lean); font: italic 800 1.05rem/1.1 var(--loud); text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .corner-button:is(:hover, :focus-visible) { outline: 0; }
@@ -111,7 +109,7 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 /* On a phone this is the way in, large, with the icon of the game. The game itself says what each phone needs for the whole screen: the icon has to be made there, from here it would lead to this page. A tablet plays as a computer does */
 .phone-entry { display: none; }
 @media (pointer: coarse) and (max-width: 600px), (pointer: coarse) and (max-height: 600px) {
-  .cover-menu :is(.cover-play, .cover-promise) { display: none; }
+  .cover-menu .cover-play { display: none; }
   .phone-entry { position: absolute; left: 3.2vw; top: calc(4svh + min(42vw, 74svh) * .44 + 16px); display: flex; align-items: center; gap: 14px; width: min(93.6vw, 440px); padding: 9px 12px; background: var(--sun); color: var(--ink); font: italic 800 3.9rem/.86 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; box-shadow: 0 8px 26px rgb(18 6 13 / .6); animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
   .phone-entry:is(:active, :focus-visible) { background: var(--cream); outline: 0; }
   .phone-entry img { width: 78px; height: 78px; border-radius: 23%; box-shadow: 0 3px 10px rgb(18 6 13 / .45); }
