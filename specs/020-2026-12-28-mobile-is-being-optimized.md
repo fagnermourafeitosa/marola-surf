@@ -3,7 +3,7 @@
 - **Specification ID**: 020
 - **Date**: 2026-12-28
 - **Slug**: mobile-is-being-optimized
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [014 — The Way In on a Phone](014-2026-12-27-way-in-on-a-phone.md), [019 — Tell Me the Next Beach](019-2026-12-28-tell-me-the-next-beach.md), which has the field for the e-mail address.
 - **Art Direction**: none yet. The decision is taken with pictures of the running page.
 
