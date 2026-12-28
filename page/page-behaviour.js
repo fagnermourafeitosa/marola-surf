@@ -1,4 +1,4 @@
-// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the sign of the level, sharing, the cover under the pointer.
+// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the sign of the level, sharing, the cover under the pointer.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
@@ -74,12 +74,22 @@ moveButtons.forEach((button, i) => {
   });
 });
 
-// ---- the hours
-for (const button of document.querySelectorAll('[data-pick-sky]'))
-  button.addEventListener('click', () => {
-    for (const other of document.querySelectorAll('[data-pick-sky]')) other.setAttribute('aria-pressed', other === button);
-    for (const sky of document.querySelectorAll('[data-sky]')) sky.hidden = sky.dataset.sky !== button.dataset.pickSky;
-  });
+// ---- the hours and the boards: one is picked, and its picture takes the place of the other as soon as it is there
+for (const choice of ['sky', 'board']) {
+  const buttons = [...document.querySelectorAll(`[data-pick-${choice}]`)],
+    pictures = [...document.querySelectorAll(`[data-${choice}]`)],
+    picked = () => buttons.find(button => button.getAttribute('aria-pressed') === 'true').getAttribute(`data-pick-${choice}`),
+    pictureOf = name => pictures.find(picture => picture.getAttribute(`data-${choice}`) === name);
+  for (const button of buttons)
+    button.addEventListener('click', async () => {
+      for (const other of buttons) other.setAttribute('aria-pressed', other === button);
+      const wanted = pictureOf(picked());
+      wanted.loading = 'eager';
+      await wanted.decode().catch(() => {});
+      // he may have picked another one meanwhile
+      for (const picture of pictures) picture.hidden = picture !== pictureOf(picked());
+    });
+}
 
 // ---- sharing: the way of the system, and where there is none the link is copied
 for (const button of document.querySelectorAll('[data-share]'))

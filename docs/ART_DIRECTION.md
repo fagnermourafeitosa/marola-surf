@@ -19,13 +19,14 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 | **It is mine** | 5. Pick your beach | the places | I want to surf there |
 | | 6. Choose the hour | their light | Like this |
 | | 7. Make him yours | the surfer | This is me |
-| **My wave** | 8. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
-| | 9. Moves | what can be done on it | What do I do now? |
-| | 10. Then the mark falls | what it was worth | Was it good? |
-| | 11. Three levels, and none is easy | the dare: nobody tells you which wave is the good one | I know the sea, let me try |
-| | 12. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
-| **Go** | 13. The glitches | a dare | Now I am curious |
-| | 14. Your wave is coming | *Play*, or send the page to a friend | Go |
+| | 8. Pick your board | the choice of the game, to press right there | Which one is mine? |
+| **My wave** | 9. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
+| | 10. Moves | what can be done on it | What do I do now? |
+| | 11. Then the mark falls | what it was worth | Was it good? |
+| | 12. Three levels, and none is easy | the dare: nobody tells you which wave is the good one | I know the sea, let me try |
+| | 13. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
+| **Go** | 14. The glitches | a dare | Now I am curious |
+| | 15. Your wave is coming | *Play*, or send the page to a friend | Go |
 
 Rules:
 
@@ -91,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | A player can pick his board now, and the page did not show it | [Pick your board](#pick-your-board) | [018](../specs/018-2026-12-27-pick-your-board.md) |
 | 2026-12-27 | The film of the giant was from an older version of the game | [The giant with the board of Brazil](#the-giant-with-the-board-of-brazil) | [017](../specs/017-2026-12-27-giant-with-the-brazil-board.md) |
 | 2026-12-27 | Under Play stood one more sentence that is not needed | [Nothing under Play](#nothing-under-play) | [016](../specs/016-2026-12-27-nothing-under-play.md) |
 | 2026-12-27 | The game has levels now, and neither the words nor the pictures of the page showed them | [Three levels, and none is easy](#three-levels-and-none-is-easy) | [015](../specs/015-2026-12-27-levels.md) |
@@ -132,6 +134,20 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### Pick your board
+
+**On the page:** yes.
+
+**The problem:** since version 2.1.0 a player picks the board of his surfer, and the page did not show it. The screen where one makes the surfer was older than that: he stood there without a board.
+
+**The decision:** a part of its own after the surfer, with the choice of the game itself and in its look: the boards lie in two rows over the dark side of the picture, and one presses them. The surfer holds the one that is picked. Only a title, no sentence, and no number of boards, because more will come. The board of Brazil is picked at first, as in the film that follows. The screen of the maker is taken again, with the board and its tab.
+
+| | Before | After |
+|---|---|---|
+| Boards | There was nothing. | ![Six boards with their names, and a surfer who holds the board of Brazil](assets/art-direction/pick-your-board/after.webp) |
+| Boards on a phone | There was nothing. | ![The surfer above, the boards below](assets/art-direction/pick-your-board/after-phone.webp) |
+| The maker | ![He stands without a board](assets/art-direction/pick-your-board/before-maker.webp) | ![He holds his board, and there is a tab for it](assets/art-direction/pick-your-board/after-maker.webp) |
 
 ### The giant with the board of Brazil
 
