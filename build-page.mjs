@@ -1,18 +1,24 @@
-// build-page.mjs — writes the page in both languages into dist/, with everything it shows.
+// build-page.mjs — writes the page and its open roadmap in both languages into dist/, with everything they show.
 //
-// Does:      node build-page.mjs. English lies at /, Portuguese at /pt/. Stops when a file that the page names is missing.
+// Does:      node build-page.mjs. English lies at /, Portuguese at /pt/, and the roadmap at roadmap/ below each. Stops when a file that the page names is missing.
 // Used by:   .github/workflows/publish-page.yml, and whoever looks at the page: node build-page.mjs && python3 -m http.server 4173 -d dist
 import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { pageMarkup } from './page/page-markup.mjs';
+import { roadmapMarkup } from './page/roadmap-markup.mjs';
 
 rmSync('dist', { recursive: true, force: true });
-mkdirSync('dist/pt', { recursive: true });
+for (const folder of ['dist/roadmap', 'dist/pt/roadmap']) mkdirSync(folder, { recursive: true });
 cpSync('assets', 'dist/assets', { recursive: true });
-for (const file of ['page-style.css', 'page-behaviour.js', 'page-visits.js']) cpSync(`page/${file}`, `dist/${file}`);
+for (const file of ['page-style.css', 'roadmap-style.css', 'page-behaviour.js', 'page-panels.js', 'page-address.js', 'page-visits.js']) cpSync(`page/${file}`, `dist/${file}`);
 
 const missing = new Set();
-for (const [lang, folder] of [['en', 'dist/'], ['pt', 'dist/pt/']]) {
-  const html = pageMarkup(lang);
+for (const [markup, lang, folder] of [
+  [pageMarkup, 'en', 'dist/'],
+  [pageMarkup, 'pt', 'dist/pt/'],
+  [roadmapMarkup, 'en', 'dist/roadmap/'],
+  [roadmapMarkup, 'pt', 'dist/pt/roadmap/'],
+]) {
+  const html = markup(lang);
   writeFileSync(`${folder}index.html`, html);
   for (const [, path, oneCut] of html.matchAll(/(assets\/[\w./-]+)("? data-one-cut)?/g))
     // a film is named without its end: it is there wide and square, each with its still picture. One that has only one cut has no square

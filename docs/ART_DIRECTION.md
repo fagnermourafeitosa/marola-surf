@@ -92,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-28 | Nobody could see on the page that the game grows, nor what may come | [An open roadmap](#an-open-roadmap) | [022](../specs/022-2026-12-28-open-roadmap.md) |
 | 2026-12-28 | The page invited to play on a phone and did not say that the game still stutters there | [Mobile says that it is an alpha](#mobile-says-that-it-is-an-alpha) | [020](../specs/020-2026-12-28-mobile-is-being-optimized.md) |
 | 2026-12-28 | Who has just seen the best wave could not ask for more of them | [A field under the film of Nazaré](#a-field-under-the-film-of-nazaré) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
 | 2026-12-28 | Who wants more beaches could not say so | [A field for the next beach](#a-field-for-the-next-beach) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
@@ -123,6 +124,30 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### An open roadmap
+
+**On the page:** yes.
+
+**The problem:** the page shows the game of today. What came when stood only on GitHub, and what may come stood nowhere.
+
+**The decision:** a page of its own in the same design system. Its cover is lower than the one of the page and closes with the yellow line of the film of Nazaré; on it he rides a green wave, from the film of the game, and *Play* stands beside him. Below stand two tables in the frame of the game, one for the releases and one for the proposals: feature, day, status. Each version has a yellow strip, the status is flat, because it is only to be read. On a phone each feature is a small block. Under the proposals one can send an idea. The page ends as the page of the game does, with *Play*, the coffee and the footer, and the line about mobile stands on top of it too. **A row never reveals a mechanic of the game.**
+
+The way in is a dark button in the upper corner of the cover. Where it would lie on the logo, on a phone and in a narrow window, it is the last word of the menu.
+
+There was no such page before, so it has only its own pictures:
+
+| Wide window | Phone |
+|---|---|
+| ![The open roadmap: a surfer on a green wave, the title, Play, and below the table of the releases](assets/art-direction/open-roadmap/after-roadmap.webp) | ![The same on a phone, the surfer above and the title below him](assets/art-direction/open-roadmap/after-roadmap-phone.webp) |
+| ![The table of the proposals and the form for an idea](assets/art-direction/open-roadmap/after-proposals.webp) | |
+
+The way in, on the cover of the page:
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The cover with three buttons in the corner](assets/art-direction/open-roadmap/before.webp) | ![A fourth, dark one before them: Open roadmap](assets/art-direction/open-roadmap/after.webp) |
+| Phone | ![The menu ends with Your mark](assets/art-direction/open-roadmap/before-phone.webp) | ![After it stands Open roadmap](assets/art-direction/open-roadmap/after-phone.webp) |
 
 ### The man on the cover is the man of the game
 

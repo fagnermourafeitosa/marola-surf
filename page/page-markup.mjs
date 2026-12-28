@@ -3,10 +3,9 @@
 // Does:      gives the HTML of one language. Words stand where they are used: L('English', 'Português').
 // Used by:   build-page.mjs.
 import { readFileSync } from 'node:fs';
+import { GAME_ADDRESS, sharedParts } from './shared-parts.mjs';
 
 const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));
-export const PAGE_ADDRESS = 'https://fagnermourafeitosa.github.io/marola-surf/';
-const GAME_ADDRESS = 'https://marola.xokepoint.com';
 
 // the clip of each move, by the name the game gives it. A carve has none: its drawing says it
 const CLIP_OF_MOVE = { lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', pigdog: 'pigdog', spin: 'spin-360', air: 'air', air360: 'air-360' };
@@ -16,27 +15,14 @@ const FLAGS = {
   br: '<path fill="#1e9a52" d="M0 0h30v20H0z"/><path fill="#ffc53a" d="M15 2 27.4 10 15 18 2.6 10z"/><circle cx="15" cy="10" r="4.5" fill="#223a78"/><path fill="none" stroke="#fff3d6" stroke-width="1.3" d="M10.8 8.9q4.9-.9 8.3 2.6"/>',
   us: `<path fill="#fff3d6" d="M0 0h30v20H0z"/>${[0, 1, 2, 3].map(i => `<path fill="#d8392b" d="M0 ${((i * 40) / 7).toFixed(2)}h30v2.86H0z"/>`).join('')}<path fill="#223a78" d="M0 0h13v11.43H0z"/>${[2.6, 6.5, 10.4].flatMap(x => [2.7, 5.7, 8.7].map(y => `<circle cx="${x}" cy="${y}" r=".95" fill="#fff3d6"/>`)).join('')}`,
 };
-const AUTHOR_LINKS = [
-  ['LinkedIn', 'https://www.linkedin.com/in/seufagner/', 'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'],
-  ['GitHub', 'https://github.com/fagnermourafeitosa', 'M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'],
-];
 // the form "Marola landing - próxima praia" at Google Forms: who sends his address to it stands among its answers, and only the author sees them. Public by nature, it can only add somebody
 const ADDRESS_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfV07ZxuKO3R3lZuYY7OKc-yj_2GQ44RfMMrWESOIrO5FJuIg/formResponse',
   ADDRESS_QUESTION = 'entry.1199842890';
-// a coffee for the author, paid with Pix: only banks in Brazil know it, and the English page says so. The same code is drawn in assets/pictures/coffee-pix.svg
-const COFFEE_PIX = '00020126670014BR.GOV.BCB.PIX0121fagnermoura@gmail.com0220Marola surf agradece5204000053039865802BR5920Fagner Moura Feitosa6009SAO PAULO62140510Vo3htDubFi6304A3E8';
-// the sign of WhatsApp, from simple-icons (CC0)
-const WHATSAPP_SIGN = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z';
-const COFFEE_CUP = 'M3 8h14v7.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 9h1.6a3.9 3.9 0 0 1 0 7.8h-2l.5-2.1h1.5a1.8 1.8 0 0 0 0-3.6H17zM2 21.7h16v1.7H2zM6.4 1c-1.5 1.9 1.4 3 0 5.2h1.9c1.4-2.2-1.5-3.3 0-5.2zM11 1c-1.5 1.9 1.4 3 0 5.2h1.9c1.4-2.2-1.5-3.3 0-5.2z';
 const ARROW_TURN = { up: 0, right: 90, down: 180, left: 270 };
 const arrow = way => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6" transform="rotate(${ARROW_TURN[way]} 12 12)"/></svg>`;
 
 export function pageMarkup(lang) {
-  const pt = lang === 'pt',
-    L = (en, ptWords) => (pt ? ptWords : en),
-    root = pt ? '../' : '',
-    asset = path => `${root}assets/${path}`,
-    address = pt ? `${PAGE_ADDRESS}pt/` : PAGE_ADDRESS,
+  const { pt, L, asset, play, head, mobileNotice, corner, addressForm, lastCall, footer } = sharedParts(lang),
     title = L('Marola: there is no trick button', 'Marola: não existe botão de manobra'),
     about = L(
       'A surfing game in your browser. The wave, the wind and your weight decide what happens. Free, nothing to install.',
@@ -58,22 +44,10 @@ export function pageMarkup(lang) {
   const picture = (path, words, width, height) => `<img src="${asset(path)}" alt="${words}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
   // the same picture, but on an upright screen a square cut of it
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
-  const play = (words, extra = '', beach = '') => `<a class="plate ${extra}" href="${GAME_ADDRESS}${beach}">${words}</a>`;
 
-  // who wants to hear of something leaves his address. The words on the left hold the label of the field: page-behaviour.js answers him
-  const askAddress = (subject, words, promise = '', worked = L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')) => `<form class="frame ask-address ${subject}" data-email-intent="${subject}" action="${ADDRESS_FORM}" method="post" novalidate data-sending="${L('Sending…', 'Enviando…')}" data-failed="${L('It didn\'t go through. Try again.', 'Não foi. Tente de novo.')}" data-wrong="${L('That email doesn\'t look right.', 'Esse email não parece certo.')}" data-worked="${worked}">
-    <div>
-      ${words}
-    </div>
-    <div>
-      <div class="address-field">
-        <input id="${subject}-email" name="${ADDRESS_QUESTION}" type="email" required pattern=".+@.+\\..+" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="${L('your email', 'seu email')}" aria-describedby="${promise ? `${subject}-promise ` : ''}${subject}-answer">
-        <button class="plain-button">${L('Tell me', 'Me avisa')}</button>
-      </div>
-      ${promise ? `<p class="address-promise" id="${subject}-promise">${promise}</p>` : ''}
-      <p class="address-answer" id="${subject}-answer" role="status"></p>
-    </div>
-  </form>`;
+  // who wants to hear of something leaves his address. The words on the left hold the label of the field
+  const askAddress = (subject, words, promise = '', worked = L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')) =>
+    addressForm({ subject, form: ADDRESS_FORM, question: ADDRESS_QUESTION, words, button: L('Tell me', 'Me avisa'), worked, promise });
 
   // the field for who waits for the mobile mode, on the cover of a phone and in the part of the phone
   const mobileReady = L('Want to know when it\'s ready?', 'Quer saber quando ficar pronto?'),
@@ -88,21 +62,6 @@ export function pageMarkup(lang) {
     <g transform="translate(246 46)">${LEVEL_DROPS.map(([x, y, size]) => `<circle class="level-drop" cx="${x}" cy="${y}" r="${size}"/>`).join('')}</g>
     <g class="level-round"><circle class="level-ball" cx="246" cy="46" r="34"/><text class="level-word" x="245" y="34">${L('Level', 'Nível')}</text><text class="level-number" x="243" y="69">3</text></g></svg>`;
 
-  // opens the small page with the code of Pix
-  const coffeeWords = L('Buy me a coffee', 'Me paga um café');
-  const coffee = (look, words) => `<button type="button" class="${look} coffee-button" data-coffee aria-label="${coffeeWords}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${COFFEE_CUP}"/></svg>${words}</button>`;
-
-  // the page goes to a friend as a link: WhatsApp opens with the words ready, and he only picks the friend
-  const invitation = L('Look at this surfing game, it runs right in the browser. Your first wave is a barrel:', 'Olha esse jogo de surfe, roda direto no navegador. Sua primeira onda já é um tubo:'),
-    whatsApp = (look, words) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(`${invitation} ${address}`)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
-
-  const CC_BY = version => `<a href="https://creativecommons.org/licenses/by/${version}/">CC BY ${version}</a>`;
-  // what others made, who made it, and the licence, which asks to be named
-  const CREDITS = [
-    [L('Face of the surfer', 'Rosto do surfista'), `${L('The scan "Infinite", by Lee Perry-Smith', 'Escaneamento "Infinite", de Lee Perry-Smith')}, <a href="https://www.triplegangers.com">Triplegangers</a>`, CC_BY('3.0')],
-    [L('Short shorts', 'Sunga'), 'Mindfront, MakeHuman Community', CC_BY('4.0')],
-    [L('Skin tones', 'Tons de pele'), `Monk Skin Tone Scale, ${L('by', 'de')} Ellis Monk`, CC_BY('4.0')],
-  ];
   // in the order of the page
   const MENU = [
     ['phone', L('On your phone', 'No celular')],
@@ -239,37 +198,8 @@ export function pageMarkup(lang) {
     ],
   ];
 
-  return `<!doctype html>
-<html lang="${pt ? 'pt-BR' : 'en'}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title}</title>
-<meta name="description" content="${about}">
-<meta name="theme-color" content="#e2483f">
-<link rel="canonical" href="${address}">
-<link rel="alternate" hreflang="en" href="${PAGE_ADDRESS}">
-<link rel="alternate" hreflang="pt" href="${PAGE_ADDRESS}pt/">
-<link rel="alternate" hreflang="x-default" href="${PAGE_ADDRESS}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Marola">
-<meta property="og:title" content="${title}">
-<meta property="og:description" content="${about}">
-<meta property="og:url" content="${address}">
-<meta property="og:image" content="${PAGE_ADDRESS}assets/share/share-${lang}.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${L('A surfer with a board under the arm in front of a red sunset bay, and the logo of Marola', 'Um surfista com a prancha debaixo do braço diante da baía no pôr do sol, e a marca Marola')}">
-<meta property="og:locale" content="${pt ? 'pt_BR' : 'en_US'}">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${asset('brand/marola-icon.svg')}" type="image/svg+xml">
-<link rel="preload" as="image" href="${asset('title/surfer.webp')}">
-<link rel="stylesheet" href="${root}page-style.css">
-<script src="${root}page-behaviour.js" defer></script>
-<script src="${root}page-visits.js" type="module"></script>
-</head>
-<body>
-<a class="mobile-notice" href="#phone"><b class="strip">Alpha</b><span class="read-on-computer">${L('Mobile mode is being optimized.', 'O modo mobile está sendo otimizado.')}</span><span class="read-on-phone">${L('Still being optimized on phones.', 'No celular ainda está sendo otimizado.')} <em>${L('On a computer it\'s already at 100%.', 'No computador já está 100%.')}</em></span></a>
+  return `${head({ title, about, firstPicture: 'title/surfer.webp', scripts: ['page-behaviour.js', 'page-panels.js', 'page-address.js'] })}<body>
+${mobileNotice}
 <header class="cover">
   <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
   <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
@@ -279,13 +209,9 @@ export function pageMarkup(lang) {
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
+    <a class="menu-roadmap" href="roadmap/">Open roadmap</a>
   </nav>
-  <div class="cover-corner">
-    ${coffee('corner-button', `<span class="long">${coffeeWords}</span><span class="short" aria-hidden="true">${L('Coffee', 'Café')}</span>`)}
-    ${whatsApp('corner-button', L('WhatsApp it', 'Manda no zap'))}
-    <a class="corner-button" href="${pt ? '../' : 'pt/'}" hreflang="${pt ? 'en' : 'pt'}" lang="${pt ? 'en' : 'pt-BR'}">${pt ? 'English' : 'Português'}</a>
-  </div>
-</header>
+${corner('    <a class="corner-button corner-roadmap" href="roadmap/"><span class="long">Open </span>roadmap</a>\n')}</header>
 
 <main>
 <section class="wave" id="wave">
@@ -410,36 +336,9 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
   <p aria-live="polite">${L('Some are secrets. Some are plain bugs (left in on purpose, lol). The fun is telling which is which.', 'Uns são segredo. Outros são erros mesmo (deixados propositalmente kk). A graça é descobrir qual é qual.')}</p>
 </section>
 
-<section class="last-call">
-  <h2>${L('Your wave is coming.', 'Sua onda está vindo.')}</h2>
-  <p>${L('The first one is a barrel: the game shows you what to press and waits for you. Free, in the browser.', 'A primeira já é um tubo: o jogo mostra o que apertar e espera por você. De graça, no navegador.')}</p>
-  ${play(L('Play', 'Jogar'), 'huge')}
-  <div class="send-page">
-    ${whatsApp('plate', L('WhatsApp it', 'Manda no zap'))}
-    <button type="button" class="plain-button" data-share data-title="${title}" data-copied="${L('Link copied', 'Link copiado')}">${L('Share the link', 'Compartilhar o link')}</button>
-  </div>
-</section>
-</main>
+${lastCall(title)}</main>
 
-<footer>
-  <div class="author">${coffee('plate', coffeeWords)}<p>${L('Made by', 'Feito por')} Fagner Moura <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="${L('with love', 'com amor')}"><path d="M12 21.4C5.2 16.2 1 12.4 1 7.6 1 4.2 3.6 1.8 6.7 1.8c2.2 0 4.2 1.2 5.3 3.2 1.100-2 3.100-3.2 5.300-3.200C20.400 1.800 23 4.2 23 7.600c0 4.800-4.2 8.600-11 13.800Z"/></svg></p><div class="author-links">${AUTHOR_LINKS.map(([name, address, shape]) => `<a href="${address}" rel="me noopener" aria-label="${name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${shape}"/></svg></a>`).join('')}</div></div>
-  <p><i>Marola</i> ${L('is Brazilian Portuguese for a small wave. Don\'t believe it.', 'é onda pequena. Não acredite.')}</p>
-  <p><button type="button" class="credits-link" data-credits>${L('Credits', 'Créditos')}</button></p>
-</footer>
-<dialog class="frame credits" aria-labelledby="credits-title">
-  <h3 id="credits-title">${L('Credits', 'Créditos')}</h3>
-  <dl>${CREDITS.map(([what, made, licence]) => `<div><dt>${what}</dt><dd>${made}</dd><dd>${licence}</dd></div>`).join('')}</dl>
-  <p>${L('All three were changed for the game.', 'Os três foram modificados para o jogo.')}</p>
-  <form method="dialog"><button class="plain-button">${L('Close', 'Fechar')}</button></form>
-</dialog>
-<dialog class="frame coffee" aria-labelledby="coffee-title">
-  <h3 id="coffee-title">${coffeeWords}</h3>
-  <p>${L('Any amount you like, by Pix, from a bank in Brazil.', 'Por Pix, no valor que você quiser.')}</p>
-  <img src="${asset('pictures/coffee-pix.svg')}" alt="${L('QR code of Pix for Fagner Moura Feitosa', 'QR code do Pix para Fagner Moura Feitosa')}" width="240" height="240" loading="lazy">
-  <button type="button" class="plate" data-copy-pix="${COFFEE_PIX}" data-copied="${L('Code copied', 'Código copiado')}">${L('Copy the Pix code', 'Copiar código Pix')}</button>
-  <form method="dialog"><button class="plain-button">${L('Close', 'Fechar')}</button></form>
-</dialog>
-</body>
+${footer}</body>
 </html>
 `;
 }
