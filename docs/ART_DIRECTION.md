@@ -12,10 +12,10 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
-| **I want it** | 1. Cover | what it is, and *Play* | It is free and opens now |
+| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is an alpha, and on a phone a field for who wants to hear when it is ready | It is free and opens now |
 | | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
 | **It is different** | 3. There is no trick button | the one thing no other game has | I have never seen a game like this |
-| | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard | I can do it |
+| | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard; and that on a phone it still stutters, with the same field | I can do it |
 | **It is mine** | 5. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
 | | 6. Choose the hour | their light | Like this |
 | | 7. Make him yours | the surfer | This is me |
@@ -92,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-28 | The page invited to play on a phone and did not say that the game still stutters there | [Mobile says that it is an alpha](#mobile-says-that-it-is-an-alpha) | [020](../specs/020-2026-12-28-mobile-is-being-optimized.md) |
 | 2026-12-28 | Who has just seen the best wave could not ask for more of them | [A field under the film of Nazaré](#a-field-under-the-film-of-nazaré) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
 | 2026-12-28 | Who wants more beaches could not say so | [A field for the next beach](#a-field-for-the-next-beach) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
 | 2026-12-27 | A player can pick his board now, and the page did not show it | [Pick your board](#pick-your-board) | [018](../specs/018-2026-12-27-pick-your-board.md) |
@@ -136,6 +137,20 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### Mobile says that it is an alpha
+
+**On the page:** yes.
+
+**The problem:** the page invites to play on a phone, and the game does not run well there yet. Who tried it took that for the finished game, and nothing asked him to come back.
+
+**The decision:** a dark line at the very top says so, with *Alpha* on a yellow strip. On a computer it is one quiet sentence. On a phone it also says, in yellow, that on a computer the game is already at 100%, and the field for the e-mail address hangs under *Play*, flat and dark, so that *Play* stays the one thing to press. *In your pocket* says it plainly, "Ainda engasga mesmo.", in the same frame as the other fields. **Every thing is said once:** a word that the line above has already said does not come again. All that the page had for phones stays.
+
+| | Before | After |
+|---|---|---|
+| Phone | ![The cover: buttons, logo, Play, the surfer](assets/art-direction/mobile-says-that-it-is-an-alpha/before-phone.webp) | ![Over it a dark line with Alpha, and under Play a field with "Quer saber quando ficar pronto?"](assets/art-direction/mobile-says-that-it-is-an-alpha/after-phone.webp) |
+| Wide window | ![The cover](assets/art-direction/mobile-says-that-it-is-an-alpha/before.webp) | ![The cover under a dark line with one sentence](assets/art-direction/mobile-says-that-it-is-an-alpha/after.webp) |
+| In your pocket | ![The title and the pictures of the phones](assets/art-direction/mobile-says-that-it-is-an-alpha/before-pocket.webp) | ![Between them a frame with Alpha, "Ainda engasga mesmo." and the field](assets/art-direction/mobile-says-that-it-is-an-alpha/after-pocket.webp) |
 
 ### A field under the film of Nazaré
 
