@@ -8,6 +8,14 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '2.9.0',
+    title: ['He shakes the water off', 'Ele se seca'],
+    features: [
+      { name: ['Hair that moves', 'Cabelo em movimento'], words: ['He gets the water out of his hair, each style in its own way.', 'Ele tira a água do cabelo, cada corte do seu jeito.'], day: '2026-12-28', status: 'inTheGame' },
+      { name: ['Tiger shark on two more beaches', 'Tubarão-tigre em mais duas praias'], words: ['At Zé Pequeno and Pipeline.', 'Em Zé Pequeno e Pipeline.'], day: '2026-12-28', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.8.0',
     title: ['Wet hair', 'Cabelo molhado'],
     features: [
