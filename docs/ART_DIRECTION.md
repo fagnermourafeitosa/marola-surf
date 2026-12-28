@@ -91,6 +91,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-27 | The film of the giant was from an older version of the game | [The giant with the board of Brazil](#the-giant-with-the-board-of-brazil) | [017](../specs/017-2026-12-27-giant-with-the-brazil-board.md) |
 | 2026-12-27 | Under Play stood one more sentence that is not needed | [Nothing under Play](#nothing-under-play) | [016](../specs/016-2026-12-27-nothing-under-play.md) |
 | 2026-12-27 | The game has levels now, and neither the words nor the pictures of the page showed them | [Three levels, and none is easy](#three-levels-and-none-is-easy) | [015](../specs/015-2026-12-27-levels.md) |
 | 2026-12-27 | The game has the whole screen on a phone now, and the page did not lead there | [The way in on a phone](#the-way-in-on-a-phone) | [014](../specs/014-2026-12-27-way-in-on-a-phone.md) |
@@ -131,6 +132,18 @@ Rules:
 | Wide window | ![The cover with a man with short curly black hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before.webp) | ![The same cover with a man with messy reddish-brown hair](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after.webp) |
 | Phone | ![The cover on a phone, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-phone.webp) | ![The cover on a phone, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-phone.webp) |
 | Shared link | ![The picture of the link, with the man of before](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/before-share.webp) | ![The picture of the link, with the man of the game](assets/art-direction/the-man-on-the-cover-is-the-man-of-the-game/after-share.webp) |
+
+### The giant with the board of Brazil
+
+**On the page:** yes.
+
+**The problem:** the film of "Then the horn blows." showed an older version of the game: he paddled as he no longer does, and there was only one board.
+
+**The decision:** the same scene again in the game of today, with the board of Brazil. Pipeline by day, one move: he paddles, drops in, turns at the bottom and hits the lip. The angle stays: the camera of the game begins near, the wall fills the picture, it opens in the drop and turns with him until the coast shows. The tip and the sign of the level are left out, because the cut would show only half of them.
+
+| Before | After |
+|---|---|
+| ![After the off the lip, on a white board with a yellow nose](assets/art-direction/giant-with-the-brazil-board/before.webp) | ![After the off the lip, on the board of Brazil](assets/art-direction/giant-with-the-brazil-board/after.webp) |
 
 ### Nothing under Play
 
