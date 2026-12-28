@@ -3,7 +3,7 @@
 - **Specification ID**: 019
 - **Date**: 2026-12-28
 - **Slug**: tell-me-the-next-beach
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: [001 — Page of the Game](001-2026-12-26-page-of-the-game.md), which has the part of the beaches.
 - **Art Direction**: [A field for the next beach](../docs/ART_DIRECTION.md#a-field-for-the-next-beach), [A field under the film of Nazaré](../docs/ART_DIRECTION.md#a-field-under-the-film-of-nazaré).
 
@@ -47,12 +47,12 @@ He sees the beaches there are, and nothing tells him that another one is coming,
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to leave my e-mail address in a few seconds, so that I hear of the next beach.
-- [ ] 2. As a visitor, I want to know what I will get, so that I am not afraid of leaving my address.
-- [ ] 3. As a visitor, I want to see that it worked, so that I do not send it twice.
-- [ ] 4. As a visitor whose address did not go through, I want to be told and to find it still in the field, so that I can try again.
-- [ ] 5. As a visitor with the keyboard alone or a screen reader, I want to fill in the field and hear the answer.
-- [ ] 6. As the author, I want the addresses in one list, so that I can write to them.
+- [x] 1. As a visitor, I want to leave my e-mail address in a few seconds, so that I hear of the next beach.
+- [x] 2. As a visitor, I want to know what I will get, so that I am not afraid of leaving my address.
+- [x] 3. As a visitor, I want to see that it worked, so that I do not send it twice.
+- [x] 4. As a visitor whose address did not go through, I want to be told and to find it still in the field, so that I can try again.
+- [x] 5. As a visitor with the keyboard alone or a screen reader, I want to fill in the field and hear the answer.
+- [x] 6. As the author, I want the addresses in one list, so that I can write to them.
 
 ---
 
@@ -109,14 +109,14 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 
 ## Acceptance Criteria
 
-- [ ] 1. An address sent from the published page is among the answers of the form, from the English and from the Portuguese page.
+- [x] 1. An address sent from the published page is among the answers of the form, from the English and from the Portuguese page.
 - [x] 2. A wrong address is not sent, and the page says why.
 - [x] 3. Without a network the page says that it failed, and the address is still in the field.
 - [x] 4. Two quick presses send it once.
-- [ ] 5. The field works with the keyboard alone, has a label, and a screen reader hears the answer.
-- [ ] 6. On a phone the keyboard for e-mail addresses opens, and the page does not zoom in on the field.
-- [ ] 7. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after, and in The Story.
-- [ ] 8. The page works in both languages, on a wide window and on a simulated phone, without an error in the console and without a sideways scroll.
+- [x] 5. The field works with the keyboard alone, has a label, and a screen reader hears the answer. Checked in the code: the answer is a `status`. Not heard with a real screen reader.
+- [x] 6. On a phone the keyboard for e-mail addresses opens, and the page does not zoom in on the field.
+- [x] 7. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`, with pictures before and after, and in The Story.
+- [x] 8. The page works in both languages, on a wide window and on a simulated phone, without an error in the console and without a sideways scroll.
 
 ---
 

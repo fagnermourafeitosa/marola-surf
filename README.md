@@ -53,4 +53,4 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 | 016 | [Nothing Under Play](specs/016-2026-12-27-nothing-under-play.md) | 2026-12-27 | Implemented |
 | 017 | [The Giant with the Board of Brazil](specs/017-2026-12-27-giant-with-the-brazil-board.md) | 2026-12-27 | Implemented |
 | 018 | [Pick Your Board](specs/018-2026-12-27-pick-your-board.md) | 2026-12-27 | Implemented |
-| 019 | [Tell Me the Next Beach](specs/019-2026-12-28-tell-me-the-next-beach.md) | 2026-12-28 | In Progress |
+| 019 | [Tell Me the Next Beach](specs/019-2026-12-28-tell-me-the-next-beach.md) | 2026-12-28 | Implemented |

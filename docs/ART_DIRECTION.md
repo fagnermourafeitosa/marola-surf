@@ -139,7 +139,7 @@ Rules:
 
 ### A field under the film of Nazaré
 
-**On the page:** not yet. The look is approved; the field still has to send the address.
+**On the page:** yes.
 
 **The problem:** the film of Nazaré is what makes one want more, and there was nothing to ask for it. The one field stood further down, under the beaches.
 
@@ -152,7 +152,7 @@ Rules:
 
 ### A field for the next beach
 
-**On the page:** not yet. The look is approved; the field still has to send the address.
+**On the page:** yes.
 
 **The problem:** the visitor saw the beaches there are, and nothing told him that another one is coming, or let him ask to be told.
 
