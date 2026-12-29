@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '3.5.0',
+    title: ['Surfing fills the screen', 'O surfe enche a tela'],
+    features: [
+      { name: ['Surfing fills the screen', 'O surfe enche a tela'], words: ['The surfer up close on every wave, on a computer too.', 'O surfista de perto em toda onda, no computador também.'], day: '2026-12-29', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '3.1.0',
     title: ['A new beach: Itaúna', 'Praia nova: Itaúna'],
     features: [
