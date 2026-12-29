@@ -8,6 +8,15 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '3.0.0',
+    title: ['Feel the wave', 'Sinta a onda'],
+    features: [
+      { name: ['Improved gameplay', 'Jogabilidade aprimorada'], words: ['The wave is in your fingers.', 'A onda na ponta dos dedos.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Learn to surf', 'Aprender a surfar'], words: ['Everything, or only what you want.', 'Tudo, ou só o que você quiser.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Two new lessons', 'Duas aulas novas'], words: ['Find the right wave, and drop in right.', 'Achar a onda certa e descer certo.'], day: '2026-12-29', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.13.0',
     title: ['A woman surfer', 'Uma surfista mulher'],
     features: [

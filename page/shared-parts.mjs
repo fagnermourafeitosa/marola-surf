@@ -31,8 +31,8 @@ export function sharedParts(lang, path = '') {
   const coffee = (look, words) => `<button type="button" class="${look} coffee-button" data-coffee aria-label="${coffeeWords}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${COFFEE_CUP}"/></svg>${words}</button>`;
 
   // the page goes to a friend as a link: WhatsApp opens with the words ready, and he only picks the friend
-  const invitation = L('Look at this surfing game, it runs right in the browser. Your first wave is a barrel:', 'Olha esse jogo de surfe, roda direto no navegador. Sua primeira onda já é um tubo:'),
-    whatsApp = (look, words) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(`${invitation} ${home}`)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
+  const invitation = L('Look at this surfing game, it runs right in the browser. Bet you can\'t get barreled:', 'Olha esse jogo de surfe, roda direto no navegador. Duvido você pegar um tubo:'),
+    whatsApp = (look, words, message = `${invitation} ${home}`) => `<a class="${look} whatsapp-button" href="https://wa.me/?text=${encodeURIComponent(message)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${WHATSAPP_SIGN}"/></svg>${words}</a>`;
 
   const CC_BY = version => `<a href="https://creativecommons.org/licenses/by/${version}/">CC BY ${version}</a>`;
   // what others made, who made it, and the licence, which asks to be named
@@ -130,5 +130,5 @@ ${first}    ${coffee('corner-button', `<span class="long">${coffeeWords}</span><
 </dialog>
 `;
 
-  return { pt, L, asset, play, head, mobileNotice, corner, addressForm, lastCall, footer };
+  return { pt, L, asset, play, head, mobileNotice, corner, whatsApp, addressForm, lastCall, footer };
 }

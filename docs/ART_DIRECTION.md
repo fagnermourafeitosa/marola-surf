@@ -14,19 +14,21 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 |---|---|---|---|
 | **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is an alpha, and on a phone a field for who wants to hear when it is ready | It is free and opens now |
 | | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
-| **It is different** | 3. There is no trick button | the one thing no other game has | I have never seen a game like this |
-| | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard; and that on a phone it still stutters, with the same field | I can do it |
-| **It is mine** | 5. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
-| | 6. Choose the hour | their light | Like this |
-| | 7. The surfer is you | the surfer | This is me |
-| | 8. Pick your board | the choice of the game, to press right there | Which one is mine? |
-| **My wave** | 9. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
-| | 10. Moves | what can be done on it | What do I do now? |
-| | 11. Then the mark falls | what it was worth | Was it good? |
-| | 12. Three levels, and none is easy | the dare: nobody tells you which wave is the good one | I know the sea, let me try |
-| | 13. Watch it again, send your wave | the wave becomes something to show | My friend has to see this |
-| **Go** | 14. The glitches | a dare | Now I am curious |
-| | 15. Your wave is coming | *Play*, or send the page to a friend | Go |
+| | 3. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
+| **It is different** | 4. There is no trick button | the one thing no other game has | I have never seen a game like this |
+| | 5. In your pocket | four directions, one button, one brake: under the thumbs, which left-handed players can swap; and that on a phone it still stutters, with the same field | I can do it |
+| | 6. Learn to surf | the menu of the lessons: all of it, or one thing | It will show me how |
+| **It is mine** | 7. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
+| | 8. Choose the hour | their light | Like this |
+| | 9. Make it you | the surfer | This is me |
+| | 10. Pick your board | the choice of the game, to press right there | Which one is mine? |
+| **My wave** | 11. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
+| | 12. Moves | what can be done on it | What do I do now? |
+| | 13. Then the mark falls | what it was worth | Was it good? |
+| | 14. Three levels, and none is easy | the dare: nobody tells you which wave is the good one | I know the sea, let me try |
+| | 15. Watch it again | the wave becomes a film | I want to see that once more |
+| **Go** | 16. The glitches | a dare | Now I am curious |
+| | 17. Your wave is coming | *Play*, or send the page to a friend | Go |
 
 Rules:
 
@@ -92,6 +94,9 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | The two spins were taught with keys that nobody needs | [Let go of the spin](#let-go-of-the-spin) | none: the steps of the game |
+| 2026-12-29 | Nothing on the page asked one to challenge a friend | [Challenge a friend](#challenge-a-friend) | none: approved on the page |
+| 2026-12-29 | Version 3.0 was out, and the page said nothing of what it brought | [Version 3 on the page](#version-3-on-the-page) | none: approved on the page |
 | 2026-12-29 | The surfers of the game were modelled anew, and the page still showed the old one | [The surfers of today](#the-surfers-of-today) | none: new pictures and films in the same places |
 | 2026-12-28 | The shared link still showed the man of the old cover | [The couple on the shared link](#the-couple-on-the-shared-link) | none: a new picture in the same place |
 | 2026-12-28 | The cover showed only a man | [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover) | none: a new picture in the same place |
@@ -128,9 +133,58 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### Let go of the spin
+
+**On the page:** yes.
+
+**The problem:** the 360 was still taught with the keys of an older version, and the Air 360 did not say that he has to let go. Both are the same thing: hold back, and he spins for as long as you hold.
+
+**The decision:** both end in "Let go at the right moment". On the drawing the last key stands where it is let go of, with the two small arrows of the game. The 360 has four steps in place of six.
+
+| | Before | After |
+|---|---|---|
+| 360 | ![Six steps, two of them with Space](assets/art-direction/let-go-of-the-spin/before-360.webp) | ![Four steps, the last one says to let go with the nose in front](assets/art-direction/let-go-of-the-spin/after-360.webp) |
+| Air 360 | ![Five steps, the last one is nose down](assets/art-direction/let-go-of-the-spin/before-air-360.webp) | ![Five steps, the last one says to let go just before the nose is in front](assets/art-direction/let-go-of-the-spin/after-air-360.webp) |
+
+### Challenge a friend
+
+**On the page:** yes.
+
+**The problem:** the game sends a wave with a number to beat, and the page only said, far below, that a wave can be sent.
+
+**The decision:** a part of its own, the third of the page, right after Nazaré. The film that the game makes stands on the left, three steps beside it, with the cover and the shout that the game shows. Under them two buttons: one opens the game with this very challenge, the other sends it on WhatsApp in its own words. "Send your wave" moved here from the part of the film.
+
+This is the one exception to [One wording for WhatsApp](#one-wording-for-whatsapp): this button sends a challenge, not the page.
+
+| Before, in the part of the film | After |
+|---|---|
+| ![The film to share beside one sentence](assets/art-direction/challenge-a-friend/before.webp) | ![The film, three steps with two pictures, and the buttons Beat +371 and Challenge on WhatsApp](assets/art-direction/challenge-a-friend/after.webp) |
+
+### Version 3 on the page
+
+**On the page:** yes.
+
+**The problem:** the game was at 3.0, with new commands and the lessons, and the page showed neither the number nor what was new. "The surfer is you" was written for one man.
+
+**The decision:**
+
+* **The version stands under the logo**, small, at its right end. It is the newest one of the open roadmap and changes with it.
+* **"Make it you"**, in Portuguese "Dê a sua cara", is the title above the maker.
+* **"The wave is in your fingers"** takes the place of the first reason, which named the same four directions, button and brake as the next part.
+* **"Learn to surf"** takes the place of the table of keys. It shows the menu of the lessons.
+* **A small line under the thumbs** says that left-handed players can swap the sides, with a sign of a phone and its two sides.
+
+| | Before | After |
+|---|---|---|
+| Cover | ![The cover without a number](assets/art-direction/version-3-on-the-page/before-cover.webp) | ![Version 3.0 under the logo](assets/art-direction/version-3-on-the-page/after-cover.webp) |
+| The surfer | ![The title of before](assets/art-direction/version-3-on-the-page/before-title.webp) | ![The title of today](assets/art-direction/version-3-on-the-page/after-title.webp) |
+| First reason | ![Four directions, one button and a brake](assets/art-direction/version-3-on-the-page/before-reason.webp) | ![The wave is in your fingers](assets/art-direction/version-3-on-the-page/after-reason.webp) |
+| Learn | ![The table of keys](assets/art-direction/version-3-on-the-page/before-learn.webp) | ![The menu of the lessons over the sea](assets/art-direction/version-3-on-the-page/after-learn.webp) |
+| Left-handed | nothing | ![The line with its sign](assets/art-direction/version-3-on-the-page/after-left-hand.webp) |
+
 ### The surfers of today
 
-**On the page:** approved on 2026-12-29, not published yet.
+**On the page:** yes.
 
 **The problem:** the game has new bodies, a woman, new hair, clothes and boards. The page still showed the old man nearly everywhere.
 
