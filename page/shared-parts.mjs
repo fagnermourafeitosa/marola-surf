@@ -62,7 +62,7 @@ export function sharedParts(lang, path = '') {
 <meta property="og:image" content="${PAGE_ADDRESS}assets/share/share-${lang}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${L('A surfer with a board under the arm in front of a red sunset bay, and the logo of Marola', 'Um surfista com a prancha debaixo do braço diante da baía no pôr do sol, e a marca Marola')}">
+<meta property="og:image:alt" content="${L('A woman with her board upright and a man in front of a red sunset bay, and the logo of Marola', 'Uma surfista com a prancha em pé e um surfista diante da baía no pôr do sol, e a marca Marola')}">
 <meta property="og:locale" content="${pt ? 'pt_BR' : 'en_US'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${asset('brand/marola-icon.svg')}" type="image/svg+xml">
