@@ -8,6 +8,14 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '3.1.0',
+    title: ['A new beach: Itaúna', 'Praia nova: Itaúna'],
+    features: [
+      { name: ['Itaúna', 'Itaúna'], words: ['Saquarema, Brazil, with the church on its hill.', 'Saquarema, com a igreja no morro.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Surfers far out', 'Surfistas no fundo'], words: ['Sometimes more of them, sometimes fewer.', 'Às vezes mais gente, às vezes menos.'], day: '2026-12-29', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '3.0.0',
     title: ['Feel the wave', 'Sinta a onda'],
     features: [
