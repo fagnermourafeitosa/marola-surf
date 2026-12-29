@@ -3,7 +3,7 @@
 - **Specification ID**: 023
 - **Date**: 2026-12-29
 - **Slug**: every-release-is-a-launch
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [022 — Open Roadmap](022-2026-12-28-open-roadmap.md). This one takes the place of its table of the releases (decisions 2 and 12) and of the way a release is written (decision 8, of which the part about mechanics stays). [021 — How Far They Go](021-2026-12-28-how-far-they-go.md) counts.
 - **Art Direction**: one decision, written when the user has approved it on the page.
 
