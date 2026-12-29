@@ -118,11 +118,11 @@ export function pageMarkup(lang) {
   ];
   const COUNTRIES = { br: L('Brazil', 'Brasil'), us: L('United States', 'Estados Unidos'), pt: 'Portugal' };
   const BEACHES = [
-    ['nazare', 'Nazaré', 'pt', L('Praia do Norte, Portugal, seen from the fort, behind the crowd. Only big waves come in, and more than half are giants of 6 to 8 metres.', 'Praia do Norte, Portugal, vista do forte, atrás da torcida. Só entra onda grande, e mais da metade são gigantes de 6 a 8 metros.')],
-    ['ze-pequeno', 'Zé Pequeno', 'br', L('Invented, and very Brazilian. Palms, straw bars, a lighthouse on the rocks and a village with its church.', 'Inventada, e bem brasileira. Coqueiro, quiosque de palha, farol na pedra e vila com igreja.')],
-    ['pipeline', 'Pipeline', 'us', L('The real one, on the North Shore of Oahu. Nothing under 2.5 metres comes in, and almost one wave in three is a giant.', 'A de verdade, no North Shore de Oahu. Não entra nada abaixo de 2,5 metros, e quase uma em cada três é gigante.')],
-    ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('Fernando de Noronha. The Dois Irmãos in the sea, Morro do Pico behind, black lava between you and the wave.', 'Fernando de Noronha. Os Dois Irmãos no mar, o Morro do Pico atrás e pedra preta entre você e a onda.')],
-    ['itauna', 'Itaúna', 'br', L('Saquarema, near Rio. The white church on the hill, the great flat rock in the sea, and cactus between you and the wave.', 'Saquarema, no Rio. A igreja branca no morro, a laje no mar e cacto entre você e a onda.')],
+    ['nazare', 'Nazaré', 'pt', L('The biggest waves ever surfed were surfed here. The sea turns into a mountain, and the crowd at the fort holds its breath. Paddle if you dare.', 'As maiores ondas já surfadas no mundo foram aqui. O mar vira montanha, e a torcida no forte prende a respiração. Rema quem tem coragem.')],
+    ['ze-pequeno', 'Zé Pequeno', 'br', L('It is on no map, but every Brazilian has spent a summer here. Feet in the sand, waves for any mood, and now and then a giant to ruin the peace.', 'Não está em mapa nenhum, mas todo brasileiro já passou um verão aqui. Pé na areia, onda para todo gosto e, de vez em quando, uma gigante para acabar com o sossego.')],
+    ['pipeline', 'Pipeline', 'us', L('The most famous barrel in the world. Heavy, hollow, over a shallow reef. This is where surfing made its legends. Go in, disappear, and come out to tell the tale.', 'O tubo mais famoso do mundo. Pesado, oco, em cima de um recife raso. Foi aqui que o surfe fez suas lendas. Entre, suma lá dentro e saia para contar.')],
+    ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('The barrel every Brazilian surfer dreams of. Warm, clear water, the wind holding the wave open, and an island in the middle of the Atlantic all around you.', 'O tubo com que todo surfista brasileiro sonha. Água quente e clara, o terral segurando a onda aberta e uma ilha no meio do Atlântico em volta de você.')],
+    ['itauna', 'Itaúna', 'br', L('They call it the Maracanã of surfing. The world tour stops here, and the sand becomes a grandstand. A strong wave, made for big moves. Go and bring the crowd to its feet.', 'O Maracanã do surfe. É aqui que o mundial para no Brasil e a areia vira arquibancada. Onda forte, feita para manobra grande. Vai lá levantar a galera.')],
   ];
 
   const moves = MOVES_OF_THE_GAME[lang],
