@@ -123,10 +123,11 @@ export function pageMarkup(lang) {
     ['pipeline', 'Pipeline', 'us', L('The most famous barrel in the world. Heavy, hollow, over a shallow reef. This is where surfing made its legends. Go in, disappear, and come out to tell the tale.', 'O tubo mais famoso do mundo. Pesado, oco, em cima de um recife raso. Foi aqui que o surfe fez suas lendas. Entre, suma lá dentro e saia para contar.')],
     ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('The barrel every Brazilian surfer dreams of. Warm, clear water, the wind holding the wave open, and an island in the middle of the Atlantic all around you.', 'O tubo com que todo surfista brasileiro sonha. Água quente e clara, o terral segurando a onda aberta e uma ilha no meio do Atlântico em volta de você.')],
     ['itauna', 'Itaúna', 'br', L('They call it the Maracanã of surfing. The world tour stops here, and the sand becomes a grandstand. A strong wave, made for big moves. Go and bring the crowd to its feet.', 'O Maracanã do surfe. É aqui que o mundial para no Brasil e a areia vira arquibancada. Onda forte, feita para manobra grande. Vai lá levantar a galera.')],
+    ['arpoador', 'Arpoador', 'br', L('Surfing in Rio was born here. Late in the day the rock fills up, and the crowd applauds the sunset. Now imagine them applauding your wave.', 'O surfe carioca nasceu aqui. No fim da tarde a pedra enche, e a galera aplaude o pôr do sol. Agora imagina aplaudirem a sua onda.')],
   ];
 
-  // the one that is being made: grey until it is in the game. Then its line goes up into BEACHES
-  const NEXT_BEACH = ['arpoador', 'Arpoador', 'br', L('Surfing in Rio was born here. Late in the day the rock fills up, and the crowd applauds the sunset. Now imagine them applauding your wave.', 'O surfe carioca nasceu aqui. No fim da tarde a pedra enche, e a galera aplaude o pôr do sol. Agora imagina aplaudirem a sua onda.')];
+  // the one that is being made, a line like those above: grey until it is in the game. Then its line goes up into BEACHES, and here stands null
+  const NEXT_BEACH = null;
   const beachCard = ([slug, name, country, words], coming = '') => `<article class="frame beach${coming && ' coming'}">${coming && `<b class="strip">${coming}</b>`}${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`;
 
   const moves = MOVES_OF_THE_GAME[lang],
@@ -252,7 +253,7 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
-  <div class="beach-cards">${BEACHES.map(beach => beachCard(beach)).join('')}${beachCard(NEXT_BEACH, L('Next beach', 'Próxima praia'))}
+  <div class="beach-cards">${BEACHES.map(beach => beachCard(beach)).join('')}${NEXT_BEACH ? beachCard(NEXT_BEACH, L('Next beach', 'Próxima praia')) : ''}
   ${askAddress('next-beach', `<h3>${L('A new beach is coming.', 'Vem praia nova aí.')}</h3>
       <p>${L('Leave your email and I\'ll tell you the day it opens.', 'Deixe seu email e eu te aviso no dia em que ela abrir.')}</p>
       <label class="unseen" for="next-beach-email">${L('Your email', 'Seu email')}</label>`, L('One email per beach. Nothing else.', 'Um email por praia. Mais nada.'))}</div>

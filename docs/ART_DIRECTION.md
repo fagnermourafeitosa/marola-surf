@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | Arpoador can be played, and the card was still grey, as the next beach | [Arpoador among the beaches](#arpoador-among-the-beaches) | none: said by the author |
 | 2026-12-29 | The page said that a new beach is coming, and not which one | [Arpoador comes next](#arpoador-comes-next) | none: said by the author |
 | 2026-12-29 | "Quer saber quando ficar pronto?" stood beside "Já roda no iPhone e no Android." | [A promise over the field](#a-promise-over-the-field) | none: said by the author |
 | 2026-12-29 | The page called the mobile mode an alpha, and the game now runs on iPhone and Android | [Mobile is a beta](#mobile-is-a-beta) | none: said by the author |
@@ -137,9 +138,22 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### Arpoador among the beaches
+
+**On the page:** yes. It replaces the grey card of [Arpoador comes next](#arpoador-comes-next).
+
+**The problem:** Arpoador is in the published game since version 3.7.0, but the page still showed the beach in grey, under the label "Próxima praia".
+
+**The decision:** Arpoador is a beach like the others: the card has its colours and no label. Place, picture and words stay as they were, and so does the field for the address under the cards. No beach is named as the next one for now.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Itaúna, and beside her Arpoador in grey with a yellow label](assets/art-direction/arpoador-among-the-beaches/before.webp) | ![Itaúna, and beside her Arpoador in colour, without a label](assets/art-direction/arpoador-among-the-beaches/after.webp) |
+| Phone | ![Arpoador in grey with a yellow label](assets/art-direction/arpoador-among-the-beaches/before-phone.webp) | ![Arpoador in colour, without a label](assets/art-direction/arpoador-among-the-beaches/after-phone.webp) |
+
 ### Arpoador comes next
 
-**On the page:** yes. It adds to [Itaúna among the beaches](#itaúna-among-the-beaches).
+**On the page:** no longer, since [Arpoador among the beaches](#arpoador-among-the-beaches). It added to [Itaúna among the beaches](#itaúna-among-the-beaches).
 
 **The problem:** the page promised a new beach and asked for an address, but nobody saw which beach it is.
 
