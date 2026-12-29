@@ -158,9 +158,9 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 /* the words begin under the surfer, never over him */
 main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11vw, 170px); padding: 0; scroll-margin-top: 0; background: #03263d; clip-path: polygon(0 2.6vw, 100% 0, 100% calc(100% - 2.6vw), 0 100%); isolation: isolate; }
 .giant .clip { position: absolute; z-index: -1; inset: 0 0 auto; height: var(--film); aspect-ratio: auto; }
-.giant .clip::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 62%, rgb(3 38 61 / .7) 86%, #03263d); pointer-events: none; }
+.giant .clip::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 84%, rgb(3 38 61 / .7) 95%, #03263d); pointer-events: none; }
 .giant .film-button { z-index: 1; right: var(--side); top: calc(2.6vw + 16px); bottom: auto; }
-.giant-words { padding: calc(var(--film) * .77) var(--side) calc(2.6vw + 40px); }
+.giant-words { padding: calc(var(--film) * .97) var(--side) calc(2.6vw + 40px); }
 .giant h2 { color: var(--foam-red); text-shadow: .035em .05em 0 var(--ink), .06em .09em 0 var(--ink); }
 .giant p { max-width: 32em; margin-top: .7em; font-size: 1.12em; font-weight: 600; }
 .sizes { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 1.4em; }

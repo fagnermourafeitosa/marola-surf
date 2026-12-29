@@ -18,7 +18,7 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 | | 4. In your pocket | four directions, one button, one brake: under the thumbs and on the keyboard; and that on a phone it still stutters, with the same field | I can do it |
 | **It is mine** | 5. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
 | | 6. Choose the hour | their light | Like this |
-| | 7. Make him yours | the surfer | This is me |
+| | 7. The surfer is you | the surfer | This is me |
 | | 8. Pick your board | the choice of the game, to press right there | Which one is mine? |
 | **My wave** | 9. Then the horn blows | the second great picture, when one begins to scroll faster | A giant is coming |
 | | 10. Moves | what can be done on it | What do I do now? |
@@ -92,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | The surfers of the game were modelled anew, and the page still showed the old one | [The surfers of today](#the-surfers-of-today) | none: new pictures and films in the same places |
 | 2026-12-28 | The shared link still showed the man of the old cover | [The couple on the shared link](#the-couple-on-the-shared-link) | none: a new picture in the same place |
 | 2026-12-28 | The cover showed only a man | [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover) | none: a new picture in the same place |
 | 2026-12-28 | Nobody could see on the page that the game grows, nor what may come | [An open roadmap](#an-open-roadmap) | [022](../specs/022-2026-12-28-open-roadmap.md) |
@@ -126,6 +127,32 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The surfers of today
+
+**On the page:** approved on 2026-12-29, not published yet.
+
+**The problem:** the game has new bodies, a woman, new hair, clothes and boards. The page still showed the old man nearly everywhere.
+
+**The decision:** every film and picture that shows a surfer is recorded again in the game of today, in the same place and of the same size.
+
+* **Nazaré** is one new wave with the board of Brazil: pigdog, floater, 360 and tail slide, 8.6. It replaces the film of [Nazaré late in the afternoon](#nazaré-late-in-the-afternoon).
+* **Then the horn blows** shows eight surfers, one after the other, on several beaches. It replaces [The giant with the board of Brazil](#the-giant-with-the-board-of-brazil). The title begins lower, so that it does not cover the surfer.
+* **The surfer is you** shows a woman with the duck ring. In English the title was "Make him yours", which no longer fits her. The three tempers are three different people.
+* **Moves** have different surfers, clothes, hair, boards and beaches.
+* **The mark** is a wave of Cacimba do Padre with an air 360 and a floater: 8.6 in place of 9.7.
+* **The film, the phone, the hours, the levels, the beaches and the roadmap** have new pictures.
+
+The cover, the picture of the shared link and the drawings of the boards stay as they are. So does the wide picture of Zé Pequeno, which has no surfer.
+
+| | Before | After |
+|---|---|---|
+| Nazaré | ![A man in a barrel of Nazaré](assets/art-direction/the-surfers-of-today/before-nazare.webp) | ![A woman in a pigdog at Nazaré](assets/art-direction/the-surfers-of-today/after-nazare.webp) |
+| The surfer | ![The old maker with one man](assets/art-direction/the-surfers-of-today/before-surfer.webp) | ![The maker of today with a woman, her duck ring and the board of Brazil](assets/art-direction/the-surfers-of-today/after-surfer.webp) |
+| The horn | ![One surfer under a giant](assets/art-direction/the-surfers-of-today/before-horn.webp) | ![One of the eight surfers, on a pink board](assets/art-direction/the-surfers-of-today/after-horn.webp) |
+| Moves | ![The old surfer in an air 360](assets/art-direction/the-surfers-of-today/before-moves.webp) | ![The surfer of today in an air 360](assets/art-direction/the-surfers-of-today/after-moves.webp) |
+| The mark | ![A wave of 9.7](assets/art-direction/the-surfers-of-today/before-mark.webp) | ![A wave of 8.6](assets/art-direction/the-surfers-of-today/after-mark.webp) |
+| The film | ![The old surfer on the strip of film](assets/art-direction/the-surfers-of-today/before-replay.webp) | ![The surfer of today on the strip of film](assets/art-direction/the-surfers-of-today/after-replay.webp) |
 
 ### The couple on the shared link
 
