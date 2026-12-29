@@ -53,7 +53,7 @@ export function pageMarkup(lang) {
     addressForm({ subject, form: ADDRESS_FORM, question: ADDRESS_QUESTION, words, button: L('Tell me', 'Me avisa'), worked, promise });
 
   // the field for who waits for the mobile mode, on the cover of a phone and in the part of the phone
-  const mobileReady = L('Want to know when it\'s ready?', 'Quer saber quando ficar pronto?'),
+  const mobileReady = L('I\'ll tell you when it\'s at 100% on phones.', 'Te aviso quando chegar a 100% no celular.'),
     mobileNoted = L('Got it.', 'Anotado.');
 
   // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level

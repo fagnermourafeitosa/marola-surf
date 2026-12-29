@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | "Quer saber quando ficar pronto?" stood beside "Já roda no iPhone e no Android." | [A promise over the field](#a-promise-over-the-field) | none: said by the author |
 | 2026-12-29 | The page called the mobile mode an alpha, and the game now runs on iPhone and Android | [Mobile is a beta](#mobile-is-a-beta) | none: said by the author |
 | 2026-12-29 | Itaúna was in the game and not among the beaches of the page | [Itaúna among the beaches](#itaúna-among-the-beaches) | none: approved on the page |
 | 2026-12-29 | The two spins were taught with keys that nobody needs | [Let go of the spin](#let-go-of-the-spin) | none: the steps of the game |
@@ -134,6 +135,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### A promise over the field
+
+**On the page:** yes. It changes one sentence of [Mobile is a beta](#mobile-is-a-beta).
+
+**The problem:** the page says that the game already runs on phones, and asked whether one wants to know when it is ready.
+
+**The decision:** "Te aviso quando chegar a 100% no celular." It goes on from "No computador já está 100%." and says what one gets for the address. The game says the same. *Before* in the frame of *In your pocket* is the picture *After* of [Mobile is a beta](#mobile-is-a-beta).
+
+| | Before | After |
+|---|---|---|
+| Phone | ![Under Play: Quer saber quando ficar pronto?](assets/art-direction/a-promise-over-the-field/before-phone.webp) | ![Under Play: Te aviso quando chegar a 100% no celular.](assets/art-direction/a-promise-over-the-field/after-phone.webp) |
+| In your pocket | ![The frame with the question](assets/art-direction/mobile-is-a-beta/after-pocket.webp) | ![The frame with the promise](assets/art-direction/a-promise-over-the-field/after-pocket.webp) |
 
 ### Mobile is a beta
 
