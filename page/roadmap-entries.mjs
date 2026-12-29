@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '2.13.0',
+    title: ['A woman surfer', 'Uma surfista mulher'],
+    features: [
+      { name: ['A woman surfer', 'Uma surfista mulher'], words: ['With a face, clothes and hair of her own.', 'Com rosto, roupas e cabelos só dela.'], day: '2026-12-29', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.12.0',
     title: ['A face that lives', 'Um rosto que vive'],
     features: [
