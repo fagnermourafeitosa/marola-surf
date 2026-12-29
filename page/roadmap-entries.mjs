@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '2.11.0',
+    title: ['Ornaments with physics', 'Ornamentos com física'],
+    features: [
+      { name: ['Ornaments with physics', 'Ornamentos com física'], words: ['The duck ring is the first.', 'A boia de patinho é a primeira.'], day: '2026-12-28', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.10.0',
     title: ['He shakes the water off sooner', 'Ele se seca mais cedo'],
     features: [
