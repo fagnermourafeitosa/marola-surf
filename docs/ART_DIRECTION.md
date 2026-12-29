@@ -92,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-28 | The shared link still showed the man of the old cover | [The couple on the shared link](#the-couple-on-the-shared-link) | none: a new picture in the same place |
 | 2026-12-28 | The cover showed only a man | [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover) | none: a new picture in the same place |
 | 2026-12-28 | Nobody could see on the page that the game grows, nor what may come | [An open roadmap](#an-open-roadmap) | [022](../specs/022-2026-12-28-open-roadmap.md) |
 | 2026-12-28 | The page invited to play on a phone and did not say that the game still stutters there | [Mobile says that it is an alpha](#mobile-says-that-it-is-an-alpha) | [020](../specs/020-2026-12-28-mobile-is-being-optimized.md) |
@@ -125,6 +126,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The couple on the shared link
+
+**On the page:** yes.
+
+**The problem:** the cover showed [a woman and a man](#a-woman-and-a-man-on-the-cover), and who got the link still saw the one man of before.
+
+**The decision:** the picture of the link has both of them, in both languages, with the same sentence. The logo and the letters are a little smaller, so that they stay clear of the board.
+
+| | Before | After |
+|---|---|---|
+| English | ![The picture of the link with one man](assets/art-direction/the-couple-on-the-picture-of-the-link/before-en.webp) | ![The picture of the link with the woman, her board upright, and the man](assets/art-direction/the-couple-on-the-picture-of-the-link/after-en.webp) |
+| Portuguese | ![The same picture in Portuguese, with one man](assets/art-direction/the-couple-on-the-picture-of-the-link/before-pt.webp) | ![The same picture in Portuguese, with both of them](assets/art-direction/the-couple-on-the-picture-of-the-link/after-pt.webp) |
 
 ### A woman and a man on the cover
 
