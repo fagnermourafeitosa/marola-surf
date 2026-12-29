@@ -2,7 +2,7 @@
 //
 // Does:      one line for each feature: its name, one sentence, the day and the status.
 //            The day is the one on which it entered the game, or the one it is expected on. Without a day the table shows a dash.
-// Does not:  hold a feature that is neither in a release nor asked for by the author; tell how something in the game works. It says what is new, and the player finds out the rest.
+// Does not:  hold a feature that is neither in a release nor asked for by the author; tell how something in the game works, what is seen on the screen or how it was made. It names what is new, and the player finds out the rest: README.md, Open Roadmap.
 // Used by:   roadmap-markup.mjs.
 
 // newest first. The day is the one of the author's clock, not the one of GitHub
@@ -11,21 +11,21 @@ export const RELEASES = [
     version: '3.7.0',
     title: ['A new beach: Arpoador', 'Praia nova: Arpoador'],
     features: [
-      { name: ['Arpoador', 'Arpoador'], words: ['Rio de Janeiro, with the great rock and the Dois Irmãos.', 'Rio de Janeiro, com a pedra e o Dois Irmãos.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Arpoador', 'Arpoador'], words: ['Rio de Janeiro.', 'Rio de Janeiro.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },
   {
     version: '3.5.0',
     title: ['Surfing fills the screen', 'O surfe enche a tela'],
     features: [
-      { name: ['Surfing fills the screen', 'O surfe enche a tela'], words: ['The surfer up close on every wave, on a computer too.', 'O surfista de perto em toda onda, no computador também.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Surfing fills the screen', 'O surfe enche a tela'], words: ['On a computer and on a phone.', 'No computador e no celular.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },
   {
     version: '3.1.0',
     title: ['A new beach: Itaúna', 'Praia nova: Itaúna'],
     features: [
-      { name: ['Itaúna', 'Itaúna'], words: ['Saquarema, Brazil, with the church on its hill.', 'Saquarema, com a igreja no morro.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Itaúna', 'Itaúna'], words: ['Saquarema, Brazil.', 'Saquarema.'], day: '2026-12-29', status: 'inTheGame' },
       { name: ['Surfers far out', 'Surfistas no fundo'], words: ['Sometimes more of them, sometimes fewer.', 'Às vezes mais gente, às vezes menos.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },

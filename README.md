@@ -37,6 +37,13 @@ Its rows are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), always i
 
 **A row never reveals a mechanic of the game.** It says what is new, not how it works: no rule, no key, no condition, no what happens if. "Tiger shark, at Cacimba do Padre" stands there; when it comes and what it does, the player finds out. This holds for releases and proposals, in both languages.
 
+**It names what is new and stops there.** It does not describe what is seen on the screen, nor how it was made. A new beach is its name and its place, without what stands on it:
+
+| Right | Wrong |
+|---|---|
+| Arpoador: Rio de Janeiro. | Arpoador: Rio de Janeiro, with the great rock and the Dois Irmãos. |
+| Surfing fills the screen: on a computer and on a phone. | Surfing fills the screen: the surfer up close on every wave. |
+
 ## Specifications
 
 | ID | Specification | Date | Status |
