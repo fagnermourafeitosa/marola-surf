@@ -65,11 +65,11 @@ It is the one of the menu of the game. The page has no colours or letters of its
 * **The frame:** wine inside, an edge of ink, a line of cream, an edge of ink again, and a hard shadow. No round corners, no blur.
 * **What can be pressed:** a line of light above and a darker edge below, so that it stands out a little. It goes down under the finger, and the chosen one of a list is already down. What is flat is only to be read. Only on this page: see [Relief on what can be clicked](#relief-on-what-can-be-clicked).
 * **The key:** cream, with a darker lower edge, so that it looks like one to press.
-* **The cover:** the bay at sunset behind, the surfer with his board on the right, logo and menu on the left.
+* **The cover:** the bay at sunset behind, a woman with her board and a man on the right, logo and menu on the left.
 
 ### Pictures
 
-* `assets/brand/marola.svg`, the logo; `assets/title/`, bay and surfer of the cover; `assets/beaches/`, the card of each beach.
+* `assets/brand/marola.svg`, the logo; `assets/title/`, bay and surfers of the cover; `assets/beaches/`, the card of each beach.
 * Pictures and films come from the running game, in the light and with the shouts it has.
 
 ## To add a decision
@@ -92,6 +92,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-28 | The cover showed only a man | [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover) | none: a new picture in the same place |
 | 2026-12-28 | Nobody could see on the page that the game grows, nor what may come | [An open roadmap](#an-open-roadmap) | [022](../specs/022-2026-12-28-open-roadmap.md) |
 | 2026-12-28 | The page invited to play on a phone and did not say that the game still stutters there | [Mobile says that it is an alpha](#mobile-says-that-it-is-an-alpha) | [020](../specs/020-2026-12-28-mobile-is-being-optimized.md) |
 | 2026-12-28 | Who has just seen the best wave could not ask for more of them | [A field under the film of Nazaré](#a-field-under-the-film-of-nazaré) | [019](../specs/019-2026-12-28-tell-me-the-next-beach.md) |
@@ -125,6 +126,19 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### A woman and a man on the cover
+
+**On the page:** yes.
+
+**The problem:** the cover showed only a man.
+
+**The decision:** two surfers stand side by side: a black woman with a big round afro, her board upright beside her, and a man of mixed race with short dark curls. The style of the drawing, the size of the picture and its place are the same, so nothing else on the cover moved. On a phone the board is outside the window, and both faces are seen. The page keeps its own copy of the drawing of the game. It replaces [The man on the cover is the man of the game](#the-man-on-the-cover-is-the-man-of-the-game).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![The cover with one man, his board under his arm](assets/art-direction/a-woman-and-a-man-on-the-cover/before.webp) | ![The cover with a woman with an afro, her board upright beside her, and a man with short curls](assets/art-direction/a-woman-and-a-man-on-the-cover/after.webp) |
+| Phone | ![The cover on a phone, with one man](assets/art-direction/a-woman-and-a-man-on-the-cover/before-phone.webp) | ![The cover on a phone, with both of them](assets/art-direction/a-woman-and-a-man-on-the-cover/after-phone.webp) |
+
 ### An open roadmap
 
 **On the page:** yes.
@@ -151,7 +165,7 @@ The way in, on the cover of the page:
 
 ### The man on the cover is the man of the game
 
-**On the page:** yes.
+**On the page:** yes. Replaced by [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover).
 
 **The problem:** the man on the cover was not the man who enters the water. Who pressed *Play* met somebody else on the wave.
 
