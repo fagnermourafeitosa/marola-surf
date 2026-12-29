@@ -186,7 +186,9 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 
 /* ---- asking for his address: the only thing the visitor writes on the page. The field is cream like a key, but it lies deeper than the panel */
 .ask-address { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px var(--gap); align-items: center; padding: clamp(22px, 2.6vw, 38px) clamp(18px, 2.6vw, 40px); }
-.next-beach { margin-top: calc(var(--gap) * 1.2); }
+/* the last frame among the beaches: beside a beach that stands alone in its row, else across the whole width */
+.beach:nth-child(odd) + .next-beach { grid-template-columns: minmax(0, 1fr); align-content: center; }
+.beach:nth-child(even) + .next-beach { grid-column: 1 / -1; }
 /* under the film of Nazaré, clear of the plate that hangs over its edge */
 .next-waves { margin: clamp(74px, 8vw, 116px) var(--side) 0; }
 .ask-address h3 { text-shadow: none; }
@@ -206,8 +208,7 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .ask-address.worked .address-answer { outline: 0; margin: 0; text-wrap: balance; color: var(--sun); font: italic 800 clamp(1.9rem, 3.2vw, 2.9rem)/1 var(--loud); text-transform: uppercase; }
 
 .phone-page .ask-address { margin-top: clamp(30px, 4vw, 56px); }
-.mobile-ready .strip + p { margin-top: .7em; }
-.mobile-ready p + h3 { margin-top: .6em; }
+.mobile-ready .strip + h3 { margin-top: .5em; }
 /* on the cover of a phone it hangs under the way in, flat and low: his face comes right after it */
 .cover-phone .ask-address { display: block; margin: 0; padding: 8px 12px 10px; border: 0; background: rgb(18 6 13 / .9); box-shadow: none; }
 .cover-phone label { display: block; margin-bottom: 6px; font-size: 1rem; line-height: 1.2; }
@@ -470,6 +471,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   .clip, .beach img, .sky-view img { aspect-ratio: 1; }
   .clip.framed, .phones, .beach-cards, .ask-address, .surfer-maker, .board-view, .sky-view, .mark-page .frame { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
   .next-waves { margin: 40px 8px 0 6px; }
+  .next-beach { margin-left: 0; margin-right: 0; } /* the cards around it already reach the edge */
   .address-field { flex-direction: column; } /* a whole address has to fit in the field */
   .address-field input { flex: none; }
   .board-view > img { aspect-ratio: 1; object-fit: cover; object-position: 88% 50%; }

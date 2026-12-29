@@ -74,7 +74,7 @@ ${scripts.map(file => `<script src="${root}${file}" defer></script>`).join('\n')
 `;
 
   // the first thing one reads on every page. It leads to the part of the phone on the page of the game
-  const mobileNotice = `<a class="mobile-notice" href="${path && '../'}#phone"><b class="strip">Alpha</b><span class="read-on-computer">${L('Mobile mode is being optimized.', 'O modo mobile está sendo otimizado.')}</span><span class="read-on-phone">${L('Still being optimized on phones.', 'No celular ainda está sendo otimizado.')} <em>${L('On a computer it\'s already at 100%.', 'No computador já está 100%.')}</em></span></a>`;
+  const mobileNotice = `<a class="mobile-notice" href="${path && '../'}#phone"><b class="strip">Beta</b><span class="read-on-computer">${L('Mobile mode already runs on iPhone and Android.', 'O modo mobile já roda no iPhone e no Android.')}</span><span class="read-on-phone">${L('Already runs on iPhone and Android.', 'Já roda no iPhone e no Android.')} <em>${L('On a computer it\'s already at 100%.', 'No computador já está 100%.')}</em></span></a>`;
 
   // the upper right corner. A page may put a button of its own before the others
   const corner = (first = '') => `  <div class="cover-corner">

@@ -122,6 +122,7 @@ export function pageMarkup(lang) {
     ['ze-pequeno', 'Zé Pequeno', 'br', L('Invented, and very Brazilian. Palms, straw bars, a lighthouse on the rocks and a village with its church.', 'Inventada, e bem brasileira. Coqueiro, quiosque de palha, farol na pedra e vila com igreja.')],
     ['pipeline', 'Pipeline', 'us', L('The real one, on the North Shore of Oahu. Nothing under 2.5 metres comes in, and almost one wave in three is a giant.', 'A de verdade, no North Shore de Oahu. Não entra nada abaixo de 2,5 metros, e quase uma em cada três é gigante.')],
     ['cacimba-do-padre', 'Cacimba do Padre', 'br', L('Fernando de Noronha. The Dois Irmãos in the sea, Morro do Pico behind, black lava between you and the wave.', 'Fernando de Noronha. Os Dois Irmãos no mar, o Morro do Pico atrás e pedra preta entre você e a onda.')],
+    ['itauna', 'Itaúna', 'br', L('Saquarema, near Rio. The white church on the hill, the great flat rock in the sea, and cactus between you and the wave.', 'Saquarema, no Rio. A igreja branca no morro, a laje no mar e cacto entre você e a onda.')],
   ];
 
   const moves = MOVES_OF_THE_GAME[lang],
@@ -223,8 +224,7 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="phone-page" id="phone">
   <h2>${L('In your pocket', 'No seu bolso')}</h2>
   <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
-  ${askAddress('mobile-ready', `<b class="strip">Alpha</b>
-      <p>${L('It still stutters, for real.', 'Ainda engasga mesmo.')}</p>
+  ${askAddress('mobile-ready', `<b class="strip">Beta</b>
       <h3><label for="mobile-ready-email">${mobileReady}</label></h3>`, '', mobileNoted)}
   <div class="phones">${[
     [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
@@ -248,10 +248,10 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 
 <section class="beaches" id="beaches">
   <h2>${L('Pick your beach', 'Escolha sua praia')}</h2>
-  <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}</div>
+  <div class="beach-cards">${BEACHES.map(([slug, name, country, words]) => `<article class="frame beach">${pictureOrSquare(`beaches/${slug}.webp`, name, 800, 450)}<h3>${name}<svg class="flag" viewBox="0 0 30 20" preserveAspectRatio="none" role="img" aria-label="${COUNTRIES[country]}">${FLAGS[country]}</svg></h3><p>${words}</p></article>`).join('')}
   ${askAddress('next-beach', `<h3>${L('A new beach is coming.', 'Vem praia nova aí.')}</h3>
       <p>${L('Leave your email and I\'ll tell you the day it opens.', 'Deixe seu email e eu te aviso no dia em que ela abrir.')}</p>
-      <label class="unseen" for="next-beach-email">${L('Your email', 'Seu email')}</label>`, L('One email per beach. Nothing else.', 'Um email por praia. Mais nada.'))}
+      <label class="unseen" for="next-beach-email">${L('Your email', 'Seu email')}</label>`, L('One email per beach. Nothing else.', 'Um email por praia. Mais nada.'))}</div>
 </section>
 
 <section class="skies" id="sky">
