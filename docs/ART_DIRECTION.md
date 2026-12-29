@@ -12,7 +12,7 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
-| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is an alpha, and on a phone a field for who wants to hear when it is ready | It is free and opens now |
+| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is a beta, and on a phone a field for who wants to hear when it is ready | It is free and opens now |
 | | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
 | | 3. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
 | **It is different** | 4. There is no trick button | the one thing no other game has | I have never seen a game like this |
@@ -94,6 +94,8 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | The page called the mobile mode an alpha, and the game now runs on iPhone and Android | [Mobile is a beta](#mobile-is-a-beta) | none: said by the author |
+| 2026-12-29 | Itaúna was in the game and not among the beaches of the page | [Itaúna among the beaches](#itaúna-among-the-beaches) | none: approved on the page |
 | 2026-12-29 | The two spins were taught with keys that nobody needs | [Let go of the spin](#let-go-of-the-spin) | none: the steps of the game |
 | 2026-12-29 | Nothing on the page asked one to challenge a friend | [Challenge a friend](#challenge-a-friend) | none: approved on the page |
 | 2026-12-29 | Version 3.0 was out, and the page said nothing of what it brought | [Version 3 on the page](#version-3-on-the-page) | none: approved on the page |
@@ -132,6 +134,33 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Mobile is a beta
+
+**On the page:** yes. It changes the words of [Mobile says that it is an alpha](#mobile-says-that-it-is-an-alpha); the line, the field and their places stay.
+
+**The problem:** the page said *Alpha*, that the mobile mode is being optimized and that it stutters. The game now runs on iPhone and Android.
+
+**The decision:** *Beta* on the yellow strip, and the line at the top says where it runs. On a phone it still says that on a computer the game is already at 100%. The frame in *In your pocket* loses its sentence, for every thing is said once: *Beta*, the question and the field.
+
+| | Before | After |
+|---|---|---|
+| Phone | ![Alpha: No celular ainda está sendo otimizado](assets/art-direction/mobile-is-a-beta/before-phone.webp) | ![Beta: Já roda no iPhone e no Android](assets/art-direction/mobile-is-a-beta/after-phone.webp) |
+| Wide window | ![Alpha: O modo mobile está sendo otimizado](assets/art-direction/mobile-is-a-beta/before.webp) | ![Beta: O modo mobile já roda no iPhone e no Android](assets/art-direction/mobile-is-a-beta/after.webp) |
+| In your pocket | ![A frame with Alpha, "Ainda engasga mesmo." and the field](assets/art-direction/mobile-is-a-beta/before-pocket.webp) | ![The frame with Beta, the question and the field](assets/art-direction/mobile-is-a-beta/after-pocket.webp) |
+
+### Itaúna among the beaches
+
+**On the page:** yes. It changes the place of [A field for the next beach](#a-field-for-the-next-beach).
+
+**The problem:** the fifth beach was in the game and not on the page, and five cards in two columns leave a hole.
+
+**The decision:** Itaúna comes last, with the picture of her card in the game; the square one for a phone is of the same moment. In a wide window the frame "Vem praia nova aí." fills the hole beside her: it stands where the next beach will. **With an even number of beaches it goes back under them, across the whole width**, by itself. On a phone nothing but the new card changes.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Four cards, and the frame of the next beach under them](assets/art-direction/itauna-among-the-beaches/before.webp) | ![Itaúna in the third row, and beside her the frame of the next beach](assets/art-direction/itauna-among-the-beaches/after.webp) |
+| Phone | ![The frame of the next beach under Cacimba do Padre](assets/art-direction/itauna-among-the-beaches/before-phone.webp) | ![The card of Itaúna, and under it the frame](assets/art-direction/itauna-among-the-beaches/after-phone.webp) |
 
 ### Let go of the spin
 
