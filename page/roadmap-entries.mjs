@@ -2,7 +2,7 @@
 //
 // Does:      one line for each feature: its name, one sentence, the day and the status.
 //            The day is the one on which it entered the game, or the one it is expected on. Without a day the table shows a dash.
-// Does not:  hold a feature that is neither in a release nor asked for by the author; tell how something in the game works, what is seen on the screen or how it was made. It names what is new, and the player finds out the rest: README.md, Open Roadmap.
+// Does not:  hold a feature that is neither in a release nor asked for by the author; tell how something in the game works, describe the scenery, or say the title of its version again. How a line is written: README.md, Open Roadmap.
 // Used by:   roadmap-markup.mjs.
 
 // newest first. The day is the one of the author's clock, not the one of GitHub
@@ -11,22 +11,27 @@ export const RELEASES = [
     version: '3.7.0',
     title: ['A new beach: Arpoador', 'Praia nova: Arpoador'],
     features: [
-      { name: ['Arpoador', 'Arpoador'], words: ['Rio de Janeiro.', 'Rio de Janeiro.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Arpoador', 'Arpoador'], words: ['Surfing in Rio was born here.', 'O surfe carioca nasceu aqui.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Night surfing', 'Surfe noturno'], words: ['The floodlight is on. The night is yours.', 'O holofote tá aceso. A noite é sua.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['The wave takes you along the beach', 'A onda te leva pela praia'], words: ['Wave after wave, you get to know Arpoador.', 'De onda em onda, você conhece o Arpoador.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },
   {
     version: '3.5.0',
     title: ['Surfing fills the screen', 'O surfe enche a tela'],
     features: [
-      { name: ['Surfing fills the screen', 'O surfe enche a tela'], words: ['On a computer and on a phone.', 'No computador e no celular.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Closer to the wave', 'Mais perto da onda'], words: ['You can almost taste the salt.', 'Quase dá para sentir o sal.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['The giants of Nazaré', 'As gigantes de Nazaré'], words: ['Now their size is scary.', 'Agora o tamanho assusta.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['More beach on your phone', 'Mais praia no celular'], words: ['No wave yet? Enjoy the view.', 'A onda não veio? Olha a vista.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },
   {
     version: '3.1.0',
     title: ['A new beach: Itaúna', 'Praia nova: Itaúna'],
     features: [
-      { name: ['Itaúna', 'Itaúna'], words: ['Saquarema, Brazil.', 'Saquarema.'], day: '2026-12-29', status: 'inTheGame' },
-      { name: ['Surfers far out', 'Surfistas no fundo'], words: ['Sometimes more of them, sometimes fewer.', 'Às vezes mais gente, às vezes menos.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Itaúna', 'Itaúna'], words: ['The Maracanã of surfing.', 'O Maracanã do surfe.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Every beach introduces itself', 'Cada praia se apresenta'], words: ['You arrive, and you know where you are.', 'Chegou, reconheceu.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Surfers far out', 'Surfistas no fundo'], words: ['More people are waiting for the same wave.', 'Tem mais gente esperando a mesma onda.'], day: '2026-12-29', status: 'inTheGame' },
     ],
   },
   {
