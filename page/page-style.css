@@ -71,6 +71,8 @@ b.strip { font: italic 800 1.05em/1.1 var(--loud); text-transform: uppercase; }
 @keyframes surfer-breathes { to { translate: 0 -.5vh; } }
 .cover-logo { position: absolute; left: 2.7vw; top: 4svh; width: min(42vw, 74svh); animation: logo-lands .6s cubic-bezier(.2, 1.5, .4, 1) .2s backwards; }
 .cover-logo img { width: 100%; }
+/* flat, for it is only to be read. On the right, where the menu leaves room below the name */
+.cover-version { position: absolute; right: 2%; top: 100%; margin-top: -.1em; color: var(--peach); font: italic 800 clamp(1.4rem, calc(3.6 * var(--v)), 2.6rem)/1 var(--loud); text-transform: uppercase; white-space: nowrap; text-shadow: .07em .09em 0 var(--ink); }
 @keyframes logo-lands { from { transform: scale(1.9) rotate(-7deg); opacity: 0; } }
 /* low enough to stay clear of the logo above it, and on a phone of the sign on his shirt */
 .cover-menu { position: absolute; left: 3.2vw; bottom: 2.4svh; display: flex; flex-direction: column; align-items: flex-start; gap: calc(.7 * var(--v)); isolation: isolate; animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
@@ -108,8 +110,6 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 /* ---- the phone, right after the wave: most people come with one in the hand */
 .phone-page .lead { margin-top: 1.2em; }
 /* the other way to play, in the same part. Who comes with a phone in the hand does not see it */
-.keyboard { margin: clamp(48px, 6vw, 84px) 0 44px; scroll-margin-top: 34px; }
-.keyboard .key-table { margin-top: clamp(22px, 2.4vw, 34px); }
 .phones { display: grid; grid-template-columns: 2.16fr 1fr; gap: 26px; margin-top: clamp(30px, 4vw, 56px); }
 .phone { overflow: hidden; border: clamp(7px, .8vw, 12px) solid var(--ink); border-radius: clamp(20px, 2.6vw, 38px); background: var(--ink); box-shadow: 0 0 0 3px var(--cream), 12px 14px 0 4px rgb(18 6 13 / .5); }
 .phone:first-child { grid-row: span 2; }
@@ -118,6 +118,12 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .thumbs dt { display: flex; align-items: center; gap: .5em; color: var(--sun); font: italic 800 clamp(1.5rem, 2.4vw, 2.2rem)/1 var(--loud); text-transform: uppercase; text-shadow: .04em .06em 0 var(--ink); }
 .thumbs dd { margin-top: .5em; }
 /* what the thumbs touch, drawn by the game itself */
+.left-hand { display: flex; align-items: center; gap: .8em; margin: -14px 0 40px; font-size: 1.05rem; }
+.left-hand b { color: var(--sun); font: italic 800 1.25em/1 var(--loud); text-transform: uppercase; }
+.left-hand svg { flex: none; width: 60px; fill: none; stroke: var(--cream); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.left-hand .left-hand-phone { fill: var(--ink); }
+.left-hand .left-hand-button { fill: var(--sun); stroke: none; }
+.left-hand .left-hand-swap { stroke: var(--sun); }
 .touch-control { flex: none; width: 2.5em; height: 2.5em; }
 .thumbs .touch-control { width: clamp(64px, 5.6vw, 84px); height: clamp(64px, 5.6vw, 84px); }
 .thumbs .touch-control + .touch-control { margin-left: -.2em; }
@@ -141,7 +147,7 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 }
 
 @media (pointer: coarse) {
-  .for-keys, .cover-menu a[href="#controls"] { display: none; }
+  .for-keys { display: none; }
   .for-thumbs { display: contents; }
 }
 
@@ -158,9 +164,9 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 /* the words begin under the surfer, never over him */
 main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11vw, 170px); padding: 0; scroll-margin-top: 0; background: #03263d; clip-path: polygon(0 2.6vw, 100% 0, 100% calc(100% - 2.6vw), 0 100%); isolation: isolate; }
 .giant .clip { position: absolute; z-index: -1; inset: 0 0 auto; height: var(--film); aspect-ratio: auto; }
-.giant .clip::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 62%, rgb(3 38 61 / .7) 86%, #03263d); pointer-events: none; }
+.giant .clip::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 84%, rgb(3 38 61 / .7) 95%, #03263d); pointer-events: none; }
 .giant .film-button { z-index: 1; right: var(--side); top: calc(2.6vw + 16px); bottom: auto; }
-.giant-words { padding: calc(var(--film) * .77) var(--side) calc(2.6vw + 40px); }
+.giant-words { padding: calc(var(--film) * .97) var(--side) calc(2.6vw + 40px); }
 .giant h2 { color: var(--foam-red); text-shadow: .035em .05em 0 var(--ink), .06em .09em 0 var(--ink); }
 .giant p { max-width: 32em; margin-top: .7em; font-size: 1.12em; font-weight: 600; }
 .sizes { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-top: 1.4em; }
@@ -304,16 +310,20 @@ main > .levels { position: relative; display: grid; grid-template: "dare dare" 1
   repeating-linear-gradient(90deg, transparent 0 14px, #a4491c 14px 36px, transparent 36px 50px) 0 calc(100% - 12px) / 100% 18px no-repeat, #1a0703; }
 .film-strip img { width: 100%; border-radius: 8px; }
 /* the video he sends stands upright, as in the hand of who gets it */
-.send-wave { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(30px, 6vw, 100px); align-items: center; margin-top: clamp(50px, 6vw, 90px); }
-.send-wave .clip { aspect-ratio: 9 / 16; }
+.challenge-body { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(30px, 6vw, 100px); align-items: center; margin-top: clamp(30px, 4vw, 56px); }
+.challenge-body .clip { aspect-ratio: 9 / 16; }
+.challenge-steps { display: grid; gap: clamp(22px, 2.6vw, 38px); margin: 0; padding: 0; list-style: none; counter-reset: challenge-step; }
+.challenge-steps li { display: grid; grid-template-columns: clamp(3.2rem, 4.4vw, 4.4rem) minmax(0, 1fr) minmax(0, 340px); gap: 0 .6rem; align-items: start; counter-increment: challenge-step; }
+.challenge-steps li::before { content: counter(challenge-step); align-self: start; color: var(--sun); font: italic 800 clamp(3.4rem, 5vw, 5rem)/.9 var(--loud); text-shadow: .04em .06em 0 var(--ink); }
+.learn em { display: block; margin-top: .1em; color: var(--sun); font-size: .62em; }
+.learn .lead { margin-top: 1.1em; }
+.lesson-menu { margin-top: clamp(30px, 4vw, 56px); }
+.lesson-menu img { display: block; width: 100%; height: auto; }
+.challenge em { display: block; margin-top: .1em; color: var(--sun); }
+.challenge-steps p { margin-top: .4em; font-size: 1.15em; }
+.challenge-steps img { width: 100%; height: auto; border: 2px solid var(--ink); outline: 2px solid var(--cream); box-shadow: 8px 8px 0 rgb(18 6 13 / .5); }
+.challenge-calls { display: flex; flex-wrap: wrap; gap: 18px 26px; margin-top: clamp(34px, 4vw, 56px); }
 
-/* ---- the keyboard */
-.key-table { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 0; margin-top: clamp(34px, 4vw, 60px); padding: 26px 8px 30px; }
-.key-table > div { padding: 0 22px; }
-.key-table > div + div { border-left: 2px solid rgb(255 243 214 / .16); }
-.key-table dl > div { display: grid; grid-template-columns: 6em 1fr; gap: .8em; align-items: center; margin-top: 16px; }
-.key-table dt { display: flex; gap: 6px; }
-.key-table dd { font-size: .95em; line-height: 1.3; }
 
 /* ---- the glitches: the title breaks now and then. It does not look like something to press, so that one finds it */
 /* a broken piece never makes the page wider */
@@ -407,7 +417,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 .cover-menu { gap: calc(.9 * var(--v)); }
 .cover-menu a { padding: 0 .6em .1em .42em; }
 .cover-menu a::before { inset: 0; transform: none; }
-.cover-menu a:not(.cover-play) { font-size: calc(4.3 * var(--v)); }
+.cover-menu a:not(.cover-play) { font-size: calc(3.75 * var(--v)); }
 .cover-menu .cover-play { padding-bottom: .08em; }
 .move-list { gap: 6px; }
 .move-list button { padding-bottom: 4px; }
@@ -443,8 +453,6 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 @media (max-width: 900px) {
   .beach-cards, .tempers, .mark-page, .reason, .reason:nth-of-type(even), .moves-page { grid-template-columns: minmax(0, 1fr); }
   .reason:nth-of-type(even) .clip { order: 0; }
-  .key-table { grid-template-columns: minmax(0, 1fr); gap: 34px; }
-  .key-table > div + div { border-left: 0; }
   .move-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .giant .clip video { object-position: 66% 50%; }
   .film-strip { grid-template-columns: repeat(3, 78vw); overflow-x: auto; scroll-snap-type: x proximity; background-size: 260vw 18px, 260vw 18px, auto; background-attachment: local; }
@@ -467,8 +475,12 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   .board-view > img { aspect-ratio: 1; object-fit: cover; object-position: 88% 50%; }
   .board-choice { position: static; width: auto; padding: 14px 10px 18px; gap: 6px 10px; }
   .board-choice button { min-height: 44px; font-size: 1.25rem; }
-  .send-wave { grid-template-columns: 1fr; }
-  .send-wave .clip { order: 1; width: min(78vw, 340px); margin: 0 auto; aspect-ratio: 9 / 16; }
+  .challenge-body { grid-template-columns: 1fr; }
+  .challenge-body .clip { width: min(70vw, 300px); margin: 0 auto; aspect-ratio: 9 / 16; }
+  .challenge-steps li { grid-template-columns: 2.3rem minmax(0, 1fr); }
+  .challenge-calls .whatsapp-button { font-size: 2.1rem; }
+  .challenge-steps li::before { font-size: 3.4rem; }
+  .challenge-steps img { grid-column: 1 / -1; margin-top: 14px; }
   main > .giant { --film: 100vw; }
   main > .levels { grid-template: "dare" 1fr "sign" auto "play" auto / minmax(0, 1fr); min-height: 150vw; }
   .levels > .plate { justify-self: start; }
@@ -507,7 +519,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 }
 @media (max-aspect-ratio: 1/1) and (pointer: coarse) and (max-width: 600px) {
   /* under the logo the way in, and under it his face */
-  .cover { --entry-top: calc(3svh + 58px + 35vw); min-height: calc(var(--entry-top) + 484px); } /* on a short phone the menu goes on below the first screen, and does not lie over the field */
+  .cover { --entry-top: calc(3svh + 80px + 35vw); min-height: calc(var(--entry-top) + 484px); } /* on a short phone the menu goes on below the first screen, and does not lie over the field */
   .cover-phone { left: 0; right: 0; top: var(--entry-top); margin: 0 auto; }
   .cover-surfer { bottom: auto; top: calc(var(--entry-top) + 198px - var(--tall) * .05); }
 }
