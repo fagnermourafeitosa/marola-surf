@@ -183,6 +183,10 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 .beach h3 { display: flex; align-items: center; justify-content: space-between; gap: .5em; padding: .5em .7em .1em; font-size: clamp(1.4rem, 2.2vw, 2.1rem); line-height: .98; text-shadow: none; }
 .beach .flag { flex: none; width: 1.35em; height: .9em; transform: skewX(-12deg); box-shadow: 0 0 0 2px var(--cream), 0 0 0 5px var(--ink); }
 .beach p { padding: .3em 1em 1.1em; font-size: .95em; }
+/* the one that is not in the game yet has no colour, only its label has */
+.beach.coming { position: relative; color: #b8b3b1; }
+.beach.coming :is(picture, .flag) { filter: grayscale(1); }
+.beach.coming .strip { position: absolute; z-index: 1; top: 14px; left: 12px; }
 
 /* ---- asking for his address: the only thing the visitor writes on the page. The field is cream like a key, but it lies deeper than the panel */
 .ask-address { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px var(--gap); align-items: center; padding: clamp(22px, 2.6vw, 38px) clamp(18px, 2.6vw, 40px); }

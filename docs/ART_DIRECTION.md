@@ -18,7 +18,7 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 | **It is different** | 4. There is no trick button | the one thing no other game has | I have never seen a game like this |
 | | 5. In your pocket | four directions, one button, one brake: under the thumbs, which left-handed players can swap; and that on a phone it still stutters, with the same field | I can do it |
 | | 6. Learn to surf | the menu of the lessons: all of it, or one thing | It will show me how |
-| **It is mine** | 7. Pick your beach | the places, and a field for who wants to hear of the next one | I want to surf there |
+| **It is mine** | 7. Pick your beach | the places, the next one in grey, and a field for who wants to hear when it opens | I want to surf there |
 | | 8. Choose the hour | their light | Like this |
 | | 9. Make it you | the surfer | This is me |
 | | 10. Pick your board | the choice of the game, to press right there | Which one is mine? |
@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | The page said that a new beach is coming, and not which one | [Arpoador comes next](#arpoador-comes-next) | none: said by the author |
 | 2026-12-29 | "Quer saber quando ficar pronto?" stood beside "Já roda no iPhone e no Android." | [A promise over the field](#a-promise-over-the-field) | none: said by the author |
 | 2026-12-29 | The page called the mobile mode an alpha, and the game now runs on iPhone and Android | [Mobile is a beta](#mobile-is-a-beta) | none: said by the author |
 | 2026-12-29 | Itaúna was in the game and not among the beaches of the page | [Itaúna among the beaches](#itaúna-among-the-beaches) | none: approved on the page |
@@ -135,6 +136,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Arpoador comes next
+
+**On the page:** yes. It adds to [Itaúna among the beaches](#itaúna-among-the-beaches).
+
+**The problem:** the page promised a new beach and asked for an address, but nobody saw which beach it is.
+
+**The decision:** Arpoador has a card like the others, last in the row and grey: picture, flag, name and words. Only the label "Próxima praia" on it is yellow. The field for the address stays as it was; with six cards it stands under them, across the whole width. The picture is of the beach as it is being made, in the game itself, with the Dois Irmãos behind the wave. **It is the one beach on the page that cannot be played yet**, and the label says so. When it is in the game, its line goes up into the list of beaches and the card gets its colours.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Itaúna, and beside her the frame with the field](assets/art-direction/arpoador-comes-next/before.webp) | ![Itaúna, beside her Arpoador in grey with a yellow label, and under both the frame with the field](assets/art-direction/arpoador-comes-next/after.webp) |
+| Phone | ![Itaúna, and under her the frame with the field](assets/art-direction/arpoador-comes-next/before-phone.webp) | ![Arpoador in grey, and under it the frame with the field](assets/art-direction/arpoador-comes-next/after-phone.webp) |
 
 ### A promise over the field
 
