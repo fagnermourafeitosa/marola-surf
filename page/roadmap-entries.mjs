@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '3.7.0',
+    title: ['A new beach: Arpoador', 'Praia nova: Arpoador'],
+    features: [
+      { name: ['Arpoador', 'Arpoador'], words: ['Rio de Janeiro, with the great rock and the Dois Irmãos.', 'Rio de Janeiro, com a pedra e o Dois Irmãos.'], day: '2026-12-29', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '3.5.0',
     title: ['Surfing fills the screen', 'O surfe enche a tela'],
     features: [
