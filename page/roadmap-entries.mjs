@@ -8,6 +8,13 @@
 // newest first. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
   {
+    version: '2.12.0',
+    title: ['A face that lives', 'Um rosto que vive'],
+    features: [
+      { name: ['A face that lives', 'Um rosto que vive'], words: ['On the wave and in the replay.', 'Na onda e no replay.'], day: '2026-12-28', status: 'inTheGame' },
+    ],
+  },
+  {
     version: '2.11.0',
     title: ['Ornaments with physics', 'Ornamentos com física'],
     features: [
