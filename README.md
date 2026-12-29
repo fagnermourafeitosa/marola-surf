@@ -71,3 +71,4 @@ Its rows are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), always i
 | 020 | [Mobile Is Being Optimized](specs/020-2026-12-28-mobile-is-being-optimized.md) | 2026-12-28 | Implemented |
 | 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | Implemented |
 | 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | Implemented |
+| 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Not Implemented |
