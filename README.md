@@ -4,11 +4,11 @@
 
 The landing page of **Marola**, a surfing game for the browser where the wave, the wind and your weight decide what happens. There is no trick button.
 
-**[See the page](https://fagnermourafeitosa.github.io/marola-surf/)** · **[Play it](https://marola.xokepoint.com)**
+**[See the page](https://marola.online/)** · **[Play it](https://marola.xokepoint.com)**
 
 ## State
 
-The page is published: <https://fagnermourafeitosa.github.io/marola-surf/>, in Portuguese at <https://fagnermourafeitosa.github.io/marola-surf/pt/>. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it is.
+The page is published: <https://marola.online/>, in Portuguese at <https://marola.online/pt/>. [Specification 001](specs/001-2026-12-26-page-of-the-game.md) says what it is.
 
 ## See it
 

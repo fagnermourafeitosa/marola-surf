@@ -1,6 +1,6 @@
 # The Page
 
-The landing page of [Marola](https://marola.xokepoint.com), a surfing game for the browser. One simple, static page, published with GitHub Pages at `https://fagnermourafeitosa.github.io/marola-surf/`. It has one purpose: whoever opens it wants to play, and to send it to somebody.
+The landing page of [Marola](https://marola.xokepoint.com), a surfing game for the browser. One simple, static page, published with GitHub Pages at `https://marola.online/`. It has one purpose: whoever opens it wants to play, and to send it to somebody.
 
 | Folder | What it holds |
 | :--- | :--- |

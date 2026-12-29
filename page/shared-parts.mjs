@@ -3,7 +3,7 @@
 // Does:      gives these parts in one language, for a page at its own path: '' is the page of the game, 'roadmap/' the open roadmap.
 // Does not:  know what a page says between them.
 // Used by:   page-markup.mjs, roadmap-markup.mjs. page-panels.js makes its buttons work, page-address.js its form.
-export const PAGE_ADDRESS = 'https://fagnermourafeitosa.github.io/marola-surf/';
+export const PAGE_ADDRESS = 'https://marola.online/';
 export const GAME_ADDRESS = 'https://marola.xokepoint.com';
 
 const AUTHOR_LINKS = [
