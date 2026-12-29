@@ -11,7 +11,7 @@ export const RELEASES = [
     version: '3.0.0',
     title: ['Feel the wave', 'Sinta a onda'],
     features: [
-      { name: ['New way to ride', 'Jogabilidade nova'], words: ['The wave is in your fingers.', 'A onda na ponta dos dedos.'], day: '2026-12-29', status: 'inTheGame' },
+      { name: ['Improved gameplay', 'Jogabilidade aprimorada'], words: ['The wave is in your fingers.', 'A onda na ponta dos dedos.'], day: '2026-12-29', status: 'inTheGame' },
       { name: ['Learn to surf', 'Aprender a surfar'], words: ['Everything, or only what you want.', 'Tudo, ou só o que você quiser.'], day: '2026-12-29', status: 'inTheGame' },
       { name: ['Two new lessons', 'Duas aulas novas'], words: ['Find the right wave, and drop in right.', 'Achar a onda certa e descer certo.'], day: '2026-12-29', status: 'inTheGame' },
     ],
