@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-29 | The open roadmap read like a changelog: a table with a feature, a day and a status in each row | [Every release is a launch](#every-release-is-a-launch) | [023](../specs/023-2026-12-29-every-release-is-a-launch.md) |
 | 2026-12-29 | Arpoador can be played, and the card was still grey, as the next beach | [Arpoador among the beaches](#arpoador-among-the-beaches) | none: said by the author |
 | 2026-12-29 | The page said that a new beach is coming, and not which one | [Arpoador comes next](#arpoador-comes-next) | none: said by the author |
 | 2026-12-29 | "Quer saber quando ficar pronto?" stood beside "Já roda no iPhone e no Android." | [A promise over the field](#a-promise-over-the-field) | none: said by the author |
@@ -137,6 +138,25 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Every release is a launch
+
+**On the page:** yes.
+
+**The problem:** the open roadmap showed the releases in a table. Nobody wants to surf because of a table: there was no picture, nothing spoke to the player, and a new beach weighed as much as hair that dries sooner.
+
+**The decision:** a release is an advertisement. It has a headline with a promise or a dare, one short paragraph, one yellow button that takes him there, and a large picture from the running game without its signs. The newest one is the largest: its picture fills the frame, the words stand in the dark water on its right, and the yellow label *Just in* hangs on it. Those before it have the picture on one side and the words on the other, turn by turn. Version and day are small print, and the status is gone. What has not the strength of a launch is one small line at the end. The headings of the parts are no larger than a headline: the loudest thing on the page is the newest launch. On a phone the pictures are square and the words stand below them.
+
+It takes the place of the two tables of [An open roadmap](#an-open-roadmap). The cover, the form for an idea and the end of the page stay.
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![A table with the releases, and three rows for each](assets/art-direction/every-release-is-a-launch/before.webp) | ![A surfer in the air over a wave at night, the headline Arpoador: a noite é sua and a yellow button; below it the launch before](assets/art-direction/every-release-is-a-launch/after.webp) |
+| Phone | ![The same rows as small blocks](assets/art-direction/every-release-is-a-launch/before-phone.webp) | ![The square picture with the words below it](assets/art-direction/every-release-is-a-launch/after-phone.webp) |
+
+The end of the page:
+
+![The last launches, and the other releases in two columns of small lines](assets/art-direction/every-release-is-a-launch/after-other-releases.webp)
 
 ### Arpoador among the beaches
 
@@ -311,7 +331,7 @@ The cover, the picture of the shared link and the drawings of the boards stay as
 
 **The problem:** the page shows the game of today. What came when stood only on GitHub, and what may come stood nowhere.
 
-**The decision:** a page of its own in the same design system. Its cover is lower than the one of the page and closes with the yellow line of the film of Nazaré; on it he rides a green wave, from the film of the game, and *Play* stands beside him. Below stand two tables in the frame of the game, one for the releases and one for the proposals: feature, day, status. Each version has a yellow strip, the status is flat, because it is only to be read. On a phone each feature is a small block. Under the proposals one can send an idea. The page ends as the page of the game does, with *Play*, the coffee and the footer, and the line about mobile stands on top of it too. **A row never reveals a mechanic of the game.**
+**The decision:** a page of its own in the same design system. Its cover is lower than the one of the page and closes with the yellow line of the film of Nazaré; on it he rides a green wave, from the film of the game, and *Play* stands beside him. Below stand two tables in the frame of the game, one for the releases and one for the proposals: feature, day, status. Each version has a yellow strip, the status is flat, because it is only to be read. On a phone each feature is a small block. Under the proposals one can send an idea. The page ends as the page of the game does, with *Play*, the coffee and the footer, and the line about mobile stands on top of it too. **A row never reveals a mechanic of the game.** The tables gave way to the launches: [Every release is a launch](#every-release-is-a-launch).
 
 The way in is a dark button in the upper corner of the cover. Where it would lie on the logo, on a phone and in a narrow window, it is the last word of the menu.
 

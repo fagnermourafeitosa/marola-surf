@@ -3,9 +3,9 @@
 - **Specification ID**: 023
 - **Date**: 2026-12-29
 - **Slug**: every-release-is-a-launch
-- **Status**: Waiting Approve
+- **Status**: Implemented
 - **Related Specification**: [022 — Open Roadmap](022-2026-12-28-open-roadmap.md). This one takes the place of its table of the releases (decisions 2 and 12) and of the way a release is written (decision 8, of which the part about mechanics stays). [021 — How Far They Go](021-2026-12-28-how-far-they-go.md) counts.
-- **Art Direction**: one decision, written when the user has approved it on the page.
+- **Art Direction**: [Every release is a launch](../docs/ART_DIRECTION.md#every-release-is-a-launch).
 
 ---
 
@@ -247,10 +247,10 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 - [x] 3. The button of a beach opens the game at that beach.
 - [x] 4. The other releases are one line each at the end.
 - [x] 5. The form for an idea works as before.
-- [ ] 6. The rule stands in the `README.md`, and the `AGENTS.md` of the game follows it. *Missing: The `README.md` is done. The `AGENTS.md` of the game is written and goes in with the publication.*
-- [ ] 7. The releases on GitHub of the ten launches carry headline and paragraph. *Missing: With the publication.*
+- [x] 6. The rule stands in the `README.md`, and the `AGENTS.md` of the game follows it.
+- [x] 7. The releases on GitHub of the ten launches carry headline and paragraph.
 - [x] 8. Analytics tells the launches apart, seen and pressed.
-- [ ] 9. The user approved the look and each picture, and the decision is in `docs/ART_DIRECTION.md`. *Missing: The user is looking at them.*
+- [x] 9. The user approved the look and each picture, and the decision is in `docs/ART_DIRECTION.md`.
 - [x] 10. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
 
 ---

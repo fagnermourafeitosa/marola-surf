@@ -24,7 +24,7 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 
 | Folder | What it holds |
 |---|---|
-| [`page/`](page) | the page: its words in both languages (`page-markup.mjs`), its look, its little JavaScript, and the moves as the game teaches them (`moves-of-the-game.json`); the open roadmap (`roadmap-markup.mjs`), whose rows are in `roadmap-entries.mjs`; and what both have in common (`shared-parts.mjs`) |
+| [`page/`](page) | the page: its words in both languages (`page-markup.mjs`), its look, its little JavaScript, and the moves as the game teaches them (`moves-of-the-game.json`); the open roadmap (`roadmap-markup.mjs`), whose releases are in `roadmap-entries.mjs`; and what both have in common (`shared-parts.mjs`) |
 | [`build-page.mjs`](build-page.mjs) | writes the page in both languages into `dist/` |
 | [`assets/`](assets) | what the page shows: logo, cover, beaches, films, pictures, the picture of a shared link |
 | [`docs/ART_DIRECTION.md`](docs/ART_DIRECTION.md) | the design system and the decisions about the look |
@@ -78,4 +78,4 @@ A release without the strength of a launch is one line at the end of the page: v
 | 020 | [Mobile Is Being Optimized](specs/020-2026-12-28-mobile-is-being-optimized.md) | 2026-12-28 | Implemented |
 | 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | Implemented |
 | 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | Implemented |
-| 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Waiting Approve |
+| 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Implemented |
