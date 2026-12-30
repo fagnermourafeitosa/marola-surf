@@ -7,6 +7,7 @@
 
 // newest first, launches and lines together. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
+  { version: '3.10.0', day: '2026-12-30', title: ['The whole wave', 'A onda inteira'] },
   { version: '3.9.0', day: '2026-12-30', title: ['He falls like a surfer', 'Ele cai feito surfista'] },
   { version: '3.8.0', day: '2026-12-29', title: ['Every wave ends somewhere else', 'Cada onda acaba num lugar'] },
   {
