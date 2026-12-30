@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | A tube of the game can spit now, and no tube on the page did | [The tube spits on the page](#the-tube-spits-on-the-page) | [026](../specs/026-2026-12-30-the-tube-spits-on-the-page.md) |
 | 2026-12-30 | *Open roadmap* is a word of those who make the game, not of those who play it | [The roadmap is a surf report](#the-roadmap-is-a-surf-report) | none: said by the author |
 | 2026-12-30 | The news stood only on the open roadmap, and the cover said nothing of it | [The last launch on the cover](#the-last-launch-on-the-cover) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
 | 2026-12-30 | The game has a new sea, a new wave and a wind, and the page still showed the old ones | [The new sea on the page](#the-new-sea-on-the-page) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
@@ -141,6 +142,29 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The tube spits on the page
+
+**On the page:** yes, since version 4.2.0 of the game.
+
+**The problem:** a tube of the game can blow a cloud of mist out of its mouth now, and every tube on the page was without it.
+
+**The decision:** the films and pictures with a tube are recorded again, as like the old ones as they can be. It replaces those of [The new sea on the page](#the-new-sea-on-the-page).
+
+* **Nazaré** keeps its surfer, its light, its cuts and its 30.3 seconds. The wave is a giant of 7.6 metres, because the one before was too small to spit: tail slide, seven off the lips, 7.0. Its words follow, and no longer name the crowd and the lighthouse, which the film does not show.
+* **The eight surfers and the pigdog** are the same rides. The first of the eight begins about one second later, to catch the spit.
+* **The barrel** is another wave at Pipeline, with a weak spit.
+* **The cards of Pipeline and Nazaré** are the same wave some seconds later.
+* **The spit is never forced:** a wave is chosen on which it comes by itself. So the beaten challenge, the barrel on the strip of film and the film to share stay as they were.
+
+| | Before | After |
+|---|---|---|
+| Nazaré | ![A surfer above the crest at sunset](assets/art-direction/the-tube-spits-on-the-page/before-nazare.webp) | ![A cloud of mist on the wall of a giant, the surfer below it](assets/art-direction/the-tube-spits-on-the-page/after-nazare.webp) |
+| The horn | ![A blonde surfer in a clear barrel](assets/art-direction/the-tube-spits-on-the-page/before-horn.webp) | ![The same surfer, mist all over the wall before her](assets/art-direction/the-tube-spits-on-the-page/after-horn.webp) |
+| The pigdog | ![A surfer with a moustache in a clear barrel](assets/art-direction/the-tube-spits-on-the-page/before-pigdog.webp) | ![The same surfer, mist before him](assets/art-direction/the-tube-spits-on-the-page/after-pigdog.webp) |
+| The barrel | ![A blonde surfer at the mouth of the barrel](assets/art-direction/the-tube-spits-on-the-page/before-barrel.webp) | ![The mouth of a barrel with two thin clouds of mist, the surfer still inside](assets/art-direction/the-tube-spits-on-the-page/after-barrel.webp) |
+| Pipeline | ![A surfer in a clear barrel](assets/art-direction/the-tube-spits-on-the-page/before-pipeline.webp) | ![The same surfer, a cloud of mist before her](assets/art-direction/the-tube-spits-on-the-page/after-pipeline.webp) |
+| The beach Nazaré | ![A giant before the crowd, water torn off its crest](assets/art-direction/the-tube-spits-on-the-page/before-beach.webp) | ![The same giant, mist blown out of its mouth and up over the crest](assets/art-direction/the-tube-spits-on-the-page/after-beach.webp) |
 
 ### The roadmap is a surf report
 

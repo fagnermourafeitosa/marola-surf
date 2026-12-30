@@ -7,6 +7,7 @@
 
 // newest first, launches and lines together. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
+  { version: '4.2.0', day: '2026-12-30', title: ['The tube spits', 'O tubo cospe'] },
   { version: '4.1.0', day: '2026-12-30', title: ['Your best waves, on film', 'Suas melhores ondas, em vídeo'] },
   {
     version: '4.0.0',

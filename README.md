@@ -97,3 +97,4 @@ The question: **would somebody who has already played open the game again today 
 | 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Implemented |
 | 024 | [A Challenge Goes On to the Game](specs/024-2026-12-30-a-challenge-goes-on-to-the-game.md) | 2026-12-30 | Implemented |
 | 025 | [New Sea on the Page](specs/025-2026-12-30-new-sea-on-the-page.md) | 2026-12-30 | Implemented |
+| 026 | [The Tube Spits on the Page](specs/026-2026-12-30-the-tube-spits-on-the-page.md) | 2026-12-30 | Implemented |
