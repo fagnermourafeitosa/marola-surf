@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | Films of other moves show the mouth of a tube too, and it never spat | [Every tube spits](#every-tube-spits) | [027](../specs/027-2026-12-30-every-tube-spits.md) |
 | 2026-12-30 | The spit of the tube was only a line in the surf report, and the launches grew without an end | [The tube spits in the report](#the-tube-spits-in-the-report) | none: said by the author |
 | 2026-12-30 | A tube of the game can spit now, and no tube on the page did | [The tube spits on the page](#the-tube-spits-on-the-page) | [026](../specs/026-2026-12-30-the-tube-spits-on-the-page.md) |
 | 2026-12-30 | *Open roadmap* is a word of those who make the game, not of those who play it | [The roadmap is a surf report](#the-roadmap-is-a-surf-report) | none: said by the author |
@@ -143,6 +144,31 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Every tube spits
+
+**On the page:** yes.
+
+**The problem:** the floater, the kickout, the airs, the off the lip, the mark, the challenge and the strip of film still showed the mouth of a tube that never spits. [The tube spits on the page](#the-tube-spits-on-the-page) had only looked at the films that are about a tube.
+
+**The decision:** they are recorded again with a spit that comes by itself, with the same surfer at the same beach.
+
+* **The air and the off the lip** are the same rides, and run longer, until the spit comes.
+* **The floater, the air 360, the kickout and the mark** are new waves. The mark is 9.3 again.
+* **The challenge** is a pigdog of 7.9 s on a giant: +554 in place of +437, on the button, in the link, in the message and on the cover.
+* **The cutback, the tail slide and the 360** stay: there is no open tube in them.
+
+| | Before | After |
+|---|---|---|
+| The air | ![A surfer in the air before two rocks](assets/art-direction/every-tube-spits/before-air.webp) | ![A thick cloud of mist beside the same surfer, coming down](assets/art-direction/every-tube-spits/after-air.webp) |
+| The floater | ![A surfer flies over the foam](assets/art-direction/every-tube-spits/before-floater.webp) | ![Mist on the wall behind the surfer](assets/art-direction/every-tube-spits/after-floater.webp) |
+| The off the lip | ![A burst of water on the crest](assets/art-direction/every-tube-spits/before-off-the-lip.webp) | ![The same surfer lower on the wall, mist out of the tube behind](assets/art-direction/every-tube-spits/after-off-the-lip.webp) |
+| The air 360 | ![A surfer upside down over a calm crest](assets/art-direction/every-tube-spits/before-air-360.webp) | ![The same surfer lands before a tube that blows a great cloud](assets/art-direction/every-tube-spits/after-air-360.webp) |
+| The kickout | ![A surfer jumps over the wave, the mouth of the tube is clear](assets/art-direction/every-tube-spits/before-kickout.webp) | ![The same surfer at the crest, mist behind](assets/art-direction/every-tube-spits/after-kickout.webp) |
+| The mark | ![A surfer jumps over the wave, the mouth of the tube is clear](assets/art-direction/every-tube-spits/before-mark.webp) | ![The same surfer at the crest, mist behind](assets/art-direction/every-tube-spits/after-mark.webp) |
+| The beaten challenge | ![You beat it, over a clear tube](assets/art-direction/every-tube-spits/before-beaten.webp) | ![You beat it, and mist below the words](assets/art-direction/every-tube-spits/after-beaten.webp) |
+| The film to share | ![A surfer in a clear barrel on the strip of film](assets/art-direction/every-tube-spits/before-shared.webp) | ![A surfer with mist all around](assets/art-direction/every-tube-spits/after-shared.webp) |
+| The strip of film | ![A surfer in a clear barrel on the strip of film](assets/art-direction/every-tube-spits/before-strip.webp) | ![A surfer with mist all around](assets/art-direction/every-tube-spits/after-strip.webp) |
 
 ### The tube spits in the report
 

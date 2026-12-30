@@ -69,7 +69,7 @@ export function pageMarkup(lang) {
     <g class="level-round"><circle class="level-ball" cx="246" cy="46" r="34"/><text class="level-word" x="245" y="34">${L('Level', 'Nível')}</text><text class="level-number" x="243" y="69">3</text></g></svg>`;
 
   // the wave of the film above it, as the game writes it into the link of a shared video. The game does open with this challenge
-  const CHALLENGE = '/?beach=cacimba-do-padre&challengeMove=Pigdog%206.0%20s&challengePoints=437';
+  const CHALLENGE = '/?beach=cacimba-do-padre&challengeMove=Pigdog%207.9%20s&challengePoints=554';
 
   // in the order of the page
   const MENU = [
@@ -217,11 +217,11 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
     ${clip(`shared-pigdog-${lang}`, L('The video the game makes to share: a strip of film with the name of the move, the card of Cacimba do Padre, a surfer in the barrel, and the logo of Marola', 'O vídeo que o jogo faz para compartilhar: uma tira de filme com o nome da manobra, o cartão da Cacimba do Padre, uma surfista no tubo e a marca Marola'), 'framed', true)}
     <ol class="challenge-steps">
       <li><div><h3>${L('Send your wave', 'Mande a sua onda')}</h3><p>${L('One press after the film, and the video goes with a link. It holds the beach and your points.', 'Um toque depois do filme, e o vídeo vai com um link. Nele vão a praia e os seus pontos.')}</p></div></li>
-      <li><div><h3>${L('Your friend has to beat it', 'Quem recebe tem que bater')}</h3><p>${L('The game opens on that beach, with the number on the cover.', 'O jogo abre naquela praia, com o número na capa.')}</p></div>${picture(`pictures/challenge-cover-${lang}.webp`, L('The cover of the game, and beside Play a yellow plate: Beat +437 at Cacimba do Padre', 'A capa do jogo e, ao lado de Jogar, uma placa amarela: Bata +437 em Cacimba do Padre'), 960, 540)}</li>
+      <li><div><h3>${L('Your friend has to beat it', 'Quem recebe tem que bater')}</h3><p>${L('The game opens on that beach, with the number on the cover.', 'O jogo abre naquela praia, com o número na capa.')}</p></div>${picture(`pictures/challenge-cover-${lang}.webp`, L('The cover of the game, and beside Play a yellow plate: Beat +554 at Cacimba do Padre', 'A capa do jogo e, ao lado de Jogar, uma placa amarela: Bata +554 em Cacimba do Padre'), 960, 540)}</li>
       <li><div><h3>${L('Then it comes back to you', 'Aí volta para você')}</h3><p>${L('Whoever beats it sends the next one.', 'Quem bate manda o próximo.')}</p></div>${picture(`pictures/challenge-beaten-${lang}.webp`, L('On the wave the game shouts: You beat it!', 'Na onda o jogo grita: Bateu o desafio!'), 960, 540)}</li>
     </ol>
   </div>
-  <div class="challenge-calls">${play(L('Beat +437', 'Bata +437'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), `${L('Pigdog 6.0 s at Cacimba do Padre: +437. Can you beat it?', 'Pigdog 6,0 s em Cacimba do Padre: +437. Faz melhor?')} ${GAME_ADDRESS}${CHALLENGE}`)}</div>
+  <div class="challenge-calls">${play(L('Beat +554', 'Bata +554'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), `${L('Pigdog 7.9 s at Cacimba do Padre: +554. Can you beat it?', 'Pigdog 7,9 s em Cacimba do Padre: +554. Faz melhor?')} ${GAME_ADDRESS}${CHALLENGE}`)}</div>
 </section>
 
 <section class="reasons" id="why">
@@ -303,8 +303,8 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="mark" id="mark">
   <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
   <div class="mark-page">
-    <div>${clip('mark', L('The end of a wave: an off the lip, a kickout, and 9.3 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima, e o 9,3 cai na tela'), 'framed')}
-    <p class="mark-words">${L('3.8 metres at Cacimba do Padre, a pigdog of six seconds and four off the lips: 9.3.', '3,8 metros na Cacimba do Padre, um pigdog de seis segundos e quatro batidas: 9,3.')}</p></div>
+    <div>${clip('mark', L('The end of a wave: a floater, a tube that spits, a kickout, and 9.3 falls on the screen', 'O fim de uma onda: um floater, um tubo que cospe, uma saída por cima, e o 9,3 cai na tela'), 'framed')}
+    <p class="mark-words">${L('3.8 metres at Cacimba do Padre, a pigdog of five seconds and five off the lips: 9.3.', '3,8 metros na Cacimba do Padre, um pigdog de cinco segundos e cinco batidas: 9,3.')}</p></div>
     <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
     <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
   </div>
