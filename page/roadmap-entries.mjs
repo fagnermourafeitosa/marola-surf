@@ -5,9 +5,8 @@
 // Does not:  tell how something in the game works, or describe the scenery. How a release is written: README.md, Open Roadmap.
 // Used by:   roadmap-markup.mjs, and page-markup.mjs for the newest version and for the news on the cover, which is the newest launch.
 
-// newest first, launches and lines together. The day is the one of the author's clock, not the one of GitHub
+// newest first, launches and lines together. The author may put a launch below an older one, so that the older one keeps the top and the cover. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
-  { version: '4.2.0', day: '2026-12-30', title: ['The tube spits', 'O tubo cospe'] },
   { version: '4.1.0', day: '2026-12-30', title: ['Your best waves, on film', 'Suas melhores ondas, em vídeo'] },
   {
     version: '4.0.0',
@@ -17,6 +16,15 @@ export const RELEASES = [
     button: ['Start at Nazaré', 'Começar por Nazaré'],
     opens: '/?beach=nazare',
     picture: { file: 'launches/nazare-giant-in-the-wind.webp', words: ['At Nazaré, a surfer comes down from the crest of a giant wave with a burst of water behind him', 'Em Nazaré, um surfista desce da crista de uma onda gigante com uma explosão de água atrás dele'] },
+  },
+  {
+    version: '4.2.0',
+    day: '2026-12-30',
+    headline: ['The tube spits', 'O tubo cospe'],
+    text: ['The giant is breathing right behind you. Go deep, hold your line and get out before she blows. Or blow out with her.', 'A gigante está respirando logo atrás de você. Entra fundo, segura a linha e sai antes do sopro. Ou sai junto com ele.'],
+    button: ['Go feel it', 'Vai sentir o bafo'],
+    opens: '/?beach=nazare',
+    picture: { file: 'launches/tube-that-spits.webp', words: ['At Nazaré, a giant wave blows a cloud of mist out of its tube behind a surfer', 'Em Nazaré, uma onda gigante cospe uma nuvem de névoa de dentro do tubo, atrás da surfista'] },
   },
   { version: '3.10.0', day: '2026-12-30', title: ['The whole wave', 'A onda inteira'] },
   { version: '3.9.0', day: '2026-12-30', title: ['He falls like a surfer', 'Ele cai feito surfista'] },

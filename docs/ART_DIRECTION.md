@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | The spit of the tube was only a line in the surf report, and the launches grew without an end | [The tube spits in the report](#the-tube-spits-in-the-report) | none: said by the author |
 | 2026-12-30 | A tube of the game can spit now, and no tube on the page did | [The tube spits on the page](#the-tube-spits-on-the-page) | [026](../specs/026-2026-12-30-the-tube-spits-on-the-page.md) |
 | 2026-12-30 | *Open roadmap* is a word of those who make the game, not of those who play it | [The roadmap is a surf report](#the-roadmap-is-a-surf-report) | none: said by the author |
 | 2026-12-30 | The news stood only on the open roadmap, and the cover said nothing of it | [The last launch on the cover](#the-last-launch-on-the-cover) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
@@ -142,6 +143,18 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The tube spits in the report
+
+**On the page:** yes.
+
+**The problem:** the spit of the tube stood in the surf report as a line without a picture. And every new launch made the page longer.
+
+**The decision:** it is a launch, with the picture of the giant of Nazaré, in the second place: above Arpoador and below *Which break is yours?*, which keeps the top and the cover. There are always 10 launches: the new one pushes, and the last one leaves. This time two left, *The first Marola* and *Nazaré: paddle if you dare*, because there were 11.
+
+Before, there was only the line, so there is one picture.
+
+![The launch The tube spits, between Which break is yours? and Arpoador](assets/art-direction/the-tube-spits-in-the-report/after.webp)
 
 ### The tube spits on the page
 

@@ -7,7 +7,8 @@ import { GAME_ADDRESS, sharedParts } from './shared-parts.mjs';
 import { RELEASES } from './roadmap-entries.mjs';
 
 // the version on the cover is the newest one of the open roadmap, so it changes with it. A correction, the third number, has no row there
-const GAME_VERSION = RELEASES[0].version.split('.').slice(0, 2).join('.');
+// the highest number, not the first entry: a launch may stand below an older one
+const GAME_VERSION = RELEASES.map(release => release.version).sort((a, b) => b.localeCompare(a, 'en', { numeric: true }))[0].split('.').slice(0, 2).join('.');
 // the news on the cover: the newest release that is a launch, with a picture, and not only a line. The next one takes its place by itself. A phone held upright does not show it, and lazy keeps it from loading the picture
 const LAST_LAUNCH = RELEASES.find(release => release.picture);
 const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));

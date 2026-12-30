@@ -10,7 +10,8 @@ import { sharedParts } from './shared-parts.mjs';
 const IDEA_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdJ9J-z5p3b8K4ki1LPx3s353eO_Ez41yfHA0t_Ptpnw9IPxA/formResponse',
   IDEA_ADDRESS_QUESTION = 'entry.1883866463',
   IDEA_QUESTION = 'entry.1977519342',
-  LONGEST_IDEA = 500; // letters
+  LONGEST_IDEA = 500, // letters
+  LAUNCHES_ON_THE_PAGE = 10;
 
 export function roadmapMarkup(lang) {
   const { L, asset, play, head, mobileNotice, corner, addressForm, lastCall, footer } = sharedParts(lang, 'roadmap/'),
@@ -29,7 +30,8 @@ export function roadmapMarkup(lang) {
     ${version ? smallPrint({ version, day }) : ''}
   </div>`;
 
-  const launches = RELEASES.filter(release => release.headline),
+  // a new launch comes in and pushes the last one out: the older ones stay in the entries, but not on the page
+  const launches = RELEASES.filter(release => release.headline).slice(0, LAUNCHES_ON_THE_PAGE),
     lines = RELEASES.filter(release => !release.headline),
     [newest, ...earlier] = launches;
   // each launch is a part of the page with a name of its own: page-visits.js counts who saw it and who pressed its button

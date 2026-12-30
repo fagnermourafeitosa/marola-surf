@@ -50,6 +50,8 @@ A launch has a headline, one paragraph, one button and one picture:
 | **Feel the wave.** The wave is in your fingers. Paddle, stand up and feel the board answer. | **Improved gameplay.** The board answers sooner to the keys. | it explains |
 | **Come closer.** Now the wall grows right in front of you. | **Surfing fills the screen.** On a computer and on a phone. | nobody wants to play because of it |
 
+**There are always 10 launches on the page.** A new one comes in, pushes the others down, and the last one leaves. The author says which place it takes. The lines do not count.
+
 A release without the strength of a launch is one line at the end of the page: version, day and title. A proposal is a launch without version, day and button.
 
 ### Top or List
