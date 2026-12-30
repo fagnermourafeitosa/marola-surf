@@ -24,6 +24,8 @@ main > .newest-launch { padding-top: clamp(40px, 5vw, 76px); scroll-margin-top: 
 .launch-stage img { width: 100%; height: 100%; min-height: 500px; aspect-ratio: 2 / 1; object-fit: cover; object-position: 20% 50%; }
 .launch-stage::after { content: ""; grid-area: 1 / 1; background: linear-gradient(270deg, rgb(3 20 40 / .86) 22%, rgb(3 20 40 / .5) 44%, transparent 62%); }
 .launch-stage > .strip, .launch-picture > .strip { position: absolute; z-index: 2; top: 18px; left: 16px; }
+/* on the right: on the left it would cover the floodlight of Arpoador */
+.launch-stage > .strip { left: auto; right: 16px; }
 .launch-stage .launch-words { z-index: 1; align-self: center; justify-self: end; width: 46%; padding: 24px clamp(22px, 3vw, 52px) 24px 0; }
 .launch-stage h3 { font-size: clamp(2.6rem, 5.6vw, 5.6rem); line-height: .92; }
 .launch-stage .plate { font-size: clamp(1.6rem, 3vw, 3rem); }

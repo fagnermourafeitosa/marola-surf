@@ -16,7 +16,7 @@ export const RELEASES = [
     text: ['Surfing in Rio was born here, and the next wave is yours. Paddle, drop in and ride it as far as it goes. Getting dark? Stay. The floodlight comes on, and the night turns into a session.', 'O surfe carioca nasceu aqui, e a próxima onda é sua. Rema, dropa e vai com ela até onde der. Escureceu? Fica. O holofote acende e a noite vira sessão.'],
     button: ['Surf Arpoador', 'Surfar no Arpoador'],
     opens: '/?beach=arpoador',
-    picture: { file: 'launches/arpoador-at-night.webp', words: ['At night, a surfer flies over a wave of Arpoador lit by the floodlight', 'À noite, um surfista voa sobre uma onda do Arpoador iluminada pelo holofote'] },
+    picture: { file: 'launches/arpoador-under-the-floodlight.webp', words: ['At night, a surfer flies over a wave of Arpoador lit by the floodlight', 'À noite, um surfista voa sobre uma onda do Arpoador iluminada pelo holofote'] },
   },
   {
     version: '3.5.0',
