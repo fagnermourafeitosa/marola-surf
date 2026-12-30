@@ -12,7 +12,7 @@ for (const folder of ['dist/roadmap', 'dist/pt/roadmap']) mkdirSync(folder, { re
 cpSync('assets', 'dist/assets', { recursive: true });
 // A browser keeps a style for ten minutes: who comes back right after a change would see the new page in the old style. So the address of each style and script changes with what stands in it
 const addressNow = {};
-for (const file of ['page-style.css', 'roadmap-style.css', 'page-behaviour.js', 'page-panels.js', 'page-address.js', 'page-visits.js']) {
+for (const file of ['page-style.css', 'roadmap-style.css', 'page-behaviour.js', 'page-panels.js', 'page-address.js', 'page-visits.js', 'challenge-to-the-game.js']) {
   cpSync(`page/${file}`, `dist/${file}`);
   addressNow[file] = `${file}?v=${createHash('sha256').update(readFileSync(`page/${file}`)).digest('hex').slice(0, 8)}`;
 }

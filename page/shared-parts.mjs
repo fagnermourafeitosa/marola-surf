@@ -47,7 +47,7 @@ export function sharedParts(lang, path = '') {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title}</title>
+${path ? '' : `<script src="${root}challenge-to-the-game.js" data-game-address="${GAME_ADDRESS}"></script>\n`}<title>${title}</title>
 <meta name="description" content="${about}">
 <meta name="theme-color" content="#e2483f">
 <link rel="canonical" href="${address}">
