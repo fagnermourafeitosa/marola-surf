@@ -52,6 +52,22 @@ A launch has a headline, one paragraph, one button and one picture:
 
 A release without the strength of a launch is one line at the end of the page: version, day and title. A proposal is a launch without version, day and button.
 
+### Top or List
+
+**A new launch always takes the top of the page, and the one before it moves down.** The page does not compare them, so somebody has to judge. **The author decides, every time.** Whoever writes the entry only suggests, "top" or "list", with the reason in one line, and waits for the answer.
+
+The question: **would somebody who has already played open the game again today because of this?**
+
+| Top | List |
+|---|---|
+| a new place to surf: Arpoador, Itaúna, Nazaré | a detail of the surfer: wet hair, a face that lives |
+| it changes what one feels on the wave: Feel the wave, Come closer | more of what was there: ten more ways to wear it, choose your board |
+| one wants to tell a friend: There is a shark, She is here, Clip that! | only who plays already notices it: now you see your level change |
+
+* When the headline is strong only because it exaggerates, it is list.
+* When a release brings several things, the strongest one decides.
+* When in doubt, list: a weak launch takes a strong one from the top, a line takes nobody.
+
 ## Specifications
 
 | ID | Specification | Date | Status |
