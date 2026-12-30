@@ -12,7 +12,7 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
-| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is a beta, and on a phone a field for who wants to hear when it is ready | It is free and opens now |
+| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is a beta, and on a phone a field for who wants to hear when it is ready; at the lower right the last launch, with a button to it | It is free and opens now |
 | | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
 | | 3. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
 | **It is different** | 4. There is no trick button | the one thing no other game has | I have never seen a game like this |
@@ -94,6 +94,8 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | The news stood only on the open roadmap, and the cover said nothing of it | [The last launch on the cover](#the-last-launch-on-the-cover) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
+| 2026-12-30 | The game has a new sea, a new wave and a wind, and the page still showed the old ones | [The new sea on the page](#the-new-sea-on-the-page) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
 | 2026-12-29 | The open roadmap read like a changelog: a table with a feature, a day and a status in each row | [Every release is a launch](#every-release-is-a-launch) | [023](../specs/023-2026-12-29-every-release-is-a-launch.md) |
 | 2026-12-29 | Arpoador can be played, and the card was still grey, as the next beach | [Arpoador among the beaches](#arpoador-among-the-beaches) | none: said by the author |
 | 2026-12-29 | The page said that a new beach is coming, and not which one | [Arpoador comes next](#arpoador-comes-next) | none: said by the author |
@@ -138,6 +140,42 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The last launch on the cover
+
+**On the page:** yes.
+
+**The problem:** what is new in the game could be read only on the open roadmap. Who opens the page did not see it. The cover of the game shows it on a card.
+
+**The decision:** the same card on the cover of the page: the picture of the last launch, its headline, and one button that opens the game at that beach. It stands at the lower right, over their legs, and covers no face and no item of the menu. Everybody sees it, every time. On a phone held upright it is not there. The next launch with a picture takes its place by itself.
+
+| Before | After |
+|---|---|
+| ![The cover with the two surfers and the menu](assets/art-direction/the-new-sea-on-the-page/before-cover.webp) | ![The same cover with the card of Nazaré at the lower right](assets/art-direction/the-new-sea-on-the-page/after-cover.webp) |
+
+### The new sea on the page
+
+**On the page:** yes.
+
+**The problem:** each beach of the game has its own wave, its own water and its own wind now. The page showed none of it.
+
+**The decision:** every film and picture with the sea in it is recorded again in the game of today, with the same surfers, clothes and moves. It replaces the films and pictures of [The surfers of today](#the-surfers-of-today).
+
+* **The wind alternates,** and with it the side of the wave and the hour, also at the same beach: from the land a curtain of water off the crest, from the sea wrinkled water, along the beach half as much.
+* **Nazaré** is a new wave: tail slide, off the lip, air and two floaters, 7.4.
+* **Nazaré and the eight surfers are the two great films,** and are the only ones in 1920 × 1080 with little loss. All others are light.
+* **The challenge** is a pigdog of 6 s at Cacimba do Padre: +437 in place of +371.
+* **The mark** is 9.3 in place of 8.6.
+* **On the open roadmap** only the opening picture changes. The pictures of past launches are history and stay.
+
+| | Before | After |
+|---|---|---|
+| Nazaré | ![A smooth giant at sunset](assets/art-direction/the-new-sea-on-the-page/before-nazare.webp) | ![The giant with the wind on the water and white threads on its wall](assets/art-direction/the-new-sea-on-the-page/after-nazare.webp) |
+| The horn | ![A surfer in purple on a smooth wall](assets/art-direction/the-new-sea-on-the-page/before-horn.webp) | ![The same surfer in the barrel, foam on the wall](assets/art-direction/the-new-sea-on-the-page/after-horn.webp) |
+| A beach | ![A man on the foam, far below the church of Itaúna](assets/art-direction/the-new-sea-on-the-page/before-beach.webp) | ![A man on the crest in a burst of water, the church behind it](assets/art-direction/the-new-sea-on-the-page/after-beach.webp) |
+| An hour | ![A turn on the crest before red cliffs](assets/art-direction/the-new-sea-on-the-page/before-hour.webp) | ![A turn on the crest at the Arpoador, before its rock](assets/art-direction/the-new-sea-on-the-page/after-hour.webp) |
+| On a phone | ![The lesson on smooth water](assets/art-direction/the-new-sea-on-the-page/before-phone.webp) | ![The lesson at the Arpoador, on water wrinkled by the wind](assets/art-direction/the-new-sea-on-the-page/after-phone.webp) |
+| The film | ![A floater at noon on the strip of film](assets/art-direction/the-new-sea-on-the-page/before-film.webp) | ![An air 360 at sunset on the strip of film](assets/art-direction/the-new-sea-on-the-page/after-film.webp) |
 
 ### Every release is a launch
 

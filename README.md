@@ -54,7 +54,7 @@ A release without the strength of a launch is one line at the end of the page: v
 
 ### Top or List
 
-**A new launch always takes the top of the page, and the one before it moves down.** The page does not compare them, so somebody has to judge. **The author decides, every time.** Whoever writes the entry only suggests, "top" or "list", with the reason in one line, and waits for the answer.
+**A new launch always takes the top of the page, and the one before it moves down.** It also takes the card on the cover of the first page, by itself. The page does not compare them, so somebody has to judge. **The author decides, every time.** Whoever writes the entry only suggests, "top" or "list", with the reason in one line, and waits for the answer.
 
 The question: **would somebody who has already played open the game again today because of this?**
 
@@ -96,3 +96,4 @@ The question: **would somebody who has already played open the game again today 
 | 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | Implemented |
 | 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Implemented |
 | 024 | [A Challenge Goes On to the Game](specs/024-2026-12-30-a-challenge-goes-on-to-the-game.md) | 2026-12-30 | Implemented |
+| 025 | [New Sea on the Page](specs/025-2026-12-30-new-sea-on-the-page.md) | 2026-12-30 | Implemented |

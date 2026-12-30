@@ -83,6 +83,23 @@ b.strip { font: italic 800 1.05em/1.1 var(--loud); text-transform: uppercase; }
 /* one item is always the chosen one: Play, until he points at another */
 .cover-menu a:is(:hover, :focus-visible), .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play { color: var(--ink); text-shadow: none; outline: 0; }
 .cover-menu a:is(:hover, :focus-visible)::before, .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play::before { transform: none; }
+/* the last launch, as the card on the cover of the game: over their legs, never over a face. All its sizes are shares of its own width */
+.cover-launch { --wide: min(31vw, 56svh); position: absolute; right: 2.4vw; bottom: 5svh; width: var(--wide); color: var(--cream); font: italic 800 calc(.05 * var(--wide))/1 var(--loud); text-transform: uppercase; text-decoration: none; rotate: -1.6deg; box-shadow: calc(.014 * var(--wide)) calc(.018 * var(--wide)) 0 rgb(18 6 13 / .6); transition: rotate .2s cubic-bezier(.2, .9, .3, 1.2), scale .2s cubic-bezier(.2, .9, .3, 1.2); animation: launch-arrives .5s .35s cubic-bezier(.2, .9, .3, 1.15) backwards; }
+@keyframes launch-arrives { from { translate: 30% 0; opacity: 0; } }
+.cover-launch:is(:hover, :focus-visible) { rotate: 0deg; scale: 1.03; outline: 0; }
+.cover-launch-scene { position: relative; display: block; aspect-ratio: 15 / 8; overflow: hidden; background: #12304f; border: calc(.012 * var(--wide)) solid var(--ink); border-bottom: 0; }
+.cover-launch-scene img { width: 100%; height: 100%; object-fit: cover; }
+.cover-launch-scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(20deg, rgb(6 20 38 / .62) 14%, transparent 48%); }
+.cover-launch-new, .cover-launch-headline { position: absolute; z-index: 1; }
+.cover-launch-new { right: 3.5%; top: 6%; font-size: max(12px, calc(.044 * var(--wide))); line-height: 1.1; white-space: nowrap; color: var(--sun); text-shadow: .05em .07em 0 var(--ink); }
+.cover-launch-headline { left: 4%; bottom: 5%; max-width: 62%; font-size: calc(.086 * var(--wide)); line-height: .96; letter-spacing: -.01em; text-wrap: balance; text-shadow: .035em .05em 0 var(--ink); }
+.cover-launch-way { display: flex; align-items: center; justify-content: space-between; min-height: 36px; padding: .3em .7em .2em; background: var(--sun); color: var(--ink); border: calc(.012 * var(--wide)) solid var(--ink); font-size: max(16px, calc(.066 * var(--wide))); }
+.cover-launch:is(:hover, :focus-visible) .cover-launch-way { background: var(--cream); }
+.cover-launch-way svg { height: .74em; width: auto; margin-top: -.1em; fill: currentColor; }
+/* a tall window: beside the end of the menu, under his face */
+@media (max-aspect-ratio: 1/1) { .cover-launch { --wide: 48vw; right: 3vw; bottom: 1.6svh; } .cover-launch-way { font-size: calc(.074 * var(--wide)); white-space: nowrap; } }
+/* a phone held upright does not show it: the menu needs the room */
+@media (pointer: coarse) and (max-width: 600px) and (orientation: portrait) { .cover-launch { display: none; } }
 .cover-corner { position: absolute; right: 2vw; top: 2.4svh; display: flex; gap: 10px; }
 .corner-button { padding: .5em .9em .4em; border: 0; background: rgb(18 6 13 / .72); color: var(--cream); clip-path: var(--lean); font: italic 800 1.05rem/1.1 var(--loud); text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .corner-button:is(:hover, :focus-visible) { outline: 0; }

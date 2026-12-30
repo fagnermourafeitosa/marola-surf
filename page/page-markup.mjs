@@ -8,6 +8,8 @@ import { RELEASES } from './roadmap-entries.mjs';
 
 // the version on the cover is the newest one of the open roadmap, so it changes with it. A correction, the third number, has no row there
 const GAME_VERSION = RELEASES[0].version.split('.').slice(0, 2).join('.');
+// the news on the cover: the newest release that is a launch, with a picture, and not only a line. The next one takes its place by itself. A phone held upright does not show it, and lazy keeps it from loading the picture
+const LAST_LAUNCH = RELEASES.find(release => release.picture);
 const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));
 
 // the clip of each move, by the name the game gives it. A carve has none: its drawing says it
@@ -66,7 +68,7 @@ export function pageMarkup(lang) {
     <g class="level-round"><circle class="level-ball" cx="246" cy="46" r="34"/><text class="level-word" x="245" y="34">${L('Level', 'Nível')}</text><text class="level-number" x="243" y="69">3</text></g></svg>`;
 
   // the wave of the film above it, as the game writes it into the link of a shared video. The game does open with this challenge
-  const CHALLENGE = '/?beach=cacimba-do-padre&challengeMove=Pigdog%204.9%20s&challengePoints=371';
+  const CHALLENGE = '/?beach=cacimba-do-padre&challengeMove=Pigdog%206.0%20s&challengePoints=437';
 
   // in the order of the page
   const MENU = [
@@ -106,7 +108,7 @@ export function pageMarkup(lang) {
         'Offshore opens the barrel. Onshore shuts it, but holds the board to your feet in the air. And no wave comes twice.',
         'O terral abre o tubo. O maral fecha, mas segura a prancha no seu pé lá no alto. E nenhuma onda se repete.',
       ),
-      L('A blonde woman comes out of a barrel of almost four seconds', 'Uma mulher loira sai de um tubo de quase quatro segundos'),
+      L('A blonde woman comes out of a barrel of more than five seconds', 'Uma mulher loira sai de um tubo de mais de cinco segundos'),
     ],
   ];
 
@@ -196,13 +198,14 @@ ${mobileNotice}
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
     <a class="menu-roadmap" href="roadmap/">Open roadmap</a>
   </nav>
+  <a class="cover-launch" href="${GAME_ADDRESS}${LAST_LAUNCH.opens}"><span class="cover-launch-scene"><img src="${asset(LAST_LAUNCH.picture.file)}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L(...LAST_LAUNCH.button)}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
 ${corner('    <a class="corner-button corner-roadmap" href="roadmap/"><span class="long">Open </span>roadmap</a>\n')}</header>
 
 <main>
 <section class="wave" id="wave">
   <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
-  <p>${L('Praia do Norte at the end of the day, seen from the fort, behind the crowd. A pigdog, a floater, a 360 and a tail slide, all on the same wave: 8.6.', 'Praia do Norte no fim de tarde, vista do forte, atrás da torcida. Pigdog, floater, 360 e tail slide, tudo na mesma onda: 8,6.')}</p></div>
-  ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The whole wave from side to side: a woman in red with an afro, on a board with the flag of Brazil, goes into the barrel and comes out, floats over the foam, spins on the wall and throws the tail out, and 8.6 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A onda inteira, de ponta a ponta: uma mulher de vermelho e black power, numa prancha com a bandeira do Brasil, entra no tubo e sai, passa flutuando por cima da espuma, gira na parede, joga a rabeta, e o 8,6 cai na tela'), 'wide')}
+  <p>${L('Praia do Norte at the end of the day, seen from the fort, behind the crowd. A tail slide, an air and two floaters, all on the same wave: 7.4.', 'Praia do Norte no fim de tarde, vista do forte, atrás da torcida. Tail slide, aéreo e dois floaters, tudo na mesma onda: 7,4.')}</p></div>
+  ${clip('nazare-dusk', L('A wave at Nazaré at sunset, seen from the fort, behind the crowd and the red lighthouse. The whole wave from side to side: a woman in red with an afro, on a board with the flag of Brazil, throws the tail out, flies over the crest, floats over the foam and leaves over the top, and 7.4 falls on the screen', 'Uma onda em Nazaré no pôr do sol, vista do forte, atrás da torcida e do farol vermelho. A onda inteira, de ponta a ponta: uma mulher de vermelho e black power, numa prancha com a bandeira do Brasil, joga a rabeta, voa por cima da crista, passa flutuando por cima da espuma e sai por cima da onda, e o 7,4 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to know more about the next waves', 'Quero saber mais das próximas ondas')}</label></h3>`)}
@@ -213,11 +216,11 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
     ${clip(`shared-pigdog-${lang}`, L('The video the game makes to share: a strip of film with the name of the move, the card of Cacimba do Padre, a surfer in the barrel, and the logo of Marola', 'O vídeo que o jogo faz para compartilhar: uma tira de filme com o nome da manobra, o cartão da Cacimba do Padre, uma surfista no tubo e a marca Marola'), 'framed', true)}
     <ol class="challenge-steps">
       <li><div><h3>${L('Send your wave', 'Mande a sua onda')}</h3><p>${L('One press after the film, and the video goes with a link. It holds the beach and your points.', 'Um toque depois do filme, e o vídeo vai com um link. Nele vão a praia e os seus pontos.')}</p></div></li>
-      <li><div><h3>${L('Your friend has to beat it', 'Quem recebe tem que bater')}</h3><p>${L('The game opens on that beach, with the number on the cover.', 'O jogo abre naquela praia, com o número na capa.')}</p></div>${picture(`pictures/challenge-cover-${lang}.webp`, L('The cover of the game, and beside Play a yellow plate: Beat +371 at Cacimba do Padre', 'A capa do jogo e, ao lado de Jogar, uma placa amarela: Bata +371 em Cacimba do Padre'), 960, 540)}</li>
+      <li><div><h3>${L('Your friend has to beat it', 'Quem recebe tem que bater')}</h3><p>${L('The game opens on that beach, with the number on the cover.', 'O jogo abre naquela praia, com o número na capa.')}</p></div>${picture(`pictures/challenge-cover-${lang}.webp`, L('The cover of the game, and beside Play a yellow plate: Beat +437 at Cacimba do Padre', 'A capa do jogo e, ao lado de Jogar, uma placa amarela: Bata +437 em Cacimba do Padre'), 960, 540)}</li>
       <li><div><h3>${L('Then it comes back to you', 'Aí volta para você')}</h3><p>${L('Whoever beats it sends the next one.', 'Quem bate manda o próximo.')}</p></div>${picture(`pictures/challenge-beaten-${lang}.webp`, L('On the wave the game shouts: You beat it!', 'Na onda o jogo grita: Bateu o desafio!'), 960, 540)}</li>
     </ol>
   </div>
-  <div class="challenge-calls">${play(L('Beat +371', 'Bata +371'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), `${L('Pigdog 4.9 s at Cacimba do Padre: +371. Can you beat it?', 'Pigdog 4,9 s em Cacimba do Padre: +371. Faz melhor?')} ${GAME_ADDRESS}${CHALLENGE}`)}</div>
+  <div class="challenge-calls">${play(L('Beat +437', 'Bata +437'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), `${L('Pigdog 6.0 s at Cacimba do Padre: +437. Can you beat it?', 'Pigdog 6,0 s em Cacimba do Padre: +437. Faz melhor?')} ${GAME_ADDRESS}${CHALLENGE}`)}</div>
 </section>
 
 <section class="reasons" id="why">
@@ -279,7 +282,7 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 </section>
 
 <section class="giant" id="giant">
-  ${clip('eight-surfers', L('Eight surfers, one after the other, on big waves at four beaches: a blonde woman in a barrel, a man with an afro who hits the crest, a woman with dreadlocks who comes out of a barrel, a man with a shaved head, a woman with pink hair, a man with a grey beard, a man with a red moustache, and a woman in green and yellow who spins in the air on a board with the flag of Brazil', 'Oito surfistas, um depois do outro, em ondas grandes de quatro praias: uma mulher loira no tubo, um homem de black power que bate na crista, uma mulher de dreads que sai do tubo, um homem de cabeça raspada, uma mulher de cabelo rosa, um homem de barba grisalha, um homem de bigode ruivo e uma mulher de verde e amarelo que gira no ar numa prancha com a bandeira do Brasil'), 'behind')}
+  ${clip('eight-surfers', L('Eight surfers, one after the other, on big waves at five beaches: a blonde woman in a barrel, a man with an afro who throws the tail out, a woman with dreadlocks who comes out of a barrel, a man with a shaved head, a woman with pink hair, a man with a grey beard, a man with a red moustache, and a woman in green and yellow who spins in the air on a board with the flag of Brazil', 'Oito surfistas, um depois do outro, em ondas grandes de cinco praias: uma mulher loira no tubo, um homem de black power que joga a rabeta, uma mulher de dreads que sai do tubo, um homem de cabeça raspada, uma mulher de cabelo rosa, um homem de barba grisalha, um homem de bigode ruivo e uma mulher de verde e amarelo que gira no ar numa prancha com a bandeira do Brasil'), 'behind')}
   <div class="giant-words">
     <h2>${L('Then the horn blows.', 'Aí toca a buzina.')}</h2>
     <p>${L('A giant is coming, up to 8 metres. You have 8 seconds to paddle for it, or to let it pass.', 'Vem uma gigante, de até 8 metros. Você tem 8 segundos para remar nela, ou deixar passar.')}</p>
@@ -299,8 +302,8 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="mark" id="mark">
   <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
   <div class="mark-page">
-    <div>${clip('mark', L('The end of a wave: an off the lip, a kickout, and 8.6 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima, e o 8,6 cai na tela'), 'framed')}
-    <p class="mark-words">${L('3.8 metres at Cacimba do Padre, an air 360 and a floater: 8.6.', '3,8 metros na Cacimba do Padre, um aéreo 360 e um floater: 8,6.')}</p></div>
+    <div>${clip('mark', L('The end of a wave: an off the lip, a kickout, and 9.3 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima, e o 9,3 cai na tela'), 'framed')}
+    <p class="mark-words">${L('3.8 metres at Cacimba do Padre, a pigdog of six seconds and four off the lips: 9.3.', '3,8 metros na Cacimba do Padre, um pigdog de seis segundos e quatro batidas: 9,3.')}</p></div>
     <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
     <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
   </div>
@@ -321,7 +324,7 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
   <p class="lead">${L('A good wave comes back in slow motion, with a camera for each move. Keep the best ones in your gallery. A good fall gets its picture too.', 'Onda boa volta em câmera lenta, com uma câmera para cada manobra. Guarde as melhores na sua galeria. Vaca boa também ganha foto.')}</p>
   <div class="film-strip">${[
     ['replay-barrel', L('A barrel on the strip of film', 'Um tubo na tira de filme')],
-    [`replay-choice-${lang}`, L('A floater on film, and over it the words to press: Clip that!', 'Um floater no filme, e em cima dele as palavras para apertar: Clipa isso!')],
+    [`replay-choice-${lang}`, L('An air 360 on film at sunset, and over it the words to press: Clip that!', 'Um aéreo 360 no filme, no fim de tarde, e em cima dele as palavras para apertar: Clipa isso!')],
     ['replay-wave', L('A wipeout cracks the film in two', 'Uma vaca racha o filme ao meio')],
   ].map(([name, words]) => picture(`pictures/${name}.webp`, words, 960, 540)).join('')}</div>
 </section>

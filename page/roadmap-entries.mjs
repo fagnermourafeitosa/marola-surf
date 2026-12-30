@@ -3,7 +3,7 @@
 // Does:      a release is a launch, with a headline, a text, a button and a picture, or only one line with a title.
 //            A launch opens the game, or with `opens` a beach of it. Its picture is there wide, and once more with -square at the end of its name.
 // Does not:  tell how something in the game works, or describe the scenery. How a release is written: README.md, Open Roadmap.
-// Used by:   roadmap-markup.mjs, and page-markup.mjs for the newest version.
+// Used by:   roadmap-markup.mjs, and page-markup.mjs for the newest version and for the news on the cover, which is the newest launch.
 
 // newest first, launches and lines together. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
