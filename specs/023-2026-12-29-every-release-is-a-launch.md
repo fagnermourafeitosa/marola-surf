@@ -3,7 +3,7 @@
 - **Specification ID**: 023
 - **Date**: 2026-12-29
 - **Slug**: every-release-is-a-launch
-- **Status**: In Progress
+- **Status**: Waiting Approve
 - **Related Specification**: [022 — Open Roadmap](022-2026-12-28-open-roadmap.md). This one takes the place of its table of the releases (decisions 2 and 12) and of the way a release is written (decision 8, of which the part about mechanics stays). [021 — How Far They Go](021-2026-12-28-how-far-they-go.md) counts.
 - **Art Direction**: one decision, written when the user has approved it on the page.
 
@@ -64,11 +64,11 @@ A new beach has the same row as hair that dries sooner.
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to feel in a few seconds what is new, so that I want to play it.
-- [ ] 2. As a visitor, I want to press once and be at the beach that I have just read about.
-- [ ] 3. As a player who comes back, I want to see at once what came since I was here.
-- [ ] 4. As the author, I want a new release to go in with a headline, a paragraph, a picture and a button, always in the same form.
-- [ ] 5. As the author, I want to know which launch makes people play.
+- [x] 1. As a visitor, I want to feel in a few seconds what is new, so that I want to play it.
+- [x] 2. As a visitor, I want to press once and be at the beach that I have just read about.
+- [x] 3. As a player who comes back, I want to see at once what came since I was here.
+- [x] 4. As the author, I want a new release to go in with a headline, a paragraph, a picture and a button, always in the same form.
+- [x] 5. As the author, I want to know which launch makes people play.
 
 ---
 
@@ -164,7 +164,7 @@ The texts are part of this specification. Each is true of the published game, do
 | Text | As maiores ondas já surfadas no mundo foram aqui. O mar vira montanha, e a próxima vem na sua direção. | The biggest waves ever surfed were surfed here. The sea turns into a mountain, and the next one is coming your way. |
 | Button | Encarar Nazaré | Face Nazaré |
 | Opens | the beach | |
-| Picture | the one of the film of Nazaré that the page has | |
+| Picture | new: a giant of Nazaré. The one of the film carries the signs of the game (decision 9) | |
 
 ### 1.0.0
 
@@ -242,16 +242,16 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 
 ## Acceptance Criteria
 
-- [ ] 1. No table is left on the page.
-- [ ] 2. The ten launches stand there with the texts above, in both languages, the newest one largest and on top.
-- [ ] 3. The button of a beach opens the game at that beach.
-- [ ] 4. The other releases are one line each at the end.
-- [ ] 5. The form for an idea works as before.
-- [ ] 6. The rule stands in the `README.md`, and the `AGENTS.md` of the game follows it.
-- [ ] 7. The releases on GitHub of the ten launches carry headline and paragraph.
-- [ ] 8. Analytics tells the launches apart, seen and pressed.
-- [ ] 9. The user approved the look and each picture, and the decision is in `docs/ART_DIRECTION.md`.
-- [ ] 10. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
+- [x] 1. No table is left on the page.
+- [x] 2. The ten launches stand there with the texts above, in both languages, the newest one largest and on top.
+- [x] 3. The button of a beach opens the game at that beach.
+- [x] 4. The other releases are one line each at the end.
+- [x] 5. The form for an idea works as before.
+- [ ] 6. The rule stands in the `README.md`, and the `AGENTS.md` of the game follows it. *Missing: The `README.md` is done. The `AGENTS.md` of the game is written and goes in with the publication.*
+- [ ] 7. The releases on GitHub of the ten launches carry headline and paragraph. *Missing: With the publication.*
+- [x] 8. Analytics tells the launches apart, seen and pressed.
+- [ ] 9. The user approved the look and each picture, and the decision is in `docs/ART_DIRECTION.md`. *Missing: The user is looking at them.*
+- [x] 10. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
 
 ---
 

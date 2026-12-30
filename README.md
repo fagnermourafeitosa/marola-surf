@@ -33,17 +33,24 @@ English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/
 
 ## Open Roadmap
 
-Its rows are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), always in the same form: feature, day, status. A release goes in with the deploy of a *major* or *minor* version of the game. Everything else goes in when the author says so.
+**Every release is a launch: an advertisement, not a list.** The entries are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), the newest on top. A release goes in with the deploy of a *major* or *minor* version of the game. Everything else goes in when the author says so.
 
-**A row never reveals a mechanic of the game.** It says what is new, not how it works: no rule, no key, no condition, no what happens if. "Tiger shark, at Cacimba do Padre" stands there; when it comes and what it does, the player finds out. This holds for releases and proposals, in both languages.
+A launch has a headline, one paragraph, one button and one picture:
 
-**One line for each new thing that the player feels, with a short sentence that makes one want to get into the water.** It does not describe the scenery and does not say the title of its version again.
+* **It sells what the player is going to live, and speaks to him.** Of all that is new it picks the one or two strongest things. The rest is not named.
+* **The headline** has up to six words, with a promise or a dare.
+* **The paragraph** has two to four short sentences, with verbs that tell him what to do: paddle, drop in, stay.
+* **The button** has words of its own. For a beach it opens that beach: `opens: '/?beach=<slug>'`.
+* **The picture** comes from the running game, without its signs, in `assets/launches/`: wide, and once more square with `-square` at the end of its name. The author sees it before it is published.
+* **It never reveals a mechanic of the game**: no rule, no key, no condition, no what happens if. The player finds out. It does not describe the scenery either, and it says only what is true. This holds for releases and proposals, in both languages.
 
 | Right | Wrong | Why |
 |---|---|---|
-| Improved gameplay: The wave is in your fingers. | Improved gameplay: The board answers sooner to the keys. | it explains |
-| Arpoador: Surfing in Rio was born here. | Arpoador: With the great rock and the Dois Irmãos. | it describes the scenery |
-| Closer to the wave: You can almost taste the salt. | Surfing fills the screen: On a computer and on a phone. | it says the title again, and nobody wants to play because of it |
+| **Arpoador: the night is yours.** Surfing in Rio was born here, and the next wave is yours. Paddle, drop in and ride it as far as it goes. Getting dark? Stay. | **A new beach: Arpoador.** With the great rock and the Dois Irmãos. | it describes the scenery |
+| **Feel the wave.** The wave is in your fingers. Paddle, stand up and feel the board answer. | **Improved gameplay.** The board answers sooner to the keys. | it explains |
+| **Come closer.** Now the wall grows right in front of you. | **Surfing fills the screen.** On a computer and on a phone. | nobody wants to play because of it |
+
+A release without the strength of a launch is one line at the end of the page: version, day and title. A proposal is a launch without version, day and button.
 
 ## Specifications
 
@@ -71,4 +78,4 @@ Its rows are in [`page/roadmap-entries.mjs`](page/roadmap-entries.mjs), always i
 | 020 | [Mobile Is Being Optimized](specs/020-2026-12-28-mobile-is-being-optimized.md) | 2026-12-28 | Implemented |
 | 021 | [How Far They Go](specs/021-2026-12-28-how-far-they-go.md) | 2026-12-28 | Implemented |
 | 022 | [Open Roadmap](specs/022-2026-12-28-open-roadmap.md) | 2026-12-28 | Implemented |
-| 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | In Progress |
+| 023 | [Every Release Is a Launch](specs/023-2026-12-29-every-release-is-a-launch.md) | 2026-12-29 | Waiting Approve |
