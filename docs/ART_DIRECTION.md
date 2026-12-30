@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | *Open roadmap* is a word of those who make the game, not of those who play it | [The roadmap is a surf report](#the-roadmap-is-a-surf-report) | none: said by the author |
 | 2026-12-30 | The news stood only on the open roadmap, and the cover said nothing of it | [The last launch on the cover](#the-last-launch-on-the-cover) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
 | 2026-12-30 | The game has a new sea, a new wave and a wind, and the page still showed the old ones | [The new sea on the page](#the-new-sea-on-the-page) | [025](../specs/025-2026-12-30-new-sea-on-the-page.md) |
 | 2026-12-29 | The open roadmap read like a changelog: a table with a feature, a day and a status in each row | [Every release is a launch](#every-release-is-a-launch) | [023](../specs/023-2026-12-29-every-release-is-a-launch.md) |
@@ -140,6 +141,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The roadmap is a surf report
+
+**On the page:** yes. It gives [An open roadmap](#an-open-roadmap) another name.
+
+**The problem:** *open roadmap* is technical. A player does not know what it is, and it says nothing of the sea.
+
+**The decision:** the page is called *Surf report*, in Portuguese *Boletim*: every surfer reads it before he paddles out, to know how the sea is and what comes. What can be played stands under *In the water*, *No mar*; what may come, and the form for an idea, under *On the horizon*, *No horizonte*, a heading that was not there before. The button on the cover and the last word of its menu have the new name too. The address stays `roadmap/`, because it has been shared.
+
+| | Before | After |
+|---|---|---|
+| The top | ![The title Open roadmap, and below it Já está na água](assets/art-direction/the-roadmap-is-a-surf-report/before.webp) | ![The title Boletim, and below it No mar](assets/art-direction/the-roadmap-is-a-surf-report/after.webp) |
+| The end | ![The form for an idea without a heading](assets/art-direction/the-roadmap-is-a-surf-report/before-horizon.webp) | ![The heading No horizonte over the form](assets/art-direction/the-roadmap-is-a-surf-report/after-horizon.webp) |
 
 ### The last launch on the cover
 

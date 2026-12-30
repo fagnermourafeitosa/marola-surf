@@ -12,7 +12,7 @@
 .roadmap-title p { max-width: min(21em, 34vw); margin: .8em 0 1em; font-weight: 600; text-wrap: balance; text-shadow: 0 1px 10px rgb(3 20 34 / .9); }
 
 /* ---- the launches. Every part has a heading in the size of a headline: what is loud on this page is the newest launch */
-.newest-launch > h2, .other-releases > h2 { font-size: clamp(1.9rem, 3.6vw, 3.4rem); }
+.newest-launch > h2, .other-releases > h2, .proposals > h2 { font-size: clamp(1.9rem, 3.6vw, 3.4rem); }
 main > .newest-launch { padding-top: clamp(40px, 5vw, 76px); scroll-margin-top: 0; }
 .launch-words p { margin: 1em 0 1.3em; font-weight: 600; text-wrap: pretty; }
 .release-day { display: block; margin-top: 1.5em; color: var(--peach); font: 500 .82em/1.4 var(--quiet); }
@@ -45,6 +45,7 @@ main > .launch { padding-top: clamp(64px, 7vw, 108px); scroll-margin-top: 0; }
 
 /* ---- the form for an idea. The field is the one of the address, but tall */
 .proposal.ask-address { align-items: start; }
+.proposals > h2 { margin-bottom: clamp(26px, 2.6vw, 40px); }
 .proposals > .launch { margin-bottom: calc(var(--gap) * 1.6); }
 .idea-field { display: block; width: 100%; margin-bottom: 12px; padding: .95em 1.1em .8em; border: 0; border-radius: 0; resize: none; background: var(--cream); color: var(--ink); box-shadow: inset 0 5px 0 #d8b98a; clip-path: var(--lean); font: 600 1.1em/1.4 var(--quiet); }
 .idea-field::placeholder { color: #7a5a4c; opacity: 1; }

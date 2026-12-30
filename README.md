@@ -18,7 +18,7 @@ It needs Node.js and nothing else. `dist/` is written anew each time and is not 
 node build-page.mjs && python3 -m http.server 4173 -d dist
 ```
 
-English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. The open roadmap is at `roadmap/` below each. A push to `master` publishes it.
+English is at `http://localhost:4173/`, Portuguese at `http://localhost:4173/pt/`. The open roadmap is at `roadmap/` below each; the player reads *Surf report* there, in Portuguese *Boletim*. A push to `master` publishes it.
 
 ## Where things are
 

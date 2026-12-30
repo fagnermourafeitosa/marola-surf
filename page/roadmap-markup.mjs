@@ -14,7 +14,7 @@ const IDEA_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdJ9J-z5p3b8K4ki1LPx
 
 export function roadmapMarkup(lang) {
   const { L, asset, play, head, mobileNotice, corner, addressForm, lastCall, footer } = sharedParts(lang, 'roadmap/'),
-    title = L('Marola: open roadmap', 'Marola: open roadmap'),
+    title = L('Marola: surf report', 'Marola: boletim'),
     about = L('What is already in the game, and what may come next.', 'O que já está no jogo e o que pode vir por aí.');
 
   const dayWords = new Intl.DateTimeFormat(L('en-US', 'pt-BR'), { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -41,7 +41,7 @@ ${mobileNotice}
   <div class="roadmap-surfer"><img src="${asset('title/roadmap-surfer.webp')}" alt=""></div>
   <a class="roadmap-logo" href="../"><img src="${asset('brand/marola.svg')}" alt="${L('Marola, back to the page of the game', 'Marola, voltar para a página do jogo')}"></a>
   <div class="roadmap-title">
-    <h1>Open roadmap</h1>
+    <h1>${L('Surf report', 'Boletim')}</h1>
     <p>${about}</p>
     ${play(L('Play', 'Jogar'), 'large')}
   </div>
@@ -49,7 +49,7 @@ ${corner()}</header>
 
 <main>
 <section class="newest-launch" id="${partName(newest)}">
-  <h2>${L('Already in the water', 'Já está na água')}</h2>
+  <h2>${L('In the water', 'No mar')}</h2>
   <div class="frame launch-stage">
     <b class="strip">${L('Just in', 'Acabou de chegar')}</b>
     ${launchPicture(newest.picture, 'eager')}
@@ -74,6 +74,7 @@ ${earlier
 </section>
 
 <section class="proposals" id="proposals">
+  <h2>${L('On the horizon', 'No horizonte')}</h2>
   ${PROPOSALS.map(proposal => `<div class="launch"><div class="frame launch-picture"><b class="strip">${L('Coming', 'Vem aí')}</b>${launchPicture(proposal.picture, 'lazy')}</div>${launchWords(proposal)}</div>`).join('')}
   ${addressForm({
     subject: 'proposal',
