@@ -7,6 +7,15 @@
 
 // newest first, launches and lines together. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
+  {
+    version: '4.0.0',
+    day: '2026-12-30',
+    headline: ['Which break is yours?', 'Qual é a sua praia?'],
+    text: ['No two of them surf the same. Drop in at one, then at the next, and feel it under your feet. When you find yours, defend it.', 'Nenhuma se surfa igual à outra. Cai numa, depois na outra, e sente a diferença no pé. Quando achar a sua, defende o pico.'],
+    button: ['Start at Nazaré', 'Começar por Nazaré'],
+    opens: '/?beach=nazare',
+    picture: { file: 'launches/nazare-giant-in-the-wind.webp', words: ['At Nazaré, a surfer comes down from the crest of a giant wave with a burst of water behind him', 'Em Nazaré, um surfista desce da crista de uma onda gigante com uma explosão de água atrás dele'] },
+  },
   { version: '3.10.0', day: '2026-12-30', title: ['The whole wave', 'A onda inteira'] },
   { version: '3.9.0', day: '2026-12-30', title: ['He falls like a surfer', 'Ele cai feito surfista'] },
   { version: '3.8.0', day: '2026-12-29', title: ['Every wave ends somewhere else', 'Cada onda acaba num lugar'] },
