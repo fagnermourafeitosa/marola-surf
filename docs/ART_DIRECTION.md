@@ -145,7 +145,7 @@ Rules:
 
 ### The tube spits on the page
 
-**On the page:** not yet. It goes on the air with the version of the game that has the spit.
+**On the page:** yes, since version 4.2.0 of the game.
 
 **The problem:** a tube of the game can blow a cloud of mist out of its mouth now, and every tube on the page was without it.
 
