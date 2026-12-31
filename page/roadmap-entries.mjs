@@ -1,12 +1,21 @@
 // roadmap-entries.mjs — what stands on the open roadmap, in both languages: the releases of the game and what may come next.
 //
 // Does:      a release is a launch, with a headline, a text, a button and a picture, or only one line with a title.
-//            A launch opens the game, or with `opens` a beach of it. Its picture is there wide, and once more with -square at the end of its name.
+//            A launch opens the game, or with `opens` a beach of it. Its picture is there wide, and once more with -square at the end of its name. A picture with words or numbers in it has one file for each language.
 // Does not:  tell how something in the game works, or describe the scenery. How a release is written: README.md, Open Roadmap.
 // Used by:   roadmap-markup.mjs, and page-markup.mjs for the newest version and for the news on the cover, which is the newest launch.
 
 // newest first, launches and lines together. The author may put a launch below an older one, so that the older one keeps the top and the cover. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
+  {
+    version: '4.6.0',
+    day: '2026-12-31',
+    headline: ['Go on, get a 10', 'Quero ver tirar 10'],
+    text: ['We rebuilt the scoring from scratch, with our own algorithm that sees a wave the way a surfer does. It weighs how hard the move is, the physics, the wind, how long you stay in the barrel, how you land and how you link it all together. A high score is earned now. Go get yours.', 'A pontuação foi refeita do zero, com um algoritmo nosso que olha a onda como quem entende de surfe. Conta a dificuldade da manobra, a física, o vento, o tempo dentro do tubo, o jeito de aterrissar e como você emenda uma na outra. Agora nota alta é merecida. Vai buscar a sua.'],
+    button: ['Get my score', 'Buscar minha nota'],
+    opens: '',
+    picture: { file: ['launches/high-score-en.webp', 'launches/high-score-pt.webp'], words: ['A surfer stands in the barrel and laughs, both fists in the air, beside a huge 8.5', 'Um surfista em pé no tubo ri com os dois punhos para o alto, ao lado de um 8,5 enorme'] },
+  },
   { version: '4.5.0', day: '2026-12-31', title: ['Leash on', 'Strap no pé'] },
   { version: '4.4.0', day: '2026-12-30', title: ['Pipeline: just you and the sea', 'Pipeline: só você e o mar'] },
   { version: '4.3.0', day: '2026-12-30', title: ['Nazaré: just you and the giant', 'Nazaré: só você e a gigante'] },

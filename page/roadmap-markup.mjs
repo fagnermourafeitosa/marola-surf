@@ -22,7 +22,11 @@ export function roadmapMarkup(lang) {
   // 27 de dez. de 2026 is long for small print
   const smallPrint = ({ version, day }) => `<small class="release-day">${version} · <time datetime="${day}">${dayWords.format(new Date(day)).replaceAll(' de ', ' ').replace('.', '')}</time></small>`;
 
-  const launchPicture = ({ file, words }, loading) => `<picture><source media="(max-width: 700px)" srcset="${asset(file.replace('.webp', '-square.webp'))}"><img src="${asset(file)}" alt="${L(...words)}" loading="${loading}" decoding="async"></picture>`;
+  const launchPicture = ({ file: files, words }, loading) => {
+    // one file for both languages, or one for each
+    const file = L(...[files, files].flat());
+    return `<picture><source media="(max-width: 700px)" srcset="${asset(file.replace('.webp', '-square.webp'))}"><img src="${asset(file)}" alt="${L(...words)}" loading="${loading}" decoding="async"></picture>`;
+  };
   const launchWords = ({ headline, text, button, opens, version, day }, size = '') => `<div class="launch-words">
     <h3>${L(...headline)}</h3>
     <p>${L(...text)}</p>

@@ -193,7 +193,7 @@ export function pageMarkup(lang) {
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
     <a class="menu-roadmap" href="roadmap/">${L('Surf report', 'Boletim')}</a>
   </nav>
-  <a class="cover-launch" href="${GAME_ADDRESS}${LAST_LAUNCH.opens}"><span class="cover-launch-scene"><img src="${asset(LAST_LAUNCH.picture.file)}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L(...LAST_LAUNCH.button)}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
+  <a class="cover-launch" href="${GAME_ADDRESS}${LAST_LAUNCH.opens}"><span class="cover-launch-scene"><img src="${asset(L(...[LAST_LAUNCH.picture.file, LAST_LAUNCH.picture.file].flat()))}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L(...LAST_LAUNCH.button)}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
 ${corner(`    <a class="corner-button corner-roadmap" href="roadmap/">${L('<span class="long">Surf </span>report', 'Boletim')}</a>\n`)}</header>
 
 <main>
