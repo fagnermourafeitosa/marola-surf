@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | The card of Nazaré showed a crowd and a lantern that the game no longer has, and the card of the Arpoador a view that its camera does not show | [The beach cards of today](#the-beach-cards-of-today) | none: said by the author |
 | 2026-12-30 | Films of other moves show the mouth of a tube too, and it never spat | [Every tube spits](#every-tube-spits) | [027](../specs/027-2026-12-30-every-tube-spits.md) |
 | 2026-12-30 | The spit of the tube was only a line in the surf report, and the launches grew without an end | [The tube spits in the report](#the-tube-spits-in-the-report) | none: said by the author |
 | 2026-12-30 | A tube of the game can spit now, and no tube on the page did | [The tube spits on the page](#the-tube-spits-on-the-page) | [026](../specs/026-2026-12-30-the-tube-spits-on-the-page.md) |
@@ -145,6 +146,27 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### The beach cards of today
+
+**On the page:** yes.
+
+**The problem:** at Nazaré only a small red lighthouse stands before the wave now, and the card still showed the crowd and the large lantern. The card of the Arpoador was taken from a place of its own: who plays there never sees the bay behind him like that, and the surfer only rode along.
+
+**The decision:** both cards are taken again in the game of today. The other three stay.
+
+* **Nazaré:** he turns on the crest of a giant, the wind from the land tears water off it, and the lighthouse stands alone before the sea. The lens is held open, so that the wave and the whole lighthouse are in one picture.
+* **Arpoador:** an air 360 over the rock, late in the day, with people standing on it, as the words of the card tell. It is seen by the camera of the game, as he who plays sees it.
+* **On a phone** the square picture is cut from the same moment.
+
+It replaces the card of Nazaré in [The tube spits on the page](#the-tube-spits-on-the-page) and the card of the Arpoador in [The new sea on the page](#the-new-sea-on-the-page).
+
+| | Before | After |
+|---|---|---|
+| Nazaré | ![A giant behind a crowd and a large red lantern](assets/art-direction/the-beach-cards-of-today/before-nazare.webp) | ![A surfer turns on the crest of a giant, a small red lighthouse alone before it](assets/art-direction/the-beach-cards-of-today/after-nazare.webp) |
+| Nazaré on a phone | ![The same, square](assets/art-direction/the-beach-cards-of-today/before-nazare-square.webp) | ![The same, square](assets/art-direction/the-beach-cards-of-today/after-nazare-square.webp) |
+| Arpoador | ![A surfer rides along a green wave at noon, two peaks behind it](assets/art-direction/the-beach-cards-of-today/before-arpoador.webp) | ![A surfer high in the air over the wave, behind him the rock with people on it, at sunset](assets/art-direction/the-beach-cards-of-today/after-arpoador.webp) |
+| Arpoador on a phone | ![The same, square](assets/art-direction/the-beach-cards-of-today/before-arpoador-square.webp) | ![The same, square](assets/art-direction/the-beach-cards-of-today/after-arpoador-square.webp) |
+
 ### Every tube spits
 
 **On the page:** yes.
@@ -185,6 +207,8 @@ Before, there was only the line, so there is one picture.
 ### The tube spits on the page
 
 **On the page:** yes, since version 4.2.0 of the game.
+
+**Newer:** the card of Nazaré is that of [The beach cards of today](#the-beach-cards-of-today).
 
 **The problem:** a tube of the game can blow a cloud of mist out of its mouth now, and every tube on the page was without it.
 
@@ -233,6 +257,8 @@ Before, there was only the line, so there is one picture.
 ### The new sea on the page
 
 **On the page:** yes.
+
+**Newer:** the card of the Arpoador is that of [The beach cards of today](#the-beach-cards-of-today).
 
 **The problem:** each beach of the game has its own wave, its own water and its own wind now. The page showed none of it.
 
