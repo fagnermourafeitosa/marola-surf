@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | A pause button lay over every film | [Films without a pause button](#films-without-a-pause-button) | none: said by the author |
 | 2026-12-31 | On a phone on its side the menu of the cover lay over *Play* | [The menu on a phone on its side](#the-menu-on-a-phone-on-its-side) | none: a defect put right |
 | 2026-12-31 | The card of the last launch always opened the game, and who pressed it did not read what is new | [The card leads to the surf report](#the-card-leads-to-the-surf-report) | none: said by the author |
 | 2026-12-31 | *Then the mark falls* was a table of what each move is worth, beside a film with a mark of the old calculation | [A mark that is earned](#a-mark-that-is-earned) | [031](../specs/031-2026-12-31-a-mark-that-is-earned.md) |
@@ -151,6 +152,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Films without a pause button
+
+**On the page:** yes.
+
+**The problem:** every film had a button to stop it, and the button lay over the picture. On a phone it covered a piece of the shout "In the barrel" on the giant.
+
+**The decision:** the button is gone from all films. They still begin when they come into view and stop when they leave it. For who asked the system for less motion the still picture stays, and there is no longer a button to start the film.
+
+| | Before | After |
+|---|---|---|
+| On a computer | ![The film of Nazaré with a pause button at the lower left](assets/art-direction/films-without-a-pause-button/before.webp) | ![The same film without the button](assets/art-direction/films-without-a-pause-button/after.webp) |
+| On a phone | ![The film of the giant, a pause button over the end of "In the barrel"](assets/art-direction/films-without-a-pause-button/before-phone.webp) | ![The same film, and the shout is whole](assets/art-direction/films-without-a-pause-button/after-phone.webp) |
 
 ### The menu on a phone on its side
 

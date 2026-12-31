@@ -3,13 +3,11 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
 
-// ---- films: loaded and started when they come into view. Who asked for less motion starts them himself, and everybody can stop them
-const portuguese = document.documentElement.lang.startsWith('pt'),
-  STOP_WORDS = portuguese ? ['Parar o filme', 'Rodar o filme'] : ['Stop the film', 'Play the film'];
+// ---- films: loaded and started when they come into view. For who asked for less motion the still picture stays
 const filmsInView = new IntersectionObserver(
   entries => {
     for (const { target: film, isIntersecting } of entries) {
-      if (isIntersecting && !film.stopped) startFilm(film);
+      if (isIntersecting && !calm) startFilm(film);
       else film.pause();
     }
   },
@@ -32,24 +30,8 @@ const stillsNear = new IntersectionObserver(
   },
   { rootMargin: '900px' },
 );
-for (const film of document.querySelectorAll('video[data-film]')) stillsNear.observe(film);
 for (const film of document.querySelectorAll('video[data-film]')) {
-  film.stopped = calm;
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'film-button';
-  const say = () => {
-    button.setAttribute('aria-label', STOP_WORDS[film.stopped ? 1 : 0]);
-    button.classList.toggle('stopped', film.stopped);
-  };
-  button.addEventListener('click', () => {
-    film.stopped = !film.stopped;
-    if (film.stopped) film.pause();
-    else startFilm(film);
-    say();
-  });
-  say();
-  film.after(button);
+  stillsNear.observe(film);
   filmsInView.observe(film);
 }
 
