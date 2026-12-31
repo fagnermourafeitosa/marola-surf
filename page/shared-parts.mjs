@@ -45,7 +45,7 @@ export function sharedParts(lang, path = '') {
     [L('Skin tones', 'Tons de pele'), `Monk Skin Tone Scale, ${L('by', 'de')} Ellis Monk`, CC_BY('4.0')],
   ];
 
-  const head = ({ title, about, firstPicture, styles = ['page-style.css'], scripts = ['page-panels.js', 'page-address.js'] }) => `<!doctype html>
+  const head = ({ title, about, firstPicture, firstPictureUpright, styles = ['page-style.css'], scripts = ['page-panels.js', 'page-address.js'] }) => `<!doctype html>
 <html lang="${pt ? 'pt-BR' : 'en'}">
 <head>
 <meta charset="utf-8">
@@ -69,7 +69,8 @@ ${path ? '' : `<script src="${root}challenge-to-the-game.js" data-game-address="
 <meta property="og:locale" content="${pt ? 'pt_BR' : 'en_US'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${asset('brand/marola-icon.svg')}" type="image/svg+xml">
-<link rel="preload" as="image" href="${asset(firstPicture)}">
+${firstPictureUpright ? `<link rel="preload" as="image" href="${asset(firstPicture)}" media="(min-width: 700.02px)">
+<link rel="preload" as="image" href="${asset(firstPictureUpright)}" media="(max-width: 700px)">` : `<link rel="preload" as="image" href="${asset(firstPicture)}">`}
 ${styles.map(file => `<link rel="stylesheet" href="${root}${file}">`).join('\n')}
 ${scripts.map(file => `<script src="${root}${file}" defer></script>`).join('\n')}
 <script src="${root}page-visits.js" type="module"></script>

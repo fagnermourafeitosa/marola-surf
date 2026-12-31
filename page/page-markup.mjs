@@ -68,17 +68,6 @@ export function pageMarkup(lang) {
   const CHALLENGE = '/?beach=cacimba-do-padre&challengeMove=Pigdog%207.9%20s&challengePoints=554';
 
   // in the order of the page
-  const MENU = [
-    ['phone', L('On your phone', 'No celular')],
-    ['challenge', L('Challenge', 'Desafio')],
-    ['learn', L('Learn to surf', 'Aprender a surfar')],
-    ['beaches', L('Beaches', 'Praias')],
-    ['surfer', L('Surfer', 'Surfista')],
-    ['giant', L('The giant', 'A gigante')],
-    ['moves', L('Moves', 'Manobras')],
-    ['mark', L('Your mark', 'Sua nota')],
-  ];
-
   const REASONS = [
     [
       'air-360',
@@ -167,17 +156,12 @@ export function pageMarkup(lang) {
     [L('Giant', 'Gigante'), '6–8 m'],
   ].map(([name, size]) => [name, pt ? size.replaceAll('.', ',') : size]);
 
-  return `${head({ title, about, firstPicture: 'title/surfer.webp', scripts: ['page-behaviour.js', 'page-panels.js', 'page-address.js'] })}<body>
+  return `${head({ title, about, firstPicture: 'films/nazare-cover.webp', firstPictureUpright: 'films/nazare-cover-square.webp', scripts: ['page-behaviour.js', 'page-panels.js', 'page-address.js'] })}<body>
 <header class="cover">
-  <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
-  <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
+  ${clip('nazare-cover', L('A giant wave at Nazaré at sunset. A woman in red with an afro, on a board with the flag of Brazil, throws the tail out, hits the lip again and again, and leaves over the top', 'Uma onda gigante em Nazaré no pôr do sol. Uma mulher de vermelho e black power, numa prancha com a bandeira do Brasil, joga a rabeta, bate na crista várias vezes e sai por cima da onda'), 'cover-film')}
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"> <span class="cover-version">${L('Version', 'Versão')} ${GAME_VERSION}</span></h1>
-  <div class="cover-phone"><a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a></div>
-  <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
-    <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
-    ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
-    <a class="menu-roadmap" href="roadmap/">${L('Surf report', 'Boletim')}</a>
-  </nav>
+  <div class="cover-phone"><a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('I want to play', 'Quero jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a></div>
+  <a class="cover-play" href="${GAME_ADDRESS}">${L('I want to play', 'Quero jogar')}</a>
   <a class="cover-launch" href="roadmap/"><span class="cover-launch-scene"><img src="${asset(L(...[LAST_LAUNCH.picture.file, LAST_LAUNCH.picture.file].flat()))}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L('See the surf report', 'Ver o Boletim')}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
 ${corner(`    <a class="corner-button corner-roadmap" href="roadmap/">${L('<span class="long">Surf </span>report', 'Boletim')}</a>\n`)}</header>
 
@@ -185,7 +169,6 @@ ${corner(`    <a class="corner-button corner-roadmap" href="roadmap/">${L('<span
 <section class="wave" id="wave">
   <div class="band-title"><h2>${L('Nazaré. No small waves here.', 'Nazaré. Aqui não entra onda pequena.')}</h2>
   <p>${L('Praia do Norte at the end of the day, 7.6 metres. A tail slide, seven off the lips and a tube that spits, all on the same wave: 7.0.', 'Praia do Norte no fim de tarde, 7,6 metros. Tail slide, sete batidas e um tubo que cospe, tudo na mesma onda: 7,0.')}</p></div>
-  ${clip('nazare-dusk', L('A giant wave at Nazaré at sunset. The whole wave from side to side: a woman in red with an afro, on a board with the flag of Brazil, throws the tail out and hits the lip again and again, the tube behind her blows out a cloud of mist, she leaves over the top, and 7.0 falls on the screen', 'Uma onda gigante em Nazaré no pôr do sol. A onda inteira, de ponta a ponta: uma mulher de vermelho e black power, numa prancha com a bandeira do Brasil, joga a rabeta e bate na crista várias vezes, o tubo atrás dela cospe uma nuvem de névoa, ela sai por cima da onda, e o 7,0 cai na tela'), 'wide')}
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to know more about the next waves', 'Quero saber mais das próximas ondas')}</label></h3>`)}

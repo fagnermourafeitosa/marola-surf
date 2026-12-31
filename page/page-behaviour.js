@@ -1,4 +1,4 @@
-// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the sign of the level, the cover under the pointer.
+// page-behaviour.js — the little that moves: films, the list of the moves, the hours, the boards, the sign of the level.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const upright = matchMedia('(max-width: 700px)').matches; // a phone gets the square films, cut close to the surfer
@@ -144,11 +144,3 @@ if (!calm) {
     if (isIntersecting) running = requestAnimationFrame(frame);
   }).observe(levelSign);
 }
-
-// ---- the cover gives way a little under the pointer, as in the game
-const cover = document.querySelector('.cover');
-if (!calm && matchMedia('(pointer: fine)').matches)
-  cover.addEventListener('pointermove', e => {
-    cover.style.setProperty('--pointer-x', ((e.clientX / innerWidth) * 2 - 1).toFixed(3));
-    cover.style.setProperty('--pointer-y', ((e.clientY / innerHeight) * 2 - 1).toFixed(3));
-  });
