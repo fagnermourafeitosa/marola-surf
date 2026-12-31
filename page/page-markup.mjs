@@ -9,7 +9,7 @@ import { RELEASES } from './roadmap-entries.mjs';
 // the version on the cover is the newest one of the open roadmap, so it changes with it. A correction, the third number, has no row there
 // the highest number, not the first entry: a launch may stand below an older one
 const GAME_VERSION = RELEASES.map(release => release.version).sort((a, b) => b.localeCompare(a, 'en', { numeric: true }))[0].split('.').slice(0, 2).join('.');
-// the news on the cover: the newest release that is a launch, with a picture, and not only a line. The next one takes its place by itself. A phone held upright does not show it, and lazy keeps it from loading the picture
+// the news on the cover: the newest release that is a launch, with a picture, and not only a line. It leads to the surf report, where its text and its button stand. The next one takes its place by itself. A phone held upright does not show it, and lazy keeps it from loading the picture
 const LAST_LAUNCH = RELEASES.find(release => release.picture);
 const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));
 
@@ -178,7 +178,7 @@ export function pageMarkup(lang) {
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
     <a class="menu-roadmap" href="roadmap/">${L('Surf report', 'Boletim')}</a>
   </nav>
-  <a class="cover-launch" href="${GAME_ADDRESS}${LAST_LAUNCH.opens}"><span class="cover-launch-scene"><img src="${asset(L(...[LAST_LAUNCH.picture.file, LAST_LAUNCH.picture.file].flat()))}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L(...LAST_LAUNCH.button)}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
+  <a class="cover-launch" href="roadmap/"><span class="cover-launch-scene"><img src="${asset(L(...[LAST_LAUNCH.picture.file, LAST_LAUNCH.picture.file].flat()))}" alt="${L(...LAST_LAUNCH.picture.words)}" loading="lazy"><span class="cover-launch-new">${L('Just landed', 'Acabou de chegar')}</span><span class="cover-launch-headline">${L(...LAST_LAUNCH.headline)}</span></span><span class="cover-launch-way">${L('See the surf report', 'Ver o Boletim')}<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 0h6l6 8-6 8H0l6-8zM8 0h6l6 8-6 8H8l6-8z"/></svg></span></a>
 ${corner(`    <a class="corner-button corner-roadmap" href="roadmap/">${L('<span class="long">Surf </span>report', 'Boletim')}</a>\n`)}</header>
 
 <main>
