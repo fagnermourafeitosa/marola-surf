@@ -3,7 +3,7 @@
 - **Specification ID**: 032
 - **Date**: 2026-12-31
 - **Slug**: the-wave-on-the-cover
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [003 — Nazaré Opens the Page](003-2026-12-27-nazare-opens-the-page.md), whose film moves up to the cover, and [025 — New Sea on the Page](025-2026-12-30-new-sea-on-the-page.md), whose card stays on it.
 - **Art Direction**: none yet. The decision is added when the user has approved the look.
 
