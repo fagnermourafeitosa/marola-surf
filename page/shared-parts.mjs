@@ -1,4 +1,4 @@
-// shared-parts.mjs — what every page of the site has: its head, the notice about the mobile mode, the buttons in the upper corner, the form for an address, the last call, the footer and its two small pages.
+// shared-parts.mjs — what every page of the site has: its head, the buttons in the upper corner, the form for an address, the last call, the footer and its two small pages.
 //
 // Does:      gives these parts in one language, for a page at its own path: '' is the page of the game, 'roadmap/' the open roadmap.
 // Does not:  know what a page says between them.
@@ -76,9 +76,6 @@ ${scripts.map(file => `<script src="${root}${file}" defer></script>`).join('\n')
 </head>
 `;
 
-  // the first thing one reads on every page. It leads to the part of the phone on the page of the game
-  const mobileNotice = `<a class="mobile-notice" href="${path && '../'}#phone"><b class="strip">Beta</b><span class="read-on-computer">${L('Mobile mode already runs on iPhone and Android.', 'O modo mobile já roda no iPhone e no Android.')}</span><span class="read-on-phone">${L('Already runs on iPhone and Android.', 'Já roda no iPhone e no Android.')} <em>${L('On a computer it\'s already at 100%.', 'No computador já está 100%.')}</em></span></a>`;
-
   // the upper right corner. A page may put a button of its own before the others
   const corner = (first = '') => `  <div class="cover-corner">
 ${first}    ${coffee('corner-button', `<span class="long">${coffeeWords}</span><span class="short" aria-hidden="true">${L('Coffee', 'Café')}</span>`)}
@@ -133,5 +130,5 @@ ${first}    ${coffee('corner-button', `<span class="long">${coffeeWords}</span><
 </dialog>
 `;
 
-  return { pt, L, asset, play, head, mobileNotice, corner, whatsApp, addressForm, lastCall, footer };
+  return { pt, L, asset, play, head, corner, whatsApp, addressForm, lastCall, footer };
 }

@@ -12,12 +12,12 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
-| **I want it** | 1. Cover | what it is, and *Play*; over it a line that says mobile is a beta, and on a phone a field for who wants to hear when it is ready; at the lower right the last launch, with a button to it | It is free and opens now |
+| **I want it** | 1. Cover | what it is, and *Play*; at the lower right the last launch, with a button to it | It is free and opens now |
 | | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
-| | 3. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
-| **It is different** | 4. There is no trick button | the one thing no other game has | I have never seen a game like this |
-| | 5. In your pocket | four directions, one button, one brake: under the thumbs, which left-handed players can swap; and that on a phone it still stutters, with the same field | I can do it |
-| | 6. Learn to surf | the menu of the lessons: all of it, or one thing | It will show me how |
+| | 3. Surf on the bus | the game on a phone: pictures and *Play now*, and nothing about how it is played | I can play right here |
+| | 4. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
+| **It is different** | 5. There is no trick button | the one thing no other game has | I have never seen a game like this |
+| | 6. Learn to surf | the menu of the lessons: all of it, or one thing; under it the thumbs, one button, one brake, which left-handed players can swap | It will show me how |
 | **It is mine** | 7. Pick your beach | the places, the next one in grey, and a field for who wants to hear when it opens | I want to surf there |
 | | 8. Choose the hour | their light | Like this |
 | | 9. Make it you | the surfer | This is me |
@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | The page called the phone a beta in three places, and told of it only in the fifth part | [The phone comes third](#the-phone-comes-third) | [030](../specs/030-2026-12-31-the-phone-comes-third.md) |
 | 2026-12-31 | In the game the lighthouse of Nazaré stands on the left now, and the card still showed it on the right | [The lighthouse of Nazaré on the left](#the-lighthouse-of-nazaré-on-the-left) | none: said by the author |
 | 2026-12-30 | Behind the wave of Pipeline stood hills and houses that nobody sees there, and the game no longer has them | [Pipeline looks out to sea](#pipeline-looks-out-to-sea) | [028](../specs/028-2026-12-30-pipeline-looks-out-to-sea.md) |
 | 2026-12-30 | The card of Nazaré showed a crowd and a lantern that the game no longer has, and the card of the Arpoador a view that its camera does not show | [The beach cards of today](#the-beach-cards-of-today) | none: said by the author |
@@ -376,6 +377,23 @@ The end of the page:
 |---|---|---|
 | Phone | ![Under Play: Quer saber quando ficar pronto?](assets/art-direction/a-promise-over-the-field/before-phone.webp) | ![Under Play: Te aviso quando chegar a 100% no celular.](assets/art-direction/a-promise-over-the-field/after-phone.webp) |
 | In your pocket | ![The frame with the question](assets/art-direction/mobile-is-a-beta/after-pocket.webp) | ![The frame with the promise](assets/art-direction/a-promise-over-the-field/after-pocket.webp) |
+
+### The phone comes third
+
+**On the page:** yes. It replaces [Mobile is a beta](#mobile-is-a-beta) and [A promise over the field](#a-promise-over-the-field). [Specification 030](../specs/030-2026-12-31-the-phone-comes-third.md).
+
+**The problem:** a line at the top, a field on the cover and a frame in *In your pocket* said that the phone is a beta. The game is ready there now. The part of the phone was the fifth one, and half of it explained the controls.
+
+**The decision:** the three are gone. The part of the phone is the third one, right after Nazaré, and only sells: "Surf on the bus.", the pictures and *Play now*. The thumbs and the line for left-handed players stand under the menu of the lessons, in *Learn to surf*. On a phone the menu of the cover no longer lies over *Play*.
+
+| | Before | After |
+|---|---|---|
+| Cover, phone | ![The cover with the line Beta and the field](assets/art-direction/the-phone-comes-third/before-cover-phone.webp) | ![The cover with Play alone](assets/art-direction/the-phone-comes-third/after-cover-phone.webp) |
+| Cover, wide window | ![The cover with the line Beta](assets/art-direction/the-phone-comes-third/before-cover.webp) | ![The cover without a line over it](assets/art-direction/the-phone-comes-third/after-cover.webp) |
+| The phone, phone | ![In your pocket with Beta, the field and the controls](assets/art-direction/the-phone-comes-third/before-phone-phone.webp) | ![Surf on the bus, the pictures and Play now](assets/art-direction/the-phone-comes-third/after-phone-phone.webp) |
+| The phone, wide window | ![In your pocket with Beta, the field and the controls](assets/art-direction/the-phone-comes-third/before-phone.webp) | ![Surf on the bus, the pictures and Play now](assets/art-direction/the-phone-comes-third/after-phone.webp) |
+| Learn to surf, phone | nothing of the controls stood there | ![The menu of the lessons and the controls under it](assets/art-direction/the-phone-comes-third/after-learn-phone.webp) |
+| Learn to surf, wide window | nothing of the controls stood there | ![The menu of the lessons and the controls under it](assets/art-direction/the-phone-comes-third/after-learn.webp) |
 
 ### Mobile is a beta
 

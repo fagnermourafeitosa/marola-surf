@@ -14,7 +14,7 @@ const IDEA_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdJ9J-z5p3b8K4ki1LPx
   LAUNCHES_ON_THE_PAGE = 10;
 
 export function roadmapMarkup(lang) {
-  const { L, asset, play, head, mobileNotice, corner, addressForm, lastCall, footer } = sharedParts(lang, 'roadmap/'),
+  const { L, asset, play, head, corner, addressForm, lastCall, footer } = sharedParts(lang, 'roadmap/'),
     title = L('Marola: surf report', 'Marola: boletim'),
     about = L('What is already in the game, and what may come next.', 'O que já está no jogo e o que pode vir por aí.');
 
@@ -38,7 +38,6 @@ export function roadmapMarkup(lang) {
   const partName = ({ version }) => `release-${version.replaceAll('.', '-')}`;
 
   return `${head({ title, about, firstPicture: 'title/roadmap-surfer.webp', styles: ['page-style.css', 'roadmap-style.css'] })}<body data-page="roadmap">
-${mobileNotice}
 <header class="cover roadmap-cover">
   <div class="roadmap-surfer"><img src="${asset('title/roadmap-surfer.webp')}" alt=""></div>
   <a class="roadmap-logo" href="../"><img src="${asset('brand/marola.svg')}" alt="${L('Marola, back to the page of the game', 'Marola, voltar para a página do jogo')}"></a>
