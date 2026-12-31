@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | *Then the mark falls* was a table of what each move is worth, beside a film with a mark of the old calculation | [A mark that is earned](#a-mark-that-is-earned) | [031](../specs/031-2026-12-31-a-mark-that-is-earned.md) |
 | 2026-12-31 | The page called the phone a beta in three places, and told of it only in the fifth part | [The phone comes third](#the-phone-comes-third) | [030](../specs/030-2026-12-31-the-phone-comes-third.md) |
 | 2026-12-31 | In the game the lighthouse of Nazaré stands on the left now, and the card still showed it on the right | [The lighthouse of Nazaré on the left](#the-lighthouse-of-nazaré-on-the-left) | none: said by the author |
 | 2026-12-30 | Behind the wave of Pipeline stood hills and houses that nobody sees there, and the game no longer has them | [Pipeline looks out to sea](#pipeline-looks-out-to-sea) | [028](../specs/028-2026-12-30-pipeline-looks-out-to-sea.md) |
@@ -149,6 +150,21 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### A mark that is earned
+
+**On the page:** yes.
+
+**The problem:** the part read like a price list. "Floater 2.0" makes nobody want to play, and the film showed a 9.5 of the calculation that the game no longer has.
+
+**The decision:** one large photo sells the mark. At sunset at the Arpoador somebody in a cap looks from a cabin on the beach at a surfer on a green wave, and the laptop before him shows the wave of the game and a great 8.5. Beside it a short text about our own algorithm, and "Get my score". The table and the film are gone; the film was the one of [Pipeline looks out to sea](#pipeline-looks-out-to-sea).
+
+**An exception:** the photo was made for this part and does not come from the running game. Only the screen of the laptop does. The rule for all other pictures stays.
+
+| | Before | After |
+|---|---|---|
+| On a computer | ![A film beside a table with the value of each move](assets/art-direction/a-mark-that-is-earned/before.webp) | ![A photo of a cabin on the beach at sunset, beside it a text and a button](assets/art-direction/a-mark-that-is-earned/after.webp) |
+| On a phone | ![The film, and below it the table](assets/art-direction/a-mark-that-is-earned/before-phone.webp) | ![The photo, and below it the text and the button](assets/art-direction/a-mark-that-is-earned/after-phone.webp) |
+
 ### The lighthouse of Nazaré on the left
 
 **On the page:** yes.
@@ -197,7 +213,7 @@ It replaces the card of Nazaré in [The tube spits on the page](#the-tube-spits-
 
 * **The wind plays too:** the very same barrel, 6.2 s and +449.
 * **She carries you. Or she drops you:** the 360 was at the Arpoador. Now it is at Pipeline at sunset, before a tube that spits: +538.
-* **Then the mark falls:** it was at Cacimba do Padre. Now she leaps over the wave of Pipeline under an albatross, and gets a 9.5 in place of a 9.3. Its words follow.
+* **Then the mark falls:** it was at Cacimba do Padre. Now she leaps over the wave of Pipeline under an albatross, and gets a 9.5 in place of a 9.3. Its words follow. Replaced on 2026-12-31: [A mark that is earned](#a-mark-that-is-earned).
 * **The carve** was the only move without a film. It has one now, +168, with an albatross over the shoulder of the wave. The barrel among the moves is the film above.
 
 | | Before | After |
