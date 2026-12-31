@@ -28,7 +28,7 @@ const ARROW_TURN = { up: 0, right: 90, down: 180, left: 270 };
 const arrow = way => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6" transform="rotate(${ARROW_TURN[way]} 12 12)"/></svg>`;
 
 export function pageMarkup(lang) {
-  const { pt, L, asset, play, head, mobileNotice, corner, whatsApp, addressForm, lastCall, footer } = sharedParts(lang),
+  const { pt, L, asset, play, head, corner, whatsApp, addressForm, lastCall, footer } = sharedParts(lang),
     title = L('Marola: there is no trick button', 'Marola: não existe botão de manobra'),
     about = L(
       'A surfing game in your browser. The wave, the wind and your weight decide what happens. Free, nothing to install.',
@@ -52,12 +52,8 @@ export function pageMarkup(lang) {
   const pictureOrSquare = (path, words, width, height) => `<picture><source media="(max-width: 700px)" srcset="${asset(path.replace('.webp', '-square.webp'))}">${picture(path, words, width, height)}</picture>`;
 
   // who wants to hear of something leaves his address. The words on the left hold the label of the field
-  const askAddress = (subject, words, promise = '', worked = L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.')) =>
-    addressForm({ subject, form: ADDRESS_FORM, question: ADDRESS_QUESTION, words, button: L('Tell me', 'Me avisa'), worked, promise });
-
-  // the field for who waits for the mobile mode, on the cover of a phone and in the part of the phone
-  const mobileReady = L('I\'ll tell you when it\'s at 100% on phones.', 'Te aviso quando chegar a 100% no celular.'),
-    mobileNoted = L('Got it.', 'Anotado.');
+  const askAddress = (subject, words, promise = '') =>
+    addressForm({ subject, form: ADDRESS_FORM, question: ADDRESS_QUESTION, words, button: L('Tell me', 'Me avisa'), worked: L('Got it. I\'ll tell you.', 'Anotado. Eu te aviso.'), promise });
 
   // the sign of the level, drawn as in the game: in a board a wave runs towards the ball that holds the number. page-behaviour.js lets it run; until then he stands on the last level
   const LEVEL_BOARD = 'M4 36C30 17 84 13 150 14L232 17L232 55L150 58C84 59 30 55 4 36Z',
@@ -73,8 +69,8 @@ export function pageMarkup(lang) {
 
   // in the order of the page
   const MENU = [
-    ['challenge', L('Challenge', 'Desafio')],
     ['phone', L('On your phone', 'No celular')],
+    ['challenge', L('Challenge', 'Desafio')],
     ['learn', L('Learn to surf', 'Aprender a surfar')],
     ['beaches', L('Beaches', 'Praias')],
     ['surfer', L('Surfer', 'Surfista')],
@@ -187,13 +183,11 @@ export function pageMarkup(lang) {
 
 
   return `${head({ title, about, firstPicture: 'title/surfer.webp', scripts: ['page-behaviour.js', 'page-panels.js', 'page-address.js'] })}<body>
-${mobileNotice}
 <header class="cover">
   <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
   <div class="cover-surfer"><img src="${asset('title/surfer.webp')}" alt=""></div>
   <h1 class="cover-logo"><img src="${asset('brand/marola.svg')}" alt="Marola"> <span class="cover-version">${L('Version', 'Versão')} ${GAME_VERSION}</span></h1>
-  <div class="cover-phone"><a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a>
-  ${askAddress('mobile-ready-cover', `<label for="mobile-ready-cover-email">${mobileReady}</label>`, '', mobileNoted)}</div>
+  <div class="cover-phone"><a class="phone-entry" href="${GAME_ADDRESS}"><img src="${asset('brand/home-screen-icon.svg')}" alt="" width="512" height="512"><span>${L('Play', 'Jogar')}<small>${L('full screen', 'em tela cheia')}</small></span></a></div>
   <nav class="cover-menu" aria-label="${L('Menu', 'Menu')}">
     <a class="cover-play" href="${GAME_ADDRESS}">${L('Play', 'Jogar')}</a>
     ${MENU.map(([id, words]) => `<a href="#${id}">${words}</a>`).join('\n    ')}
@@ -210,6 +204,17 @@ ${corner(`    <a class="corner-button corner-roadmap" href="roadmap/">${L('<span
   ${play(L('Drop in', 'Desce essa'), 'large', '?beach=nazare')}
 </section>
 ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to know more about the next waves', 'Quero saber mais das próximas ondas')}</label></h3>`)}
+
+<section class="phone-page" id="phone">
+  <h2>${L('Surf on the bus.', 'Surfa até no ônibus.')}</h2>
+  <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
+  <div class="phones">${[
+    [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
+    [`lesson-drop-${lang}`, L('A lesson on a phone: she rides, and the game stops at the key that is due', 'Uma aula no celular: ela surfa, e o jogo para no comando da vez'), 1000, 462],
+    [`lesson-try-${lang}`, L('After the lesson the game asks: Want to try?', 'Depois da aula o jogo pergunta: Quer tentar?'), 1000, 462],
+  ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
+  ${play(L('Play now', 'Jogar agora'), 'large')}
+</section>
 
 <section class="challenge" id="challenge">
   <h2>${L('Challenge a friend.', 'Desafie alguém.')} <em>${L('Can you beat it?', 'Faz melhor?')}</em></h2>
@@ -229,29 +234,16 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
   ${REASONS.map(([film, head, words, seen]) => `<article class="reason">${clip(film, seen, 'framed')}<div><h3>${head}</h3><p>${words}</p></div></article>`).join('\n  ')}
 </section>
 
-<section class="phone-page" id="phone">
-  <h2>${L('In your pocket', 'No seu bolso')}</h2>
-  <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
-  ${askAddress('mobile-ready', `<b class="strip">Beta</b>
-      <h3><label for="mobile-ready-email">${mobileReady}</label></h3>`, '', mobileNoted)}
-  <div class="phones">${[
-    [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
-    [`lesson-drop-${lang}`, L('A lesson on a phone: she rides, and the game stops at the key that is due', 'Uma aula no celular: ela surfa, e o jogo para no comando da vez'), 1000, 462],
-    [`lesson-try-${lang}`, L('After the lesson the game asks: Want to try?', 'Depois da aula o jogo pergunta: Quer tentar?'), 1000, 462],
-  ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
+<section class="learn" id="learn">
+  <h2>${L('Learn to surf.', 'Aprenda a surfar.')} <em>${L('All of it, or only what you want.', 'Tudo, ou só o que você quiser.')}</em></h2>
+  <p class="lead">${L('From finding the right wave to flying off her. The game shows you first, stops at every key and asks: want to try?', 'De achar a onda certa a voar com ela. O jogo mostra primeiro, para em cada comando e pergunta: quer tentar?')}</p>
+  <div class="frame lesson-menu">${picture(`pictures/lesson-menu-${lang}.webp`, L('The menu of the lessons over the sea: learn everything, find the right wave, paddle and stand up, drop in right, climb, hit the lip and fly, leave the wave, or just surf', 'O menu das aulas sobre o mar: aprender tudo, achar a onda certa, remar e ficar em pé, descer certo, subir, bater na crista e voar, sair da onda, ou só surfar'), 1280, 720)}</div>
   <dl class="thumbs">
     <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>
     <div><dt>${touchControl('big-button-paddle')}${touchControl('big-button-wave')}${L('Big button', 'Botão grande')}</dt><dd>${L('hold to paddle, let go to stand up; on the wave, crouch and push', 'segure para remar, solte para ficar em pé; na onda, agache e dê impulso')}</dd></div>
     <div><dt>${touchControl('hand-button')}${L('The hand', 'A mão')}</dt><dd>${L('brakes in the water, to wait for the barrel', 'freia na água, para esperar o tubo')}</dd></div>
   </dl>
   <p class="left-hand"><svg viewBox="0 0 76 48" aria-hidden="true"><rect class="left-hand-phone" x="5" y="17" width="66" height="28" rx="5"/><circle class="left-hand-button" cx="19" cy="31" r="7"/><circle class="left-hand-pad" cx="57" cy="31" r="7"/><path class="left-hand-swap" d="M24 9H53M46 3L54 9 46 15M30 3L22 9 30 15"/></svg><span><b>${L('Left-handed?', 'Canhoto?')}</b> ${L('Swap the sides in the settings of the game.', 'Troque os lados nos ajustes do jogo.')}</span></p>
-  ${play(L('Play now', 'Jogar agora'), 'large')}
-</section>
-
-<section class="learn" id="learn">
-  <h2>${L('Learn to surf.', 'Aprenda a surfar.')} <em>${L('All of it, or only what you want.', 'Tudo, ou só o que você quiser.')}</em></h2>
-  <p class="lead">${L('From finding the right wave to flying off her. The game shows you first, stops at every key and asks: want to try?', 'De achar a onda certa a voar com ela. O jogo mostra primeiro, para em cada comando e pergunta: quer tentar?')}</p>
-  <div class="frame lesson-menu">${picture(`pictures/lesson-menu-${lang}.webp`, L('The menu of the lessons over the sea: learn everything, find the right wave, paddle and stand up, drop in right, climb, hit the lip and fly, leave the wave, or just surf', 'O menu das aulas sobre o mar: aprender tudo, achar a onda certa, remar e ficar em pé, descer certo, subir, bater na crista e voar, sair da onda, ou só surfar'), 1280, 720)}</div>
 </section>
 
 <section class="beaches" id="beaches">
