@@ -3,9 +3,9 @@
 - **Specification ID**: 032
 - **Date**: 2026-12-31
 - **Slug**: the-wave-on-the-cover
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: [003 — Nazaré Opens the Page](003-2026-12-27-nazare-opens-the-page.md), whose film moves up to the cover, and [025 — New Sea on the Page](025-2026-12-30-new-sea-on-the-page.md), whose card stays on it.
-- **Art Direction**: none yet. The decision is added when the user has approved the look.
+- **Art Direction**: [The wave on the cover](../docs/ART_DIRECTION.md#the-wave-on-the-cover)
 
 ---
 
@@ -52,9 +52,9 @@ It shows a drawing that stands still. Who presses *Play* or leaves at once has n
 
 ## User Stories
 
-- [ ] 1. As a visitor, I want to see the game move as soon as the page opens, so that I know what I am going to play.
-- [ ] 2. As a visitor, I want one clear button, so that I do not take the page for the game.
-- [ ] 3. As a visitor who is not sure yet, I want to scroll through the rest of the page, so that I see more before I play.
+- [x] 1. As a visitor, I want to see the game move as soon as the page opens, so that I know what I am going to play.
+- [x] 2. As a visitor, I want one clear button, so that I do not take the page for the game.
+- [x] 3. As a visitor who is not sure yet, I want to scroll through the rest of the page, so that I see more before I play.
 
 ---
 
@@ -83,16 +83,16 @@ There are no unit tests. Every check is made in the browser, with pictures as ev
 
 ## Acceptance Criteria
 
-- [ ] 1. The cover shows the film of Nazaré over its whole area. Neither the couple nor the drawing of the bay is on it.
-- [ ] 2. The cover has no menu. The only button to the game says "Quero jogar", in English "I want to play", and opens the game.
-- [ ] 3. The logo with the version, the card of the last launch and the buttons in the corner are still there and lead where they led before.
-- [ ] 4. No shout, no mark and no second logo appears in the film of the cover, from its first to its last second.
-- [ ] 5. Logo, button, card and corner do not lie over one another at any of the widths checked, and every word on them can be read over the film.
-- [ ] 6. The film begins by itself without sound and starts again at its end. Before it has loaded, and for who asked for less motion, its still picture is there.
-- [ ] 7. The part *Nazaré* has no film, and still has its title, its text, *Drop in* and the field for the email.
-- [ ] 8. The surf report can be reached from the cover at every width checked.
-- [ ] 9. The page works in both languages, on a wide window and on a simulated phone, without an error in the console, and nothing reaches beyond the width of the screen.
-- [ ] 10. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
+- [x] 1. The cover shows the film of Nazaré over its whole area. Neither the couple nor the drawing of the bay is on it.
+- [x] 2. The cover has no menu. The only button to the game says "Quero jogar", in English "I want to play", and opens the game.
+- [x] 3. The logo with the version, the card of the last launch and the buttons in the corner are still there and lead where they led before.
+- [x] 4. No shout, no mark and no second logo appears in the film of the cover, from its first to its last second.
+- [x] 5. Logo, button, card and corner do not lie over one another at any of the widths checked, and every word on them can be read over the film.
+- [x] 6. The film begins by itself without sound and starts again at its end. Before it has loaded, and for who asked for less motion, its still picture is there.
+- [x] 7. The part *Nazaré* has no film, and still has its title, its text, *Drop in* and the field for the email.
+- [x] 8. The surf report can be reached from the cover at every width checked.
+- [x] 9. The page works in both languages, on a wide window and on a simulated phone, without an error in the console, and nothing reaches beyond the width of the screen.
+- [x] 10. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
 
 ---
 

@@ -4,7 +4,7 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 ## Premise
 
-**Whoever opens the page is already in the game.** It looks like its opening screen, and it wants to be played and sent on. A picture that does not make one want to surf does not belong here.
+**Whoever opens the page sees the game move.** It has the colours, the letters and the plates of the game, but its cover is not the opening screen of the game: who presses the button has to see that he has arrived somewhere else. It wants to be played and sent on. A picture that does not make one want to surf does not belong here.
 
 ## The Story
 
@@ -12,8 +12,8 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 
 | Act | Part | Its job | What the visitor feels |
 |---|---|---|---|
-| **I want it** | 1. Cover | what it is, and *Play*; at the lower right the last launch, with a button to it | It is free and opens now |
-| | 2. Nazaré | the most beautiful wave we have, without an explanation; under it, a field for who wants to hear of the next ones | Look at that |
+| **I want it** | 1. Cover | the most beautiful wave we have, ridden behind the logo, and one button, *I want to play*; at the lower right the last launch, with a button to it | Look at that |
+| | 2. Nazaré | what wave that was, and the way into its water; under it, a field for who wants to hear of the next ones | I want to drop into that one |
 | | 3. Surf on the bus | the game on a phone: pictures and *Play now*, and nothing about how it is played | I can play right here |
 | | 4. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
 | **It is different** | 5. There is no trick button | the one thing no other game has | I have never seen a game like this |
@@ -37,7 +37,7 @@ Rules:
 * **A great picture after every stretch of reading.** Nazaré, the beaches and the giant carry the rest.
 * **One subject, one place.** What belongs together is not told in two parts of the page.
 * **A new part says its act, its job and what it makes one feel,** and gets its row here. When it has none, it does not come in.
-* **The menu of the cover follows the order of the page.**
+* **The cover has one button and no menu.** What the page has is found by scrolling.
 
 ## Design System
 
@@ -67,11 +67,11 @@ It is the one of the menu of the game. The page has no colours or letters of its
 * **The frame:** wine inside, an edge of ink, a line of cream, an edge of ink again, and a hard shadow. No round corners, no blur.
 * **What can be pressed:** a line of light above and a darker edge below, so that it stands out a little. It goes down under the finger, and the chosen one of a list is already down. What is flat is only to be read. Only on this page: see [Relief on what can be clicked](#relief-on-what-can-be-clicked).
 * **The key:** cream, with a darker lower edge, so that it looks like one to press.
-* **The cover:** the bay at sunset behind, a woman with her board and a man on the right, logo and menu on the left.
+* **The cover:** a film of the giant of Nazaré over all of it, without a shout or a mark; the logo at the upper left, the one yellow plate at the lower left, the card of the last launch at the lower right.
 
 ### Pictures
 
-* `assets/brand/marola.svg`, the logo; `assets/title/`, bay and surfers of the cover; `assets/beaches/`, the card of each beach.
+* `assets/brand/marola.svg`, the logo; `assets/title/`, the bay behind the page and the surfer of the surf report; `assets/beaches/`, the card of each beach.
 * Pictures and films come from the running game, in the light and with the shouts it has.
 
 ## To add a decision
@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | The cover looked like the opening screen of the game, so *Play* seemed to do nothing | [The wave on the cover](#the-wave-on-the-cover) | [032](../specs/032-2026-12-31-the-wave-on-the-cover.md) |
 | 2026-12-31 | A pause button lay over every film | [Films without a pause button](#films-without-a-pause-button) | none: said by the author |
 | 2026-12-31 | On a phone on its side the menu of the cover lay over *Play* | [The menu on a phone on its side](#the-menu-on-a-phone-on-its-side) | none: a defect put right |
 | 2026-12-31 | The card of the last launch always opened the game, and who pressed it did not read what is new | [The card leads to the surf report](#the-card-leads-to-the-surf-report) | none: said by the author |
@@ -152,6 +153,27 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The wave on the cover
+
+**On the page:** yes.
+
+**The problem:** the cover had the picture, the logo, the menu and the yellow *Play* of the opening screen of the game. Who pressed *Play* got a screen that looked almost the same, with another *Play* in the same place. Three items of the menu had the words of the menu of the game too, but only scrolled down to a text.
+
+**The decision:** the giant of Nazaré is ridden over the whole cover, in the place of the couple and the bay. The menu is gone, and one button stays: "I want to play" / "Quero jogar". Logo, version, card and corner stay.
+
+* **The film is the wave of before, recorded again** without the shouts and without the mark, for they would lie behind the logo. Its end melts into its beginning.
+* **The part of Nazaré, right below, has no film any more,** so that the same wave is not shown twice in a row. Its words, *Drop in* and the field for the email stay.
+* **On a phone held upright the card shows too:** the way to the surf report was an item of the menu there.
+* **The logo gives way to the buttons in the corner** where the window is narrow. On a phone on its side they lay over it.
+
+It takes the place of [A woman and a man on the cover](#a-woman-and-a-man-on-the-cover), of [The menu on a phone on its side](#the-menu-on-a-phone-on-its-side) and, for the cover, of [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game).
+
+| | Before | After |
+|---|---|---|
+| On a computer | ![The bay at sunset, the couple with the board, and the menu below Jogar](assets/art-direction/the-wave-on-the-cover/before.webp) | ![A giant wave at sunset with a surfer on it, the logo, Quero jogar and the card](assets/art-direction/the-wave-on-the-cover/after.webp) |
+| On a phone | ![The menu lies over the couple](assets/art-direction/the-wave-on-the-cover/before-phone.webp) | ![The logo, Quero jogar, the surfer on the wave, and the card](assets/art-direction/the-wave-on-the-cover/after-phone.webp) |
+| On a phone on its side | ![The buttons in the corner lie over the logo, and the card is cut](assets/art-direction/the-wave-on-the-cover/before-phone-on-its-side.webp) | ![Logo, button and card stand clear of one another](assets/art-direction/the-wave-on-the-cover/after-phone-on-its-side.webp) |
 
 ### Films without a pause button
 

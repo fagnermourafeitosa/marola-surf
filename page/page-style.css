@@ -49,30 +49,25 @@ kbd:has(svg) { padding: 0 0 .18em; }
 
 b.strip { font: italic 800 1.05em/1.1 var(--loud); text-transform: uppercase; }
 
-/* ---- the cover: the opening screen of the game */
-.cover { --v: min(1svh, .6vw); --tall: min(103svh, 58vw); position: relative; height: 100svh; min-height: 520px; overflow: hidden; background: linear-gradient(#e2483f, #ff9a45 45%, #ffe39a 54%, #7e2529 55%); isolation: isolate; }
-.cover-bay { position: absolute; z-index: -2; inset: 0; }
-.cover-bay img { position: absolute; inset: -3%; width: 106%; max-width: none; height: 106%; object-fit: cover; object-position: 100% 45%; transform: translate3d(calc(var(--pointer-x, 0) * -9px), calc(var(--pointer-y, 0) * -5px), 0); }
-.cover-bay::after { content: ""; position: absolute; inset: 0; background: linear-gradient(75deg, rgb(58 12 24 / .62), transparent 46%); }
-.cover-surfer { position: absolute; z-index: -1; right: calc(var(--tall) * -.135); bottom: calc(var(--tall) * -.049); height: var(--tall); animation: surfer-arrives .7s cubic-bezier(.16, .9, .24, 1.02) backwards; }
-.cover-surfer img { height: 100%; width: auto; max-width: none; transform: translate3d(calc(var(--pointer-x, 0) * 13px), calc(var(--pointer-y, 0) * 5px), 0); animation: surfer-breathes 4.6s ease-in-out infinite alternate; }
+/* ---- the cover: a wave of the game, ridden behind the logo and the one button */
+.cover { --v: min(1svh, .6vw); position: relative; height: 100svh; min-height: 520px; overflow: hidden; background: linear-gradient(#cf8a5e, #6a6a44 55%, #4c4a63); isolation: isolate; }
+.cover .cover-film { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; background: none; }
+/* she rides in the middle of the picture, and a little below it */
+.cover-film video { object-position: 50% 58%; }
+.cover-film::after { content: ""; position: absolute; inset: 0; background: linear-gradient(75deg, rgb(58 12 24 / .5), transparent 44%); pointer-events: none; }
 @keyframes surfer-arrives { from { transform: translateX(105%); } }
-@keyframes surfer-breathes { to { translate: 0 -.5vh; } }
-.cover-logo { position: absolute; left: 2.7vw; top: 4svh; width: min(42vw, 74svh); animation: logo-lands .6s cubic-bezier(.2, 1.5, .4, 1) .2s backwards; }
+/* never wider than what the buttons in the corner leave free */
+.cover-logo { position: absolute; left: 2.7vw; top: 4svh; width: min(42vw, 74svh, 95vw - 720px); animation: logo-lands .6s cubic-bezier(.2, 1.5, .4, 1) .2s backwards; }
 .cover-logo img { width: 100%; }
-/* flat, for it is only to be read. On the right, where the menu leaves room below the name */
+/* flat, for it is only to be read */
 .cover-version { position: absolute; right: 2%; top: 100%; margin-top: -.1em; color: var(--peach); font: italic 800 clamp(1.4rem, calc(3.6 * var(--v)), 2.6rem)/1 var(--loud); text-transform: uppercase; white-space: nowrap; text-shadow: .07em .09em 0 var(--ink); }
 @keyframes logo-lands { from { transform: scale(1.9) rotate(-7deg); opacity: 0; } }
-/* low enough to stay clear of the logo above it, and on a phone of the sign on his shirt */
-.cover-menu { position: absolute; left: 3.2vw; bottom: 2.4svh; display: flex; flex-direction: column; align-items: flex-start; gap: calc(.7 * var(--v)); isolation: isolate; animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
 @keyframes menu-arrives { from { transform: translateX(-60%); opacity: 0; } }
-.cover-menu a { position: relative; padding: 0 .5em 0 .3em; font: italic 800 calc(5.2 * var(--v))/1.18 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; text-shadow: .035em .05em 0 var(--ink), .07em .1em 0 var(--ink); }
-.cover-menu a::before { content: ""; position: absolute; z-index: -1; inset: .03em 0; background: var(--sun); clip-path: polygon(.22em 0, 100% 0, calc(100% - .22em) 100%, 0 100%); transform: scaleX(0); transform-origin: 0 50%; transition: transform .16s cubic-bezier(.2, .9, .3, 1.2); }
-.cover-menu .cover-play { font-size: calc(9.4 * var(--v)); line-height: 1.04; }
-/* one item is always the chosen one: Play, until he points at another */
-.cover-menu a:is(:hover, :focus-visible), .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play { color: var(--ink); text-shadow: none; outline: 0; }
-.cover-menu a:is(:hover, :focus-visible)::before, .cover-menu:not(:has(a:is(:hover, :focus-visible))) .cover-play::before { transform: none; }
-/* the last launch, as the card on the cover of the game: over their legs, never over a face. All its sizes are shares of its own width */
+/* the one button of the cover. It ends where the card on the right ends */
+.cover-play { position: absolute; left: 3.2vw; bottom: 5svh; padding: .02em .5em .1em .42em; color: var(--ink); font: italic 800 calc(9.4 * var(--v))/1.04 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; isolation: isolate; animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
+.cover-play::before { content: ""; position: absolute; z-index: -1; inset: 0; clip-path: polygon(.22em 0, 100% 0, calc(100% - .22em) 100%, 0 100%); }
+.cover-play:focus-visible { outline: 0; }
+/* the last launch, as the card on the cover of the game. All its sizes are shares of its own width */
 .cover-launch { --wide: min(31vw, 56svh); position: absolute; right: 2.4vw; bottom: 5svh; width: var(--wide); color: var(--cream); font: italic 800 calc(.05 * var(--wide))/1 var(--loud); text-transform: uppercase; text-decoration: none; rotate: -1.6deg; box-shadow: calc(.014 * var(--wide)) calc(.018 * var(--wide)) 0 rgb(18 6 13 / .6); transition: rotate .2s cubic-bezier(.2, .9, .3, 1.2), scale .2s cubic-bezier(.2, .9, .3, 1.2); animation: launch-arrives .5s .35s cubic-bezier(.2, .9, .3, 1.15) backwards; }
 @keyframes launch-arrives { from { translate: 30% 0; opacity: 0; } }
 .cover-launch:is(:hover, :focus-visible) { rotate: 0deg; scale: 1.03; outline: 0; }
@@ -85,14 +80,10 @@ b.strip { font: italic 800 1.05em/1.1 var(--loud); text-transform: uppercase; }
 .cover-launch-way { display: flex; align-items: center; justify-content: space-between; min-height: 36px; padding: .3em .7em .2em; background: var(--sun); color: var(--ink); border: calc(.012 * var(--wide)) solid var(--ink); font-size: max(16px, calc(.066 * var(--wide))); }
 .cover-launch:is(:hover, :focus-visible) .cover-launch-way { background: var(--cream); }
 .cover-launch-way svg { height: .74em; width: auto; margin-top: -.1em; fill: currentColor; }
-/* a tall window: beside the end of the menu, under his face */
-@media (max-aspect-ratio: 1/1) { .cover-launch { --wide: 48vw; right: 3vw; bottom: 1.6svh; } .cover-launch-way { font-size: calc(.074 * var(--wide)); white-space: nowrap; } }
-/* a phone held upright does not show it: the menu needs the room */
-@media (pointer: coarse) and (max-width: 600px) and (orientation: portrait) { .cover-launch { display: none; } }
+@media (max-aspect-ratio: 1/1) { .cover-launch { --wide: 41vw; right: 3vw; bottom: 1.6svh; } .cover-launch-way { font-size: calc(.074 * var(--wide)); white-space: nowrap; } }
 .cover-corner { position: absolute; right: 2vw; top: 2.4svh; display: flex; gap: 10px; }
 .corner-button { padding: .5em .9em .4em; border: 0; background: rgb(18 6 13 / .72); color: var(--cream); clip-path: var(--lean); font: italic 800 1.05rem/1.1 var(--loud); text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .corner-button:is(:hover, :focus-visible) { outline: 0; }
-.menu-roadmap { display: none; }
 
 /* ---- films */
 .clip { position: relative; aspect-ratio: 16 / 9; background: #1d0b06; overflow: hidden; }
@@ -133,16 +124,16 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 /* On a phone this is the way in, large, with the icon of the game. The game itself says what each phone needs for the whole screen: the icon has to be made there, from here it would lead to this page. A tablet plays as a computer does */
 .cover-phone { display: none; }
 @media (pointer: coarse) and (max-width: 600px), (pointer: coarse) and (max-height: 600px) {
-  .cover-menu .cover-play { display: none; }
+  .cover-play { display: none; }
   .cover-phone { position: absolute; left: 3.2vw; top: calc(4svh + min(42vw, 74svh) * .44 + 16px); display: block; width: min(93.6vw, 440px); box-shadow: 0 8px 26px rgb(18 6 13 / .6); animation: menu-arrives .5s cubic-bezier(.16, .9, .24, 1.04) .16s backwards; }
-  .phone-entry { display: flex; align-items: center; gap: 14px; padding: 9px 12px; background: var(--sun); color: var(--ink); font: italic 800 3.9rem/.86 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }
+  .phone-entry { display: flex; align-items: center; gap: 14px; padding: 9px 12px; background: var(--sun); color: var(--ink); font: italic 800 min(3rem, 9.8vw)/.9 var(--loud); text-transform: uppercase; text-decoration: none; letter-spacing: -.01em; white-space: nowrap; }
   .phone-entry:is(:active, :focus-visible) { background: var(--cream); outline: 0; }
   .phone-entry img { width: 78px; height: 78px; border-radius: 23%; box-shadow: 0 3px 10px rgb(18 6 13 / .45); }
   .phone-entry small { display: block; font-size: 1.55rem; line-height: 1; }
 }
 @media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
-  /* the menu lies below the first screen there, and the way in must not */
-  .cover-phone { top: auto; bottom: calc(max(100svh, 520px) - min(100svh, 390px) + 8px); width: 400px; }
+  .cover { min-height: 320px; }
+  .cover-phone { top: auto; bottom: 5svh; width: auto; }
   .phone-entry { padding: 6px 12px; font-size: 3rem; }
   .phone-entry img { width: 58px; height: 58px; }
   .phone-entry small { font-size: 1.3rem; }
@@ -392,36 +383,26 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 
 /* ---- what can be pressed stands out a little: a line of light above, a darker edge below, and it goes down under the finger.
    What is flat is only to be read, like the sizes of the waves. This is of the page alone, the game has no such relief: docs/ART_DIRECTION.md */
-.plate, .corner-button, .plain-button, .sky-choice button, .cover-menu a::before, .move-list button::before {
+.plate, .corner-button, .plain-button, .sky-choice button, .cover-play::before, .move-list button::before {
   --rise: 4px;
   --face: #5a1a2a;
   --under: #1d060e;
   --light: rgb(255 217 160 / .5);
   background: linear-gradient(var(--light) 0 2px, transparent 2px calc(100% - var(--rise)), var(--under) calc(100% - var(--rise))), var(--face);
 }
-:where(main, .cover) a.plate, .coffee .plate, .coffee-button, .cover-menu .cover-play::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
+:where(main, .cover) a.plate, .coffee .plate, .coffee-button, .cover-play::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
 :is(main, .cover) .whatsapp-button { --face: #2fd36b; --under: #0f7a3c; --light: #c4f7d6; }
 .plate { --rise: 5px; padding-bottom: calc(.08em + 5px); }
-.plate.large, .cover-menu .cover-play::before { --rise: 7px; }
+.plate.large, .cover-play::before { --rise: 7px; }
 .plate.large { padding-bottom: calc(.08em + 7px); }
 .plate.huge { --rise: clamp(8px, 1vw, 14px); padding-bottom: calc(.06em + clamp(8px, 1vw, 14px)); }
 :is(.corner-button, .plain-button, .sky-choice button) { padding-bottom: calc(.3em + 4px); }
-.cover-menu { gap: calc(.9 * var(--v)); }
-.cover-menu a { padding: 0 .6em .1em .42em; }
-.cover-menu a::before { inset: 0; transform: none; }
-.cover-menu a:not(.cover-play) { font-size: calc(3.75 * var(--v)); }
-.cover-menu .cover-play { padding-bottom: .08em; }
-/* on its side a phone has no height for a list: the menu stands in columns, clear of the way in above it */
-@media (pointer: coarse) and (orientation: landscape) and (max-height: 600px) {
-  .cover-menu { display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; justify-items: start; gap: 5px 10px; }
-  .cover-menu a:not(.cover-play) { font-size: clamp(18px, 2.2vw, 21px); line-height: 1.7; }
-}
 .move-list { gap: 6px; }
 .move-list button { padding-bottom: 4px; }
 .move-list button::before { transform: none; transition: none; }
 /* under the pointer it lights up */
-:is(.plate, .corner-button, .plain-button, .sky-choice button):is(:hover, :focus-visible), :is(.cover-menu a, .move-list button):is(:hover, :focus-visible)::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
-:is(main a, .cover a, .coffee button).plate:is(:hover, :focus-visible), .coffee-button:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :focus-visible)::before { --face: var(--cream); --under: #c9a873; --light: #fff; }
+:is(.plate, .corner-button, .plain-button, .sky-choice button):is(:hover, :focus-visible), .move-list button:is(:hover, :focus-visible)::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
+:is(main a, .cover a, .coffee button).plate:is(:hover, :focus-visible), .coffee-button:is(:hover, :focus-visible), .cover-play:is(:hover, :focus-visible)::before { --face: var(--cream); --under: #c9a873; --light: #fff; }
 :is(.corner-button, .plain-button, .sky-choice button, .move-list button):is(:hover, :focus-visible) { color: var(--ink); }
 :is(main, .cover) .whatsapp-button:is(:hover, :focus-visible) { --face: var(--cream); --under: #c9a873; --light: #fff; }
 .move-list button:is(:hover, :focus-visible) i { color: inherit; }
@@ -429,16 +410,17 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 .sky-choice button[aria-pressed=true], .move-list button[aria-selected=true]::before { --face: var(--sun); --rise: 0px; background: linear-gradient(#b9770f 0 4px, transparent 4px), var(--face); }
 .sky-choice button[aria-pressed=true] { color: var(--ink); padding-top: calc(.2em + 4px); padding-bottom: .3em; }
 /* under the finger it goes down */
-:is(.plate, .corner-button, .plain-button, .sky-choice button):active, .cover-menu a:active::before, .move-list button:active::before { --rise: 1px; }
-:is(.plate, .corner-button, .plain-button, .sky-choice button, .cover-menu a, .move-list button):active { transform: translateY(3px); }
+:is(.plate, .corner-button, .plain-button, .sky-choice button):active, .cover-play:active::before, .move-list button:active::before { --rise: 1px; }
+:is(.plate, .corner-button, .plain-button, .sky-choice button, .cover-play, .move-list button):active { transform: translateY(3px); }
 
-/* a fourth button in the corner would lie on the logo: the roadmap is the last word of the menu there */
+/* a fourth button in the corner would lie on the logo: the card is the way to the report there */
 @media (max-width: 1200px) {
   .corner-roadmap { display: none; }
-  .cover-menu .menu-roadmap { display: block; }
+  .cover-logo { width: min(42vw, 74svh, 95vw - 620px); }
 }
-@media (max-width: 1200px) and (min-aspect-ratio: 1/1) {
-  .cover { --v: min(.87svh, .6vw); }
+/* and here even three leave it no room: it stands below them */
+@media (max-width: 1000px) and (min-aspect-ratio: 1/1) {
+  .cover-logo { top: calc(2.4svh + 54px); width: min(42vw, 50svh); }
 }
 @media (max-width: 1400px) {
   .corner-roadmap .long { display: none; }
@@ -503,25 +485,21 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   .wave > .plate { position: relative; right: auto; bottom: auto; margin: 22px 0 0 var(--side); }
   .frame { box-shadow: 0 0 0 3px var(--cream), 0 0 0 calc(3px + var(--edge)) var(--ink), 9px 10px 0 5px rgb(18 6 13 / .55); }
 }
-/* the cover on an upright screen, as in the game */
+/* the cover on an upright screen */
 @media (max-aspect-ratio: 1/1) {
-  .cover { --v: min(.62svh, 1.05vw); --tall: 78svh; }
-  .cover-surfer { right: auto; left: calc(60vw - var(--tall) * .89); }
-  .cover-bay img { object-position: 84% 50%; }
-  .cover-bay::after { background: linear-gradient(transparent 45%, rgb(58 12 24 / .85) 78%); }
+  .cover { --v: min(.62svh, 1.05vw); }
+  .cover-film::after { background: linear-gradient(rgb(58 12 24 / .3), transparent 40%, transparent 70%, rgb(58 12 24 / .5)); }
   .cover-logo { width: 80vw; left: 5vw; top: calc(3svh + 48px); }
-  .cover-menu { left: 6vw; }
+  .cover-play { left: 5vw; bottom: 1.6svh; font-size: min(calc(9.4 * var(--v)), 6.6vw); }
   .cover-corner { right: 5vw; top: 14px; }
 }
 @media (max-aspect-ratio: 1/1) and (pointer: coarse) and (max-width: 600px) {
-  /* under the logo the way in, and under it his face */
-  .cover { --entry-top: calc(3svh + 80px + 35vw); min-height: calc(var(--entry-top) + 484px); } /* on a short phone the menu goes on below the first screen, and does not lie over the way in */
-  .cover-phone { left: 0; right: 0; top: var(--entry-top); margin: 0 auto; }
-  .cover-surfer { bottom: auto; top: calc(var(--entry-top) + 108px - var(--tall) * .05); }
-}
-@media (max-aspect-ratio: 1/1) and (pointer: coarse) {
-  .cover-menu a:not(.cover-play) { font-size: max(21px, calc(4.6 * var(--v))); line-height: 1.5; }
-  .cover-menu .cover-play { font-size: max(52px, calc(9.4 * var(--v))); }
+  /* under the logo the way in, then her on the wave, and at the end the card */
+  .cover { min-height: 640px; }
+  .cover-phone { left: 0; right: 0; top: calc(3svh + 80px + 35vw); margin: 0 auto; }
+  .cover-launch { --wide: 50vw; right: 5vw; bottom: 2.4svh; }
+  /* a little higher, so that she rides clear of the card */
+  .cover-film video { position: absolute; top: -12%; height: 112%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
