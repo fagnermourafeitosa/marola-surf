@@ -97,10 +97,6 @@ b.strip { font: italic 800 1.05em/1.1 var(--loud); text-transform: uppercase; }
 /* ---- films */
 .clip { position: relative; aspect-ratio: 16 / 9; background: #1d0b06; overflow: hidden; }
 .clip video { width: 100%; height: 100%; object-fit: cover; }
-.film-button { position: absolute; right: 10px; bottom: 10px; width: 44px; height: 44px; padding: 0; border: 0; background: rgb(18 6 13 / .62); clip-path: polygon(16% 0, 100% 0, 84% 100%, 0 100%); cursor: pointer; opacity: .75; }
-.film-button::before { content: ""; position: absolute; left: 15px; top: 14px; width: 14px; height: 16px; background: linear-gradient(90deg, var(--cream) 36%, transparent 36% 64%, var(--cream) 64%); }
-.film-button.stopped::before { left: 16px; background: var(--sun); clip-path: polygon(0 0, 100% 50%, 0 100%); }
-.film-button:is(:hover, :focus-visible) { outline: 0; }
 
 /* ---- the main film: the band of the mark in the game, with its yellow line */
 main > .wave { padding: 0; scroll-margin-top: 0; }
@@ -108,8 +104,6 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .band-title h2 { color: var(--sun); text-shadow: .035em .05em 0 #c6131d, .055em .08em 0 #c6131d; }
 .band-title p { max-width: 36em; margin-top: 1em; font-size: 1.12em; }
 .wave { position: relative; }
-/* in the other corner stands his mark, and below it the plate */
-.wave .film-button { right: auto; bottom: 16px; left: var(--side); }
 /* it hangs over the edge of the film, on the side where the game shows nothing */
 .wave > .plate { position: absolute; right: var(--side); bottom: -.62em; }
 
@@ -173,7 +167,6 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11vw, 170px); padding: 0; scroll-margin-top: 0; background: #03263d; clip-path: polygon(0 2.6vw, 100% 0, 100% calc(100% - 2.6vw), 0 100%); isolation: isolate; }
 .giant .clip { position: absolute; z-index: -1; inset: 0 0 auto; height: var(--film); aspect-ratio: auto; }
 .giant .clip::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 84%, rgb(3 38 61 / .7) 95%, #03263d); pointer-events: none; }
-.giant .film-button { z-index: 1; right: var(--side); top: calc(2.6vw + 16px); bottom: auto; }
 .giant-words { padding: calc(var(--film) * .97) var(--side) calc(2.6vw + 40px); }
 .giant h2 { color: var(--foam-red); text-shadow: .035em .05em 0 var(--ink), .06em .09em 0 var(--ink); }
 .giant p { max-width: 32em; margin-top: .7em; font-size: 1.12em; font-weight: 600; }
@@ -399,7 +392,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 
 /* ---- what can be pressed stands out a little: a line of light above, a darker edge below, and it goes down under the finger.
    What is flat is only to be read, like the sizes of the waves. This is of the page alone, the game has no such relief: docs/ART_DIRECTION.md */
-.plate, .corner-button, .plain-button, .sky-choice button, .film-button, .cover-menu a::before, .move-list button::before {
+.plate, .corner-button, .plain-button, .sky-choice button, .cover-menu a::before, .move-list button::before {
   --rise: 4px;
   --face: #5a1a2a;
   --under: #1d060e;
@@ -413,7 +406,6 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 .plate.large { padding-bottom: calc(.08em + 7px); }
 .plate.huge { --rise: clamp(8px, 1vw, 14px); padding-bottom: calc(.06em + clamp(8px, 1vw, 14px)); }
 :is(.corner-button, .plain-button, .sky-choice button) { padding-bottom: calc(.3em + 4px); }
-.film-button { opacity: 1; }
 .cover-menu { gap: calc(.9 * var(--v)); }
 .cover-menu a { padding: 0 .6em .1em .42em; }
 .cover-menu a::before { inset: 0; transform: none; }
@@ -428,18 +420,17 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 .move-list button { padding-bottom: 4px; }
 .move-list button::before { transform: none; transition: none; }
 /* under the pointer it lights up */
-:is(.plate, .corner-button, .plain-button, .sky-choice button, .film-button):is(:hover, :focus-visible), :is(.cover-menu a, .move-list button):is(:hover, :focus-visible)::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
+:is(.plate, .corner-button, .plain-button, .sky-choice button):is(:hover, :focus-visible), :is(.cover-menu a, .move-list button):is(:hover, :focus-visible)::before { --face: var(--sun); --under: #c07a12; --light: #ffe9b0; }
 :is(main a, .cover a, .coffee button).plate:is(:hover, :focus-visible), .coffee-button:is(:hover, :focus-visible), .cover-menu .cover-play:is(:hover, :focus-visible)::before { --face: var(--cream); --under: #c9a873; --light: #fff; }
 :is(.corner-button, .plain-button, .sky-choice button, .move-list button):is(:hover, :focus-visible) { color: var(--ink); }
 :is(main, .cover) .whatsapp-button:is(:hover, :focus-visible) { --face: var(--cream); --under: #c9a873; --light: #fff; }
 .move-list button:is(:hover, :focus-visible) i { color: inherit; }
-.film-button:is(:hover, :focus-visible)::before { filter: brightness(.1); }
 /* the chosen one of a list is already down */
 .sky-choice button[aria-pressed=true], .move-list button[aria-selected=true]::before { --face: var(--sun); --rise: 0px; background: linear-gradient(#b9770f 0 4px, transparent 4px), var(--face); }
 .sky-choice button[aria-pressed=true] { color: var(--ink); padding-top: calc(.2em + 4px); padding-bottom: .3em; }
 /* under the finger it goes down */
-:is(.plate, .corner-button, .plain-button, .sky-choice button, .film-button):active, .cover-menu a:active::before, .move-list button:active::before { --rise: 1px; }
-:is(.plate, .corner-button, .plain-button, .sky-choice button, .film-button, .cover-menu a, .move-list button):active { transform: translateY(3px); }
+:is(.plate, .corner-button, .plain-button, .sky-choice button):active, .cover-menu a:active::before, .move-list button:active::before { --rise: 1px; }
+:is(.plate, .corner-button, .plain-button, .sky-choice button, .cover-menu a, .move-list button):active { transform: translateY(3px); }
 
 /* a fourth button in the corner would lie on the logo: the roadmap is the last word of the menu there */
 @media (max-width: 1200px) {
