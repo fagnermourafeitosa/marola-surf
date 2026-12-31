@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-30 | Behind the wave of Pipeline stood hills and houses that nobody sees there, and the game no longer has them | [Pipeline looks out to sea](#pipeline-looks-out-to-sea) | [028](../specs/028-2026-12-30-pipeline-looks-out-to-sea.md) |
 | 2026-12-30 | The card of Nazaré showed a crowd and a lantern that the game no longer has, and the card of the Arpoador a view that its camera does not show | [The beach cards of today](#the-beach-cards-of-today) | none: said by the author |
 | 2026-12-30 | Films of other moves show the mouth of a tube too, and it never spat | [Every tube spits](#every-tube-spits) | [027](../specs/027-2026-12-30-every-tube-spits.md) |
 | 2026-12-30 | The spit of the tube was only a line in the surf report, and the launches grew without an end | [The tube spits in the report](#the-tube-spits-in-the-report) | none: said by the author |
@@ -166,6 +167,26 @@ It replaces the card of Nazaré in [The tube spits on the page](#the-tube-spits-
 | Nazaré on a phone | ![The same, square](assets/art-direction/the-beach-cards-of-today/before-nazare-square.webp) | ![The same, square](assets/art-direction/the-beach-cards-of-today/after-nazare-square.webp) |
 | Arpoador | ![A surfer rides along a green wave at noon, two peaks behind it](assets/art-direction/the-beach-cards-of-today/before-arpoador.webp) | ![A surfer high in the air over the wave, behind him the rock with people on it, at sunset](assets/art-direction/the-beach-cards-of-today/after-arpoador.webp) |
 | Arpoador on a phone | ![The same, square](assets/art-direction/the-beach-cards-of-today/before-arpoador-square.webp) | ![The same, square](assets/art-direction/the-beach-cards-of-today/after-arpoador-square.webp) |
+
+### Pipeline looks out to sea
+
+**On the page:** not yet. It comes with the version of the game that has this Pipeline.
+
+**The problem:** in the game there is only the open sea behind the wave of Pipeline now, and an albatross and a frigatebird fly there. The page showed the old hills and houses.
+
+**The decision:** three films are recorded again there, with the same surfers and moves, as long as before, and one is new.
+
+* **The wind plays too:** the very same barrel, 6.2 s and +449.
+* **She carries you. Or she drops you:** the 360 was at the Arpoador. Now it is at Pipeline at sunset, before a tube that spits: +538.
+* **Then the mark falls:** it was at Cacimba do Padre. Now she leaps over the wave of Pipeline under an albatross, and gets a 9.5 in place of a 9.3. Its words follow.
+* **The carve** was the only move without a film. It has one now, +168, with an albatross over the shoulder of the wave. The barrel among the moves is the film above.
+
+| | Before | After |
+|---|---|---|
+| She carries you | ![A 360 on a wave before a red hill](assets/art-direction/pipeline-looks-out-to-sea/before-spin-360.webp) | ![A 360 before a tube that blows a great cloud, the sun in the open sky](assets/art-direction/pipeline-looks-out-to-sea/after-spin-360.webp) |
+| The wind | ![A barrel with hills behind it](assets/art-direction/pipeline-looks-out-to-sea/before-barrel.webp) | ![The same barrel with only the sky behind it](assets/art-direction/pipeline-looks-out-to-sea/after-barrel.webp) |
+| The mark | ![9.3 on the screen, wooded hills behind](assets/art-direction/pipeline-looks-out-to-sea/before-mark.webp) | ![9.5 on the screen, only sea and sky behind](assets/art-direction/pipeline-looks-out-to-sea/after-mark.webp) |
+| The carve | ![Only the drawing of the carve](assets/art-direction/pipeline-looks-out-to-sea/before-carve.webp) | ![The drawing, and beside it the film of the carve](assets/art-direction/pipeline-looks-out-to-sea/after-carve.webp) |
 
 ### Every tube spits
 

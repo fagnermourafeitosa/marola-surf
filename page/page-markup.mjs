@@ -14,7 +14,7 @@ const LAST_LAUNCH = RELEASES.find(release => release.picture);
 const MOVES_OF_THE_GAME = JSON.parse(readFileSync(new URL('./moves-of-the-game.json', import.meta.url), 'utf8'));
 
 // the clip of each move, by the name the game gives it. A carve has none: its drawing says it
-const CLIP_OF_MOVE = { lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', pigdog: 'pigdog', spin: 'spin-360', air: 'air', air360: 'air-360' };
+const CLIP_OF_MOVE = { carve: 'carve', lip: 'off-the-lip', cutback: 'cutback', kick: 'kickout', tail: 'tail-slide', floater: 'floater', barrel: 'barrel', pigdog: 'pigdog', spin: 'spin-360', air: 'air', air360: 'air-360' };
 
 const FLAGS = {
   pt: '<path fill="#d8392b" d="M0 0h30v20H0z"/><path fill="#1e9a52" d="M0 0h12v20H0z"/><circle cx="12" cy="10" r="5.6" fill="#ffc53a"/><path fill="#d8392b" stroke="#fff3d6" stroke-width=".9" d="M8.9 6.6h6.2v3.7q0 2.6-3.1 3.9-3.1-1.3-3.1-3.9z"/><path fill="#fff3d6" d="M10.4 8h3.2v2.2q0 1.4-1.6 2.2-1.6-.8-1.6-2.2z"/><circle cx="12" cy="9.9" r=".95" fill="#223a78"/>',
@@ -303,8 +303,8 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="mark" id="mark">
   <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
   <div class="mark-page">
-    <div>${clip('mark', L('The end of a wave: a floater, a tube that spits, a kickout, and 9.3 falls on the screen', 'O fim de uma onda: um floater, um tubo que cospe, uma saída por cima, e o 9,3 cai na tela'), 'framed')}
-    <p class="mark-words">${L('3.8 metres at Cacimba do Padre, a pigdog of five seconds and five off the lips: 9.3.', '3,8 metros na Cacimba do Padre, um pigdog de cinco segundos e cinco batidas: 9,3.')}</p></div>
+    <div>${clip('mark', L('The end of a wave: an off the lip, a leap over the wave under an albatross, a tube that spits, and 9.5 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima da onda debaixo de um albatroz, um tubo que cospe, e o 9,5 cai na tela'), 'framed')}
+    <p class="mark-words">${L('3.8 metres at Pipeline, a barrel of 7.7 seconds and five off the lips: 9.5.', '3,8 metros em Pipeline, um tubo de 7,7 segundos e cinco batidas: 9,5.')}</p></div>
     <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
     <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
   </div>
