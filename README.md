@@ -102,3 +102,4 @@ The question: **would somebody who has already played open the game again today 
 | 026 | [The Tube Spits on the Page](specs/026-2026-12-30-the-tube-spits-on-the-page.md) | 2026-12-30 | Implemented |
 | 027 | [Every Tube Spits](specs/027-2026-12-30-every-tube-spits.md) | 2026-12-30 | Implemented |
 | 028 | [Pipeline Looks Out to Sea](specs/028-2026-12-30-pipeline-looks-out-to-sea.md) | 2026-12-30 | Implemented |
+| 029 | [Who Sends It On, and Who Helps](specs/029-2026-12-31-who-sends-it-on-and-who-helps.md) | 2026-12-31 | Not Implemented |
