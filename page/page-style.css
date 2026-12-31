@@ -419,6 +419,11 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
 .cover-menu a::before { inset: 0; transform: none; }
 .cover-menu a:not(.cover-play) { font-size: calc(3.75 * var(--v)); }
 .cover-menu .cover-play { padding-bottom: .08em; }
+/* on its side a phone has no height for a list: the menu stands in columns, clear of the way in above it */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 600px) {
+  .cover-menu { display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; justify-items: start; gap: 5px 10px; }
+  .cover-menu a:not(.cover-play) { font-size: clamp(18px, 2.2vw, 21px); line-height: 1.7; }
+}
 .move-list { gap: 6px; }
 .move-list button { padding-bottom: 4px; }
 .move-list button::before { transform: none; transition: none; }

@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | On a phone on its side the menu of the cover lay over *Play* | [The menu on a phone on its side](#the-menu-on-a-phone-on-its-side) | none: a defect put right |
 | 2026-12-31 | The card of the last launch always opened the game, and who pressed it did not read what is new | [The card leads to the surf report](#the-card-leads-to-the-surf-report) | none: said by the author |
 | 2026-12-31 | *Then the mark falls* was a table of what each move is worth, beside a film with a mark of the old calculation | [A mark that is earned](#a-mark-that-is-earned) | [031](../specs/031-2026-12-31-a-mark-that-is-earned.md) |
 | 2026-12-31 | The page called the phone a beta in three places, and told of it only in the fifth part | [The phone comes third](#the-phone-comes-third) | [030](../specs/030-2026-12-31-the-phone-comes-third.md) |
@@ -150,6 +151,18 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The menu on a phone on its side
+
+**On the page:** yes.
+
+**The problem:** on a phone on its side *Play* stands at the end of the first screen, and the menu grows upwards from the end of the cover. With each new item it grew, until it lay over *Play*. [The way in on a phone](#the-way-in-on-a-phone) says that it must not.
+
+**The decision:** there the menu stands in three columns, right below *Play*, with letters large enough for a finger. The first screen stays as it is, without the menu over it. Upright, on a tablet and on a computer nothing changes.
+
+| Before | After | After, a little further down |
+|---|---|---|
+| ![A phone on its side: three items of the menu lie over Jogar](assets/art-direction/the-menu-on-a-phone-on-its-side/before.webp) | ![The same screen, and Jogar is free](assets/art-direction/the-menu-on-a-phone-on-its-side/after.webp) | ![Below Jogar the menu in three columns, beside the board and the card](assets/art-direction/the-menu-on-a-phone-on-its-side/after-menu.webp) |
 
 ### The card leads to the surf report
 
