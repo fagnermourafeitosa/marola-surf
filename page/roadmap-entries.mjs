@@ -7,6 +7,7 @@
 
 // newest first, launches and lines together. The author may put a launch below an older one, so that the older one keeps the top and the cover. The day is the one of the author's clock, not the one of GitHub
 export const RELEASES = [
+  { version: '4.8.0', day: '2026-12-31', title: ['The birds of Noronha have come to Cacimba', 'As aves de Noronha chegaram à Cacimba'] },
   { version: '4.7.0', day: '2026-12-31', title: ['Nazaré: your ride is here', 'Nazaré: sua carona chegou'] },
   {
     version: '4.6.0',
