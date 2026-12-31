@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | The card of the last launch always opened the game, and who pressed it did not read what is new | [The card leads to the surf report](#the-card-leads-to-the-surf-report) | none: said by the author |
 | 2026-12-31 | *Then the mark falls* was a table of what each move is worth, beside a film with a mark of the old calculation | [A mark that is earned](#a-mark-that-is-earned) | [031](../specs/031-2026-12-31-a-mark-that-is-earned.md) |
 | 2026-12-31 | The page called the phone a beta in three places, and told of it only in the fifth part | [The phone comes third](#the-phone-comes-third) | [030](../specs/030-2026-12-31-the-phone-comes-third.md) |
 | 2026-12-31 | In the game the lighthouse of Nazaré stands on the left now, and the card still showed it on the right | [The lighthouse of Nazaré on the left](#the-lighthouse-of-nazaré-on-the-left) | none: said by the author |
@@ -149,6 +150,18 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### The card leads to the surf report
+
+**On the page:** yes.
+
+**The problem:** the card of [The last launch on the cover](#the-last-launch-on-the-cover) opened the game, as *Play* beside it does already. Its button had the words of the launch, such as "Get my score".
+
+**The decision:** the card opens the surf report, in the same language, where the launch stands on top with its text and its own button. The button of the card says "See the surf report" / "Ver o Boletim", the same for every launch. Its place, its picture and its headline stay as they are.
+
+| Before | After |
+|---|---|
+| ![The cover, and on the card the button Buscar minha nota](assets/art-direction/the-card-leads-to-the-surf-report/before.webp) | ![The same cover, and on the card the button Ver o Boletim](assets/art-direction/the-card-leads-to-the-surf-report/after.webp) |
 
 ### A mark that is earned
 
@@ -301,6 +314,8 @@ Before, there was only the line, so there is one picture.
 ### The last launch on the cover
 
 **On the page:** yes.
+
+**Newer:** the button leads to the surf report: [The card leads to the surf report](#the-card-leads-to-the-surf-report).
 
 **The problem:** what is new in the game could be read only on the open roadmap. Who opens the page did not see it. The cover of the game shows it on a card.
 
