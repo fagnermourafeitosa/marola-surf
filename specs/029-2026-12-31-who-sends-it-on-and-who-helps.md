@@ -3,7 +3,7 @@
 - **Specification ID**: 029
 - **Date**: 2026-12-31
 - **Slug**: who-sends-it-on-and-who-helps
-- **Status**: Not Implemented
+- **Status**: In Progress
 - **Related Specification**: [021 — How Far They Go](021-2026-12-28-how-far-they-go.md), which counts the page and left sharing and the coffee out, [004 — Buy Me a Coffee](004-2026-12-27-buy-me-a-coffee.md) and [009 — One Wording for WhatsApp](009-2026-12-27-one-wording-for-whatsapp.md), which made the buttons.
 - **Art Direction**: none. Nothing that one sees on the page changes.
 
