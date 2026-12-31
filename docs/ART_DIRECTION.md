@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2026-12-31 | In the game the lighthouse of Nazaré stands on the left now, and the card still showed it on the right | [The lighthouse of Nazaré on the left](#the-lighthouse-of-nazaré-on-the-left) | none: said by the author |
 | 2026-12-30 | Behind the wave of Pipeline stood hills and houses that nobody sees there, and the game no longer has them | [Pipeline looks out to sea](#pipeline-looks-out-to-sea) | [028](../specs/028-2026-12-30-pipeline-looks-out-to-sea.md) |
 | 2026-12-30 | The card of Nazaré showed a crowd and a lantern that the game no longer has, and the card of the Arpoador a view that its camera does not show | [The beach cards of today](#the-beach-cards-of-today) | none: said by the author |
 | 2026-12-30 | Films of other moves show the mouth of a tube too, and it never spat | [Every tube spits](#every-tube-spits) | [027](../specs/027-2026-12-30-every-tube-spits.md) |
@@ -147,9 +148,26 @@ Rules:
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 
+### The lighthouse of Nazaré on the left
+
+**On the page:** yes.
+
+**The problem:** In the game the small red lighthouse of Nazaré changes its side. The card still showed it on the right.
+
+**The decision:** Both pictures of the card are taken again. The wide one shows the same wave and the same moment. The square one, for a phone, shows a wave that opens to the other side, so that its whole wall stands over the lighthouse. The films of the page stay: none of them shows the lighthouse. The pictures of earlier launches stay too, because they show the game of their day.
+
+It replaces the card of Nazaré in [The beach cards of today](#the-beach-cards-of-today).
+
+| | Before | After |
+|---|---|---|
+| Wide | ![A giant wave, the lighthouse on the right](assets/art-direction/the-lighthouse-of-nazare-on-the-left/before-nazare.webp) | ![A giant wave, the lighthouse on the left](assets/art-direction/the-lighthouse-of-nazare-on-the-left/after-nazare.webp) |
+| Square | ![The wall of a giant, the lighthouse on the right](assets/art-direction/the-lighthouse-of-nazare-on-the-left/before-nazare-square.webp) | ![The wall of a giant opens to the left, the lighthouse below it](assets/art-direction/the-lighthouse-of-nazare-on-the-left/after-nazare-square.webp) |
+
 ### The beach cards of today
 
 **On the page:** yes.
+
+**Newer:** the card of Nazaré is that of [The lighthouse of Nazaré on the left](#the-lighthouse-of-nazaré-on-the-left).
 
 **The problem:** at Nazaré only a small red lighthouse stands before the wave now, and the card still showed the crowd and the large lantern. The card of the Arpoador was taken from a place of its own: who plays there never sees the bay behind him like that, and the surfer only rode along.
 
