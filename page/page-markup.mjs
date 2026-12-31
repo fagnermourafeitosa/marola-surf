@@ -3,7 +3,7 @@
 // Does:      gives the HTML of one language. Words stand where they are used: L('English', 'Português').
 // Used by:   build-page.mjs.
 import { readFileSync } from 'node:fs';
-import { GAME_ADDRESS, sharedParts } from './shared-parts.mjs';
+import { GAME_ADDRESS, linkToShare, sharedParts } from './shared-parts.mjs';
 import { RELEASES } from './roadmap-entries.mjs';
 
 // the version on the cover is the newest one of the open roadmap, so it changes with it. A correction, the third number, has no row there
@@ -221,7 +221,7 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
       <li><div><h3>${L('Then it comes back to you', 'Aí volta para você')}</h3><p>${L('Whoever beats it sends the next one.', 'Quem bate manda o próximo.')}</p></div>${picture(`pictures/challenge-beaten-${lang}.webp`, L('On the wave the game shouts: You beat it!', 'Na onda o jogo grita: Bateu o desafio!'), 960, 540)}</li>
     </ol>
   </div>
-  <div class="challenge-calls">${play(L('Beat +554', 'Bata +554'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), `${L('Pigdog 7.9 s at Cacimba do Padre: +554. Can you beat it?', 'Pigdog 7,9 s em Cacimba do Padre: +554. Faz melhor?')} ${GAME_ADDRESS}${CHALLENGE}`)}</div>
+  <div class="challenge-calls">${play(L('Beat +554', 'Bata +554'), 'large', CHALLENGE)}${whatsApp('plate large', L('Challenge on WhatsApp', 'Desafie no zap'), { way: 'whatsapp-challenge', message: `${L('Pigdog 7.9 s at Cacimba do Padre: +554. Can you beat it?', 'Pigdog 7,9 s em Cacimba do Padre: +554. Faz melhor?')} ${linkToShare(GAME_ADDRESS + CHALLENGE, 'whatsapp', 'challenge')}` })}</div>
 </section>
 
 <section class="reasons" id="why">

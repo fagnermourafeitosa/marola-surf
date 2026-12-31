@@ -3,7 +3,7 @@
 - **Specification ID**: 029
 - **Date**: 2026-12-31
 - **Slug**: who-sends-it-on-and-who-helps
-- **Status**: In Progress
+- **Status**: Implemented
 - **Related Specification**: [021 — How Far They Go](021-2026-12-28-how-far-they-go.md), which counts the page and left sharing and the coffee out, [004 — Buy Me a Coffee](004-2026-12-27-buy-me-a-coffee.md) and [009 — One Wording for WhatsApp](009-2026-12-27-one-wording-for-whatsapp.md), which made the buttons.
 - **Art Direction**: none. Nothing that one sees on the page changes.
 
@@ -67,12 +67,12 @@ A Pix shows up in the bank, but not how many people opened the coffee and went a
 
 ## User Stories
 
-- [ ] 1. As the author, I want to see how many people press WhatsApp, and in which place, so that I know which button is worth its place.
-- [ ] 2. As the author, I want to see how many people share or copy the link.
-- [ ] 3. As the author, I want to see how many people came by a shared link, so that I know whether sharing brings players.
-- [ ] 4. As the author, I want to see how many people opened the coffee and how many copied the code of Pix.
-- [ ] 5. As the author, I want these numbers in the report of the page, beside the others.
-- [ ] 6. As a visitor, I want every button to work as before, also when my browser blocks Analytics.
+- [ ] 1. As the author, I want to see how many people press WhatsApp, and in which place, so that I know which button is worth its place. *Missing: the numbers come after the publication.*
+- [ ] 2. As the author, I want to see how many people share or copy the link. *Missing: the numbers come after the publication.*
+- [ ] 3. As the author, I want to see how many people came by a shared link, so that I know whether sharing brings players. *Missing: the numbers come after the publication.*
+- [ ] 4. As the author, I want to see how many people opened the coffee and how many copied the code of Pix. *Missing: the numbers come after the publication.*
+- [ ] 5. As the author, I want these numbers in the report of the page, beside the others. *Missing: the numbers come after the publication.*
+- [x] 6. As a visitor, I want every button to work as before, also when my browser blocks Analytics.
 
 ---
 
@@ -143,17 +143,17 @@ There are no unit tests. Every check is made in the browser.
 
 ## Acceptance Criteria
 
-- [ ] 1. Each button of WhatsApp tells one `page_shared` with its `share_way` and its place, and WhatsApp opens with the same words as before.
-- [ ] 2. The link shared by the system or copied tells one `page_shared`. Closing the sharing of the system tells none.
-- [ ] 3. Opening the coffee tells one `coffee_opened` with its place, and copying the code tells one `pix_copied`. The code that is copied is the same as before.
-- [ ] 4. The links that leave by the three buttons carry the marks of decision 7, and the page opens with its picture and its title.
-- [ ] 5. The marked link of the challenge opens the game with that beach and those points.
-- [ ] 6. A visit by a marked link is told to Analytics with the medium `share`.
-- [ ] 7. Neither the code of Pix nor the words of a message are in anything sent to Analytics.
-- [ ] 8. With Analytics blocked every button works, without an error in the console.
-- [ ] 9. The page looks as before, in both languages, on a wide window and on a simulated phone.
-- [ ] 10. After it is published, the three events and one visit by a marked link are seen in the realtime report.
-- [ ] 11. The report of the page shows the row of five cards with real numbers, and the filters hold for them.
+- [x] 1. Each button of WhatsApp tells one `page_shared` with its `share_way` and its place, and WhatsApp opens with the same words as before.
+- [x] 2. The link shared by the system or copied tells one `page_shared`. Closing the sharing of the system tells none.
+- [x] 3. Opening the coffee tells one `coffee_opened` with its place, and copying the code tells one `pix_copied`. The code that is copied is the same as before.
+- [x] 4. The links that leave by the three buttons carry the marks of decision 7, and the page opens with its picture and its title.
+- [x] 5. The marked link of the challenge opens the game with that beach and those points.
+- [x] 6. A visit by a marked link is told to Analytics with the medium `share`.
+- [x] 7. Neither the code of Pix nor the words of a message are in anything sent to Analytics.
+- [x] 8. With Analytics blocked every button works, without an error in the console.
+- [x] 9. The page looks as before, in both languages, on a wide window and on a simulated phone.
+- [ ] 10. After it is published, the three events and one visit by a marked link are seen in the realtime report. *Missing: it can only be seen after the publication.*
+- [ ] 11. The report of the page shows the row of five cards with real numbers, and the filters hold for them. *Missing: it is made after the publication, when the first events have arrived.*
 
 ---
 

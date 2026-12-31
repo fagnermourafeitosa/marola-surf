@@ -1,8 +1,8 @@
-// page-visits.js — counts who comes, how far down he goes, the button that makes him play and what he left his address for: Google Analytics, in the property "Marola landing".
+// page-visits.js — counts who comes, how far down he goes, the button that makes him play, what he left his address for, whether he sends the page on and whether he opens the coffee: Google Analytics, in the property "Marola landing".
 //
-// Does:      loads the tag on the published page, and tells three events: part_seen, play_press and address_left.
+// Does:      loads the tag on the published page, and tells six events: part_seen, play_press, address_left, page_shared, coffee_opened and pix_copied.
 // Does not:  tell the address, or anything else that he wrote; count on the computer of the author; hold the page up: without the tag it goes on the same.
-// Used by:   shared-parts.mjs, as a script of every page. page-address.js says when an address has left.
+// Used by:   shared-parts.mjs, as a script of every page. page-address.js says when an address has left, page-panels.js when the link was shared, the coffee opened or the code of Pix copied.
 const MEASUREMENT = 'G-Z7560028MD', // public by nature. The game has a property of its own
   SEEN_AFTER = 1000; // ms in the middle of the screen: who flies past has not seen it
 
@@ -27,8 +27,15 @@ function countVisit() {
   document.head.append(tag);
 
   countPartsSeen(place => gtag('event', 'part_seen', { page_place: place }));
-  countPlayPresses(place => gtag('event', 'play_press', { page_place: place }));
+  countPresses('a[href^="https://marola.xokepoint.com"]', button => gtag('event', 'play_press', { page_place: placeOf(button) }));
   document.addEventListener('address-left', e => gtag('event', 'address_left', { email_intent: e.target.dataset.emailIntent }));
+
+  const tellShared = (button, shareWay) => gtag('event', 'page_shared', { share_way: shareWay, page_place: placeOf(button) });
+  // WhatsApp opens beside the page and tells nothing back: the press is all that can be known
+  countPresses('a[data-share-way]', button => tellShared(button, button.dataset.shareWay));
+  document.addEventListener('page-shared', e => tellShared(e.target, e.detail.shareWay));
+  document.addEventListener('coffee-opened', e => gtag('event', 'coffee_opened', { page_place: placeOf(e.target) }));
+  document.addEventListener('pix-copied', () => gtag('event', 'pix_copied'));
 }
 
 // the name of the part of the page in which something stands: a new part counts by itself
@@ -61,12 +68,12 @@ function countPartsSeen(tellPart) {
   new IntersectionObserver(watch, { threshold: 0.5 }).observe(document.querySelector('body > footer'));
 }
 
-function countPlayPresses(tellPlay) {
+function countPresses(links, tellPress) {
   const pressed = e => {
-    const button = e.target.closest('a[href^="https://marola.xokepoint.com"]');
-    if (button) tellPlay(placeOf(button));
+    const button = e.target.closest(links);
+    if (button) tellPress(button);
   };
   document.addEventListener('click', pressed);
-  // the middle button of the mouse opens the game in a new tab
+  // the middle button of the mouse opens the link in a new tab
   document.addEventListener('auxclick', e => e.button === 1 && pressed(e));
 }
