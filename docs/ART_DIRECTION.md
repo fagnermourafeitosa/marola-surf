@@ -170,7 +170,7 @@ It replaces the card of Nazaré in [The tube spits on the page](#the-tube-spits-
 
 ### Pipeline looks out to sea
 
-**On the page:** not yet. It comes with the version of the game that has this Pipeline.
+**On the page:** yes, since version 4.4.0 of the game.
 
 **The problem:** in the game there is only the open sea behind the wave of Pipeline now, and an albatross and a frigatebird fly there. The page showed the old hills and houses.
 

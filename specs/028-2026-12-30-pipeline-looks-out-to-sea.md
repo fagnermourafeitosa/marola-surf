@@ -3,7 +3,7 @@
 - **Specification ID**: 028
 - **Date**: 2026-12-30
 - **Slug**: pipeline-looks-out-to-sea
-- **Status**: Waiting Approve
+- **Status**: Implemented
 - **Related Specification**: [025](025-2026-12-30-new-sea-on-the-page.md), [027](027-2026-12-30-every-tube-spits.md)
 - **Art Direction**: [Pipeline looks out to sea](../docs/ART_DIRECTION.md#pipeline-looks-out-to-sea)
 
@@ -49,7 +49,7 @@ In the browser, on a wide window and on a simulated phone, in both languages, wi
 
 - [x] 1. The three films, and the picture each one begins with, show Pipeline with the open sea, wide and square. Every one of the eleven moves has a film.
 - [x] 2. Every number and beach in the words is the one of its film, in both languages.
-- [ ] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`. **Missing:** the approval. The decision is written.
+- [x] 3. The user approved the look, and the decision is in `docs/ART_DIRECTION.md`.
 - [x] 4. The page works in both languages, on a wide window and on a simulated phone, without an error in the console.
 
 ---
