@@ -276,13 +276,10 @@ main > .giant { --film: 56.25vw; position: relative; margin-top: clamp(80px, 11v
 :is(.sky-choice button, .plain-button):is(:hover, :focus-visible) { outline: 0; }
 
 /* ---- the mark */
-.mark-page { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: calc(var(--gap) * 1.4); align-items: center; margin-top: clamp(34px, 4vw, 60px); }
-.mark-words { margin-top: 1.9em; font-weight: 600; }
-.worth { margin-top: 1.4em; }
-.worth div { position: relative; isolation: isolate; display: flex; justify-content: space-between; align-items: center; min-height: 38px; margin-top: 5px; padding: 0 .8em; background: rgb(18 6 13 / .66); font: italic 800 1.25rem/1 var(--loud); text-transform: uppercase; }
-.worth div::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 0; width: calc((100% - 3.6em) * var(--worth)); background: #0b7f86; clip-path: polygon(0 0, 100% 0, calc(100% - .4em) 100%, 0 100%); }
-.worth div:first-child::before { background: var(--sun); }
-.worth div:first-child dt { color: var(--ink); }
+.mark-page { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 40px calc(var(--gap) * 1.4); align-items: center; margin-top: clamp(34px, 4vw, 60px); }
+.mark-photo { display: block; }
+.mark-photo img { display: block; width: 100%; height: auto; }
+.mark-words .plate { margin-top: 1.4em; }
 
 /* ---- the levels: a dare over the whole width. Above it the words, in the sea below the sign of the game and the way in */
 main > .levels { position: relative; display: grid; grid-template: "dare dare" 1fr "sign play" auto / minmax(0, 1fr) auto; align-items: end; gap: 20px var(--gap); min-height: 56.25vw; margin-top: clamp(80px, 11vw, 170px); padding: calc(2.6vw + clamp(26px, 3.4vw, 60px)) var(--side) calc(2.6vw + clamp(26px, 3.4vw, 60px)); scroll-margin-top: 0; clip-path: polygon(0 0, 100% 2.6vw, 100% 100%, 0 calc(100% - 2.6vw)); isolation: isolate; }
@@ -471,7 +468,7 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   .coffee-button .short { display: inline; }
   h2 { font-size: clamp(3rem, 15.5vw, 6rem); }
   .clip, .beach img, .sky-view img { aspect-ratio: 1; }
-  .clip.framed, .phones, .beach-cards, .ask-address, .surfer-maker, .board-view, .sky-view, .mark-page .frame { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
+  .clip.framed, .phones, .beach-cards, .ask-address, .surfer-maker, .board-view, .sky-view, .mark-photo { margin-left: calc(6px - var(--side)); margin-right: calc(8px - var(--side)); }
   .next-waves { margin: 40px 8px 0 6px; }
   .next-beach { margin-left: 0; margin-right: 0; } /* the cards around it already reach the edge */
   .address-field { flex-direction: column; } /* a whole address has to fit in the field */

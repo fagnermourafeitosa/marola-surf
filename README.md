@@ -104,3 +104,4 @@ The question: **would somebody who has already played open the game again today 
 | 028 | [Pipeline Looks Out to Sea](specs/028-2026-12-30-pipeline-looks-out-to-sea.md) | 2026-12-30 | Implemented |
 | 029 | [Who Sends It On, and Who Helps](specs/029-2026-12-31-who-sends-it-on-and-who-helps.md) | 2026-12-31 | Implemented |
 | 030 | [The Phone Comes Third](specs/030-2026-12-31-the-phone-comes-third.md) | 2026-12-31 | Implemented |
+| 031 | [A Mark That Is Earned](specs/031-2026-12-31-a-mark-that-is-earned.md) | 2026-12-31 | Implemented |

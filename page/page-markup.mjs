@@ -167,21 +167,6 @@ export function pageMarkup(lang) {
     [L('Giant', 'Gigante'), '6–8 m'],
   ].map(([name, size]) => [name, pt ? size.replaceAll('.', ',') : size]);
 
-  const WORTH = [
-    [L('Barrel or pigdog of 8 s', 'Tubo ou pigdog de 8 s'), 8],
-    [L('Air 360', 'Aéreo 360'), 8],
-    [L('Barrel or pigdog of 5 s', 'Tubo ou pigdog de 5 s'), 6.1],
-    [L('Air', 'Aéreo'), 6],
-    [L('Barrel or pigdog of 3 s', 'Tubo ou pigdog de 3 s'), 4.8],
-    ['360', 4],
-    [L('Tail slide', 'Rabetada'), 4],
-    [L('Off the lip, cutback', 'Batida, cutback'), 4],
-    ['Floater', 2],
-    [L('Carve', 'Rasgada'), 2],
-  ];
-  const number = x => (pt ? x.toFixed(1).replace('.', ',') : x.toFixed(1));
-
-
   return `${head({ title, about, firstPicture: 'title/surfer.webp', scripts: ['page-behaviour.js', 'page-panels.js', 'page-address.js'] })}<body>
 <header class="cover">
   <div class="cover-bay"><img src="${asset('title/bay.webp')}" alt=""></div>
@@ -295,10 +280,11 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 <section class="mark" id="mark">
   <h2>${L('Then the mark falls', 'E cai a nota')}</h2>
   <div class="mark-page">
-    <div>${clip('mark', L('The end of a wave: an off the lip, a leap over the wave under an albatross, a tube that spits, and 9.5 falls on the screen', 'O fim de uma onda: uma batida, uma saída por cima da onda debaixo de um albatroz, um tubo que cospe, e o 9,5 cai na tela'), 'framed')}
-    <p class="mark-words">${L('3.8 metres at Pipeline, a barrel of 7.7 seconds and five off the lips: 9.5.', '3,8 metros em Pipeline, um tubo de 7,7 segundos e cinco batidas: 9,5.')}</p></div>
-    <div><p class="lead">${L('From 0 to 10, after what surf judges look at. Your best move sets the base, everything else brings you closer to 10. This is what one is worth alone, with all its force:', 'De 0 a 10, pelo que os juízes de surfe olham. A melhor manobra é a base, e o resto te aproxima do 10. Isto é o que cada uma vale sozinha, com toda a força:')}</p>
-    <dl class="worth">${WORTH.map(([name, mark]) => `<div style="--worth:${mark / 10}"><dt>${name}</dt><dd>${number(mark)}</dd></div>`).join('')}</dl></div>
+    <picture class="frame mark-photo"><source media="(max-width: 700px)" srcset="${asset(`pictures/mark-given-at-sunset-${lang}-upright.webp`)}" width="1200" height="959">${picture(`pictures/mark-given-at-sunset-${lang}.webp`, L('At sunset at the Arpoador a surfer rides a green wave. Somebody in a cap watches him from a cabin on the beach, before a laptop that shows the same wave and a mark of 8.5', 'Fim de tarde no Arpoador: um surfista desce uma onda verde. De uma cabine na praia, alguém de boné olha para ele, diante de um notebook que mostra a mesma onda e a nota 8,5'), 2200, 1236)}</picture>
+    <div class="mark-words">
+      <p class="lead">${L('Our own algorithm sees your wave the way a surfer does. The move, the force, the wind, the barrel, the landing, the way you link one to the next. Nailed it? It sees. Faked it? It sees that too.', 'Um algoritmo nosso olha a sua onda como quem entende de surfe. A manobra, a força, o vento, o tubo, a aterrissagem, o jeito de emendar uma na outra. Mandou bem, ele vê. Enrolou, ele também vê.')}</p>
+      ${play(L('Get my score', 'Buscar minha nota'))}
+    </div>
   </div>
 </section>
 
