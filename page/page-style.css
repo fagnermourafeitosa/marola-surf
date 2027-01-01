@@ -99,26 +99,39 @@ main > .wave { padding: 0; scroll-margin-top: 0; }
 .wave > .plate { position: absolute; right: var(--side); bottom: -.62em; }
 
 /* ---- the phone, right after the wave: most people come with one in the hand */
-.phone-page .lead { margin-top: 1.2em; }
+.phone-page h2 { font-size: clamp(2.9rem, 5.6vw, 7.4rem); }
+.phone-page .lead { margin-top: .7em; }
 /* the other way to play, in the same part. Who comes with a phone in the hand does not see it */
-.phones { display: grid; grid-template-columns: 2.16fr 1fr; gap: 26px; margin-top: clamp(30px, 4vw, 56px); }
+/* as wide as the window is high enough for: title, phones, what the thumbs do and the button are seen together */
+.phones { display: grid; grid-template-columns: 2.16fr 1fr; gap: 22px; width: min(100%, max(620px, (100svh - 478px) * 3.05)); margin-top: clamp(18px, 2vw, 40px); }
 .phone { overflow: hidden; border: clamp(7px, .8vw, 12px) solid var(--ink); border-radius: clamp(20px, 2.6vw, 38px); background: var(--ink); box-shadow: 0 0 0 3px var(--cream), 12px 14px 0 4px rgb(18 6 13 / .5); }
 .phone:first-child { grid-row: span 2; }
-.phone img { width: 100%; height: 100%; object-fit: cover; }
-/* the shadow of the phones needs its room before the button */
-.phone-page .phones + .plate { margin-top: clamp(22px, 3vw, 44px); }
-.thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin: 44px 0 40px; }
+.phone :is(img, video) { width: 100%; height: 100%; object-fit: cover; }
+.phone .clip { aspect-ratio: 1688 / 780; height: 100%; }
+/* the button, and beside it the word for who plays with the other hand */
+.phone-way-in { display: flex; flex-wrap: wrap; align-items: center; gap: 18px var(--gap); }
+.phone-way-in .plate { margin: 0; }
+/* a low window, such as that of a small laptop: the same, closer together */
+@media (max-height: 780px) and (min-width: 1000px) {
+  .phone-page h2 { font-size: min(5.6vw, 9svh); }
+  .phone-page .lead { margin-top: .4em; }
+  .phone-page .phones { width: min(100%, max(620px, (100svh - 392px) * 3.05)); margin-top: 16px; }
+  .phone-page .thumbs { margin: 26px 0 16px; }
+  .phone-page .thumbs dd { font-size: .92em; }
+  .phone-page .plate.large { font-size: min(5vw, 7svh); }
+}
+.thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin: 34px 0 26px; }
 .thumbs dt { display: flex; align-items: center; gap: .5em; color: var(--sun); font: italic 800 clamp(1.5rem, 2.4vw, 2.2rem)/1 var(--loud); text-transform: uppercase; text-shadow: .04em .06em 0 var(--ink); }
-.thumbs dd { margin-top: .5em; }
+.thumbs dd { margin-top: .3em; line-height: 1.3; }
 /* what the thumbs touch, drawn by the game itself */
-.left-hand { display: flex; align-items: center; gap: .8em; margin: -14px 0 40px; font-size: 1.05rem; }
+.left-hand { display: flex; align-items: center; gap: .8em; margin: 0; font-size: 1.05rem; }
 .left-hand b { color: var(--sun); font: italic 800 1.25em/1 var(--loud); text-transform: uppercase; }
 .left-hand svg { flex: none; width: 60px; fill: none; stroke: var(--cream); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .left-hand .left-hand-phone { fill: var(--ink); }
 .left-hand .left-hand-button { fill: var(--sun); stroke: none; }
 .left-hand .left-hand-swap { stroke: var(--sun); }
 .touch-control { flex: none; width: 2.5em; height: 2.5em; }
-.thumbs .touch-control { width: clamp(64px, 5.6vw, 84px); height: clamp(64px, 5.6vw, 84px); }
+.thumbs .touch-control { width: clamp(46px, 3.8vw, 72px); height: clamp(46px, 3.8vw, 72px); }
 .thumbs .touch-control + .touch-control { margin-left: -.2em; }
 .for-thumbs { display: none; }
 /* On a phone this is the way in, large, with the icon of the game. The game itself says what each phone needs for the whole screen: the icon has to be made there, from here it would lead to this page. A tablet plays as a computer does */
@@ -466,9 +479,10 @@ footer p + p { margin-top: .6em; max-width: 70em; color: var(--peach); font-size
   .levels-dare h2 { font-size: min(2.9rem, 10.8vw); } /* its longest line fills a phone */
   .levels > picture img { object-position: 75% 50%; }
   .level-sign { width: 100%; }
-  .phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 30px calc(-1 * var(--side)) 0; padding: 4px var(--side) 18px; scrollbar-width: none; }
+  .phone-page h2 { font-size: clamp(3rem, 15.5vw, 6rem); }
+  .phones { display: flex; width: auto; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; margin: 30px calc(-1 * var(--side)) 0; padding: 4px var(--side) 18px; scrollbar-width: none; }
   .phone { flex: none; width: 86vw; scroll-snap-align: center; }
-  .thumbs { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 26px; }
+  .thumbs { grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 18px 0 24px; }
   .film-strip img { aspect-ratio: 1; object-fit: cover; object-position: 38% 50%; }
   .film-strip img:nth-child(2) { object-position: 87% 50%; } /* what he can press stands on its right */
 }

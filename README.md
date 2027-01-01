@@ -106,3 +106,4 @@ The question: **would somebody who has already played open the game again today 
 | 030 | [The Phone Comes Third](specs/030-2026-12-31-the-phone-comes-third.md) | 2026-12-31 | Implemented |
 | 031 | [A Mark That Is Earned](specs/031-2026-12-31-a-mark-that-is-earned.md) | 2026-12-31 | Implemented |
 | 032 | [The Wave on the Cover](specs/032-2026-12-31-the-wave-on-the-cover.md) | 2026-12-31 | Implemented |
+| 033 | [Play With Your Thumbs](specs/033-2027-01-01-play-with-your-thumbs.md) | 2027-01-01 | Implemented |

@@ -175,13 +175,20 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
 
 <section class="phone-page" id="phone">
   <h2>${L('Surf on the bus.', 'Surfa até no ônibus.')}</h2>
-  <p class="lead">${L('No shop, no download. On an Android, press Play. On an iPhone, put the icon on your Home Screen.', 'Sem loja, sem baixar nada. No Android, é só apertar JOGAR. No iPhone, põe o ícone na Tela de Início.')}</p>
-  <div class="phones">${[
-    [`phone-${lang}`, L('An off the lip on a phone held sideways, with the directions on the left, two buttons on the right, and the board with the level above them', 'Uma batida num celular deitado, com as direções à esquerda, dois botões à direita e, acima deles, a prancha com o nível'), 1688, 780],
-    [`lesson-drop-${lang}`, L('A lesson on a phone: she rides, and the game stops at the key that is due', 'Uma aula no celular: ela surfa, e o jogo para no comando da vez'), 1000, 462],
-    [`lesson-try-${lang}`, L('After the lesson the game asks: Want to try?', 'Depois da aula o jogo pergunta: Quer tentar?'), 1000, 462],
-  ].map(([name, words, width, height]) => `<div class="phone">${picture(`pictures/${name}.webp`, words, width, height)}</div>`).join('')}</div>
-  ${play(L('Play now', 'Jogar agora'), 'large')}
+  <p class="lead">${L('No shop, no download. On an iPhone or an Android, open it and play.', 'Sem loja, sem baixar nada. No iPhone ou no Android, é só abrir e jogar.')}</p>
+  <div class="phones">
+    <div class="phone">${clip(`wave-on-a-phone-${lang}`, L('The game on a phone held sideways, played with both thumbs: a surfer paddles, drops in and hits the lip at Arpoador, and the directions and the yellow button answer to every touch', 'O jogo num celular deitado, jogado com os dois polegares: um surfista rema, dropa e bate na crista no Arpoador, e o direcional e o botão amarelo respondem a cada toque'), '', true)}</div>
+    <div class="phone">${picture(`pictures/paddling-on-a-phone-${lang}.webp`, L('At Pipeline he paddles with the wave standing up behind him: the thumb pulls the directions down and holds the yellow button', 'Em Pipeline ele rema com a onda se levantando atrás: o polegar puxa o direcional para baixo e segura o botão amarelo'), 1000, 462)}</div>
+    <div class="phone">${picture(`pictures/lesson-drop-${lang}.webp`, L('A lesson on a phone: he rides, and the game stops at the key that is due', 'Uma aula no celular: ele surfa, e o jogo para no comando da vez'), 1000, 462)}</div>
+  </div>
+  <dl class="thumbs">
+    <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>
+    <div><dt>${touchControl('big-button-paddle')}${touchControl('big-button-wave')}${L('Big button', 'Botão grande')}</dt><dd>${L('hold to paddle, let go to stand up; on the wave, crouch and push', 'segure para remar, solte para ficar em pé; na onda, agache e dê impulso')}</dd></div>
+    <div><dt>${touchControl('hand-button')}${L('The hand', 'A mão')}</dt><dd>${L('brakes in the water, to wait for the barrel', 'freia na água, para esperar o tubo')}</dd></div>
+  </dl>
+  <div class="phone-way-in">${play(L('Play now', 'Jogar agora'), 'large')}
+    <p class="left-hand"><svg viewBox="0 0 76 48" aria-hidden="true"><rect class="left-hand-phone" x="5" y="17" width="66" height="28" rx="5"/><circle class="left-hand-button" cx="19" cy="31" r="7"/><circle class="left-hand-pad" cx="57" cy="31" r="7"/><path class="left-hand-swap" d="M24 9H53M46 3L54 9 46 15M30 3L22 9 30 15"/></svg><span><b>${L('Left-handed?', 'Canhoto?')}</b> ${L('Swap the sides in the settings of the game.', 'Troque os lados nos ajustes do jogo.')}</span></p>
+  </div>
 </section>
 
 <section class="challenge" id="challenge">
@@ -206,12 +213,6 @@ ${askAddress('next-waves', `<h3><label for="next-waves-email">${L('I want to kno
   <h2>${L('Learn to surf.', 'Aprenda a surfar.')} <em>${L('All of it, or only what you want.', 'Tudo, ou só o que você quiser.')}</em></h2>
   <p class="lead">${L('From finding the right wave to flying off her. The game shows you first, stops at every key and asks: want to try?', 'De achar a onda certa a voar com ela. O jogo mostra primeiro, para em cada comando e pergunta: quer tentar?')}</p>
   <div class="frame lesson-menu">${picture(`pictures/lesson-menu-${lang}.webp`, L('The menu of the lessons over the sea: learn everything, find the right wave, paddle and stand up, drop in right, climb, hit the lip and fly, leave the wave, or just surf', 'O menu das aulas sobre o mar: aprender tudo, achar a onda certa, remar e ficar em pé, descer certo, subir, bater na crista e voar, sair da onda, ou só surfar'), 1280, 720)}</div>
-  <dl class="thumbs">
-    <div><dt>${touchControl('directions')}${L('Left thumb', 'Polegar esquerdo')}</dt><dd>${L('the directions: slide it round to climb, drop, turn and spin', 'as direções: deslize para subir, descer, virar e girar')}</dd></div>
-    <div><dt>${touchControl('big-button-paddle')}${touchControl('big-button-wave')}${L('Big button', 'Botão grande')}</dt><dd>${L('hold to paddle, let go to stand up; on the wave, crouch and push', 'segure para remar, solte para ficar em pé; na onda, agache e dê impulso')}</dd></div>
-    <div><dt>${touchControl('hand-button')}${L('The hand', 'A mão')}</dt><dd>${L('brakes in the water, to wait for the barrel', 'freia na água, para esperar o tubo')}</dd></div>
-  </dl>
-  <p class="left-hand"><svg viewBox="0 0 76 48" aria-hidden="true"><rect class="left-hand-phone" x="5" y="17" width="66" height="28" rx="5"/><circle class="left-hand-button" cx="19" cy="31" r="7"/><circle class="left-hand-pad" cx="57" cy="31" r="7"/><path class="left-hand-swap" d="M24 9H53M46 3L54 9 46 15M30 3L22 9 30 15"/></svg><span><b>${L('Left-handed?', 'Canhoto?')}</b> ${L('Swap the sides in the settings of the game.', 'Troque os lados nos ajustes do jogo.')}</span></p>
 </section>
 
 <section class="beaches" id="beaches">
