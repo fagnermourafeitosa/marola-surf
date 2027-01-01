@@ -14,10 +14,10 @@ How the page of Marola looks, and every decision about it, newest first. The tab
 |---|---|---|---|
 | **I want it** | 1. Cover | the most beautiful wave we have, ridden behind the logo, and one button, *I want to play*; at the lower right the last launch, with a button to it | Look at that |
 | | 2. Nazaré | what wave that was, and the way into its water; under it, a field for who wants to hear of the next ones | I want to drop into that one |
-| | 3. Surf on the bus | the game on a phone: pictures and *Play now*, and nothing about how it is played | I can play right here |
+| | 3. Surf on the bus | the game on a phone: a film, two pictures, what the thumbs do and *Play now*, all seen at once | I can play right here |
 | | 4. Challenge a friend | a wave with a number on it, to beat or to send on | I can do better |
 | **It is different** | 5. There is no trick button | the one thing no other game has | I have never seen a game like this |
-| | 6. Learn to surf | the menu of the lessons: all of it, or one thing; under it the thumbs, one button, one brake, which left-handed players can swap | It will show me how |
+| | 6. Learn to surf | the menu of the lessons: all of it, or one thing | It will show me how |
 | **It is mine** | 7. Pick your beach | the places, the next one in grey, and a field for who wants to hear when it opens | I want to surf there |
 | | 8. Choose the hour | their light | Like this |
 | | 9. Make it you | the surfer | This is me |
@@ -94,6 +94,7 @@ Rules:
 
 | Date | Problem | Decision | Specification |
 |---|---|---|---|
+| 2027-01-01 | The part about the phone showed the old screen in still pictures, and what the thumbs do stood far from it | [Play with your thumbs](#play-with-your-thumbs) | [033](../specs/033-2027-01-01-play-with-your-thumbs.md) |
 | 2026-12-31 | The cover looked like the opening screen of the game, so *Play* seemed to do nothing | [The wave on the cover](#the-wave-on-the-cover) | [032](../specs/032-2026-12-31-the-wave-on-the-cover.md) |
 | 2026-12-31 | A pause button lay over every film | [Films without a pause button](#films-without-a-pause-button) | none: said by the author |
 | 2026-12-31 | On a phone on its side the menu of the cover lay over *Play* | [The menu on a phone on its side](#the-menu-on-a-phone-on-its-side) | none: a defect put right |
@@ -153,6 +154,19 @@ Rules:
 | 2026-12-26 | One could not see what can be clicked | [Relief on what can be clicked](#relief-on-what-can-be-clicked) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | On a phone the pictures were those of the computer, only smaller, and the phone was named far below | [Made for the phone first](#made-for-the-phone-first) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
 | 2026-12-26 | The game had no page | [The page is the opening screen of the game](#the-page-is-the-opening-screen-of-the-game) | [001](../specs/001-2026-12-26-page-of-the-game.md) |
+
+### Play with your thumbs
+
+**On the page:** yes.
+
+**The problem:** the phones showed the old screen of the game in three still pictures, one of them mostly a window with a question. What the thumbs do stood loose under *Learn to surf*, also on a computer. The sentence said that an iPhone needs the icon.
+
+**The decision:** the large phone shows a film of a wave at Arpoador, in which the directions and the yellow button answer to every touch. Beside it he paddles at Pipeline, and a lesson. What the thumbs do and the line for left-handed players stand under the phones. Title, phones and words are as high as the window allows, so that all of it is seen at once on a computer. It replaces the fourth decision of [The phone comes third](#the-phone-comes-third).
+
+| | Before | After |
+|---|---|---|
+| Wide window | ![Three still pictures, one with a window over it](assets/art-direction/play-with-your-thumbs/before-phone.webp) | ![The film, two pictures, the controls and Play now](assets/art-direction/play-with-your-thumbs/after-phone.webp) |
+| Phone | ![The old screen of the game](assets/art-direction/play-with-your-thumbs/before-phone-phone.webp) | ![The film, the controls under it and Play now](assets/art-direction/play-with-your-thumbs/after-phone-phone.webp) |
 
 ### The wave on the cover
 
